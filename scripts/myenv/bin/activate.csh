@@ -16,10 +16,12 @@ setenv PATH "$VIRTUAL_ENV/"bin":$PATH"
 setenv VIRTUAL_ENV_PROMPT myenv
 
 
-set _OLD_VIRTUAL_PROMPT="$prompt"
+if ($?prompt) then
+    set _OLD_VIRTUAL_PROMPT="$prompt"
 
-if (! "$?VIRTUAL_ENV_DISABLE_PROMPT") then
-    set prompt = "("myenv") $prompt:q"
+    if (! "$?VIRTUAL_ENV_DISABLE_PROMPT") then
+        set prompt = "("myenv") $prompt:q"
+    endif
 endif
 
 alias pydoc python -m pydoc

@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 14 1046 a tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 14 1122 a tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="OMNI.Vancouver.ca" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/spQ9FxW7/OMNI1-Vancouver-horizontal.png" group-title="Canada",OMNI Jan 28 657 am 1tv. (1tv Exp Jun 27, 2026)
 # http://fortv.cc:8080/U3qraJ/182044/57365
@@ -222,9 +222,8 @@ http://tv14s.xyz:8080/BenA@443/443@6377/57393
 # #EXTINF:-1 tvg-id="I218.60123.schedulesdirect.org" tvg-name="10 CHCH HD" tvg-logo="https://i.ibb.co/yd6CmD9/CHCH2010-1.png" group-title="Canada" tvg-shift="-0.5",CHCH toh.
 # http://toh-users.xyz:8080/prattman12@hotmail.com/wz5KUUJ2VW/708757
 
-#EXTINF:-1 tvg-id="6536721dbfbaec00088687c0" tvg-name="11 CBC News Toronto" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1500002Q4_20241203T005217SQUARE.png" group-title="News",CBC News Toronto SS.
-#EXTVLCOPT:http-user-agent=VLC/3.0.21
-https://jmp2.uk/stvp-CA1500002Q4
+#EXTINF:-1 tvg-id="6536721dbfbaec00088687c0" tvg-name="11 CBC News Toronto" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1500002Q4_20241203T005217SQUARE.png" group-title="News",CBC News Toronto xumo.
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/26da6e5f-0320-440e-b8b0-c5bf0ac95941/4.m3u8
 
 #EXTINF:-1 tvg-id="CA1400004AE" tvg-name="12 CTV News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400004AE_20240709T002014SQUARE.png" group-title="News",CTV News SS.
 https://jmp2.uk/stvp-CA1400004AE
@@ -263,8 +262,10 @@ http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/6495/index.m3u8
 # http://23.227.140.75:3050/johnhudson22132@gmail.com/mgSSMPm3mZ/419885
 # #EXTINF:-1 tvg-id="WUTV-DT.us_locals1" tvg-name="15 FOX OG28" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10212_dark_360w_270h.png" group-title="News",FOX
 # http://fl7.moveonjoy.com/FOX_EAST/index.m3u8
-#EXTINF:-1 tvg-id="WUTV-DT.us_locals1" tvg-name="15 FOX 29 (WUTV) BUFFALO OG28" tvg-logo="https://i.ibb.co/xqmPY6V/FOX-wordmark-1.png" group-title="USA" tvg-shift="3",FOX 29 WUTV bgdc.
-http://bgdc.live:25461/biosysinc/90941859/215774
+# #EXTINF:-1 tvg-id="WUTV-DT.us_locals1" tvg-name="15 FOX 29 (WUTV) BUFFALO OG28" tvg-logo="https://i.ibb.co/xqmPY6V/FOX-wordmark-1.png" group-title="USA" tvg-shift="3",FOX 29 WUTV bgdc.
+# http://bgdc.live:25461/biosysinc/90941859/215774
+#EXTINF:-1 tvg-id="WUTV-DT.us_locals1" tvg-name="15 FOX 29 (WUTV) BUFFALO OG28" tvg-logo="https://i.ibb.co/xqmPY6V/FOX-wordmark-1.png" group-title="USA" tvg-shift="3",FOX 29 WUTV tvsen6.
+https://tvsen6.aynaott.com/fox5/index.m3u8
 # #EXTINF:-1 tvg-id="WUTV-DT.us_locals1" tvg-name="15 FOX 29 (WUTV) BUFFALO OG28" tvg-logo="https://i.ibb.co/xqmPY6V/FOX-wordmark-1.png" group-title="USA" tvg-shift="3",FOX 29 WUTV kytv.
 # http://kytv.xyz:80/brendan1/brendan1/517314.ts
 
@@ -1127,8 +1128,10 @@ http://lunar.pm:8080/Tedandjon/Together2/25724
 
 # #EXTINF:-1 tvg-id="65d92a8c8b24c80008e285c0" tvg-name="21 BBC News" tvg-logo="https://i.ibb.co/kDW3BtT/BBC-News-Logo-wine-1.png" group-title="News",BBC News pluto.
 # https://jmp2.uk/plu-65d92a8c8b24c80008e285c0.m3u8
-#EXTINF:-1 tvg-id="65d92a8c8b24c80008e285c0" tvg-name="21 BBC News" tvg-logo="https://i.ibb.co/kDW3BtT/BBC-News-Logo-wine-1.png" group-title="News",BBC News bgdc.
-http://bgdc.live:25461/biosysinc/90941859/10375
+# #EXTINF:-1 tvg-id="65d92a8c8b24c80008e285c0" tvg-name="21 BBC News" tvg-logo="https://i.ibb.co/kDW3BtT/BBC-News-Logo-wine-1.png" group-title="News",BBC News bgdc.
+# http://bgdc.live:25461/biosysinc/90941859/10375
+#EXTINF:-1 tvg-id="65d92a8c8b24c80008e285c0" tvg-name="21 BBC News" tvg-logo="https://i.ibb.co/kDW3BtT/BBC-News-Logo-wine-1.png" group-title="News",BBC News xumo.
+https://d3pxo1qcgzxtxs.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-linear-amc-hlsv3/11e5fc40-66ff-4670-a4c5-bacf24feb307/5.m3u8
 
 #EXTINF:-1 tvg-id="I425.113876.schedulesdirect.org" tvg-name="HLN USATV" tvg-logo="https://i.ibb.co/Vj4Fsxg/HLNLogo2023-1.png" group-title="Canada",HLN 23.237
 http://23.237.104.106:8080/USA_HLN/index.m3u8
@@ -2268,8 +2271,8 @@ https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99951192
 #EXTINF:-1 channel-id="636c2b3c55d2e700074105c4-us" tvg-id="636c2b3c55d2e700074105c4" tvg-chno="3400" tvg-name="PBS Antiques Roadshow" tvg-logo="https://images.pluto.tv/channels/636c2b3c55d2e700074105c4/colorLogoPNG.png" group-title="Unlimited Series",Antiques Roadshow
 https://jmp2.uk/plu-636c2b3c55d2e700074105c4.m3u8
-#EXTINF:-1 tvg-id="686d61503484d6073283059d" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBB1600006RS_20220713T034338SQUARE.png_20220713034339.png" group-title="Unlimited Series",Are We There Yet? tubi.
-https://live-manifest.production-public.tubi.io/live/07831268-bf32-40d9-9c08-0ee6df28cbed/playlist.m3u8
+#EXTINF:-1 tvg-id="686d61503484d6073283059d" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBB1600006RS_20220713T034338SQUARE.png_20220713034339.png" group-title="Unlimited Series",Are We There Yet? xumo.
+https://live-content.xumo.com/2795/content/XM00IL9FSVFVYE/23339606/master.m3u8
 #EXTINF:-1 tvg-id="655f2ee6c0fc88000877d26c" tvg-chno="1460" tvg-name="Bar Rescue" tvg-logo="https://images.pluto.tv/channels/60a3d889a5b3690008dc7fe8/colorLogoPNG.png" group-title="Unlimited Series",Bar Rescue pluto.
 https://jmp2.uk/plu-60a3d889a5b3690008dc7fe8.m3u8
 #EXTINF:-1 channel-id="62bdae69a47b6c00076af298" tvg-id="62bdae69a47b6c00076af298" tvg-chno="301" tvg-name="Baywatch" tvg-logo="https://images.pluto.tv/channels/62bdae69a47b6c00076af298/colorLogoPNG.png" group-title="Unlimited Series",Baywatch

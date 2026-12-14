@@ -26,7 +26,7 @@ M3U_FOLDERS = [
 OUTPUT_FOLDER = "/Volumes/Kyle4tb1223/_Android/_M3U/____Fetched/Channels"
 
 GROUP_KEYWORDS = [] # 1. Standalone search purely for the group-title tag
-KEYWORDS = ["MS Now"] # 2. Keywords to search within the channel name / meta
+KEYWORDS = ["CTV"] # 2. Keywords to search within the channel name / meta
 SERVER_KEYWORDS = []
 
 KEYWORDS_MAP = {
@@ -158,13 +158,38 @@ def process_channel(candidate_dict):
 # ---------------------
 # PARSING & MATCHING ENGINE
 # ---------------------
+
 def run_keyword_search():
     m3u_files = []
+
+    # RECURSIVE SOURCE PLAYLIST DISCOVERY
+    output_folder_abs = os.path.abspath(OUTPUT_FOLDER)
+
     for folder in M3U_FOLDERS:
         if os.path.isdir(folder):
-            folder_files = glob.glob(os.path.join(folder, "*.m3u")) + glob.glob(os.path.join(folder, "*.m3u8"))
-            m3u_files.extend(folder_files)
-            print(f"📂 Found {len(folder_files)} playlists in: {folder}")
+            folder_files = (
+                glob.glob(os.path.join(folder, "**", "*.m3u"), recursive=True)
+                + glob.glob(os.path.join(folder, "**", "*.m3u8"), recursive=True)
+            )
+
+            # Exclude previously generated output playlists
+            for file_path in folder_files:
+                file_abs = os.path.abspath(file_path)
+
+                try:
+                    if os.path.commonpath([file_abs, output_folder_abs]) == output_folder_abs:
+                        continue
+                except ValueError:
+                    pass
+
+                m3u_files.append(file_path)
+
+            print(f"📂 Found {len(m3u_files)} playlists so far (including subfolders) in: {folder}")
+
+    # Remove duplicate file paths
+    m3u_files = sorted(set(m3u_files))
+
+    print(f"\n📚 TOTAL UNIQUE PLAYLISTS: {len(m3u_files)}\n")
 
     if not m3u_files:
         print("Error: No source .m3u or .m3u8 files located in configured directories.")
@@ -172,6 +197,7 @@ def run_keyword_search():
 
     # Prioritise GROUP_KEYWORDS, then KEYWORDS, then fallback
     is_group_search = False
+
     if GROUP_KEYWORDS:
         targets = GROUP_KEYWORDS
         is_group_search = True
@@ -191,7 +217,7 @@ def run_keyword_search():
     for target in targets:
         print(f"🎯 TARGET: {target}")
         print("Parsing local files...")
-        
+
         candidates = []
         target_lower = target.lower()
 
@@ -203,9 +229,13 @@ def run_keyword_search():
                 continue
 
             lines = content.splitlines()
+
             for i, line in enumerate(lines):
                 if line.startswith("#EXTINF"):
-                    url = lines[i + 1].strip() if (i + 1 < len(lines) and not lines[i + 1].startswith("#")) else None
+                    url = lines[i + 1].strip() if (
+                        i + 1 < len(lines) and not lines[i + 1].startswith("#")
+                    ) else None
+
                     if not url:
                         continue
 
@@ -215,20 +245,23 @@ def run_keyword_search():
                         continue
 
                     matched = False
-                    
+
                     # Explicit group-title string matching
                     if is_group_search:
                         group_match = re.search(r'group-title="([^"]+)"', line, re.IGNORECASE)
+
                         if group_match:
                             group_value_lower = group_match.group(1).lower()
+
                             if STRICT_MATCH:
                                 pattern = rf"(?:^|[^a-zA-Z0-9]){re.escape(target_lower)}(?:$|[^a-zA-Z0-9])"
                                 matched = bool(re.search(pattern, group_value_lower))
                             else:
                                 matched = target_lower in group_value_lower
+
                     else:
                         # Standard Channel Name / Global Fallback Match Logic
-                        if target == "Channels":  
+                        if target == "Channels":
                             matched = True
                         else:
                             if STRICT_MATCH:
@@ -239,6 +272,7 @@ def run_keyword_search():
 
                     if matched:
                         domain_match = re.search(r'https?://([^:/\s]+)', url)
+
                         if domain_match:
                             domain = domain_match.group(1)
                             server_name = domain.split('.')[0]
@@ -246,61 +280,81 @@ def run_keyword_search():
                         else:
                             modified_line = line.strip()
 
-                        candidates.append({'extinf': modified_line, 'url': url})
+                        candidates.append({
+                            'extinf': modified_line,
+                            'url': url
+                        })
 
         # Safeguard dictionary conversion to static array list
         unique_candidates = list({c['url']: c for c in candidates}.values())
         total_found = len(unique_candidates)
+
         print(f"Found {total_found} matches. Starting live check...")
 
         if total_found == 0:
             print(f"⚠️ No matches found for target: {target}\n")
             continue
-            
-        # 🌟 LIVE CHECK PROCESSING SYSTEM (IDE-COMPATIBLE STATS WRITER)
+
+        # LIVE CHECK PROCESSING SYSTEM
         live_channels = []
-        max_workers = 30  
-        
-        print(f"Checking {total_found} streams in parallel using {max_workers} threads...", flush=True)
-        
+        max_workers = 30
+
+        print(
+            f"Checking {total_found} streams in parallel using {max_workers} threads...",
+            flush=True
+        )
+
         checked_count = 0
-        # Print a progress line every N channels to prevent terminal scrolling
-        print_interval = max(1, total_found // 20)  # Updates roughly 20 times total (every 5%)
+        print_interval = max(1, total_found // 20)
 
         with ThreadPoolExecutor(max_workers=max_workers) as executor:
             results = executor.map(process_channel, unique_candidates)
-            
+
             for res in results:
                 checked_count += 1
+
                 if res:
                     live_channels.append(res)
-                
-                # Only print a normal line when hitting an interval step, or on the final item
+
                 if checked_count % print_interval == 0 or checked_count == total_found:
                     percent = (checked_count / total_found) * 100
-                    print(f" -> [{percent:5.1f}%] Processed {checked_count}/{total_found} channels... (Live found: {len(live_channels)})", flush=True)
+                    print(
+                        f" -> [{percent:5.1f}%] Processed "
+                        f"{checked_count}/{total_found} channels... "
+                        f"(Live found: {len(live_channels)})",
+                        flush=True
+                    )
 
         print("Verification complete.")
 
-        # 🌟 STORAGE ENGINE
+        # STORAGE ENGINE
         if live_channels:
             os.makedirs(OUTPUT_FOLDER, exist_ok=True)
-            # Remove any dangerous punctuation from target to prevent file path generation errors
-            safe_target_name = "".join([c for c in target if c.isalnum() or c == ' ']).rstrip()
-            output_file = os.path.join(OUTPUT_FOLDER, f"{safe_target_name}_{datestamp}.m3u")
-            
+
+            safe_target_name = "".join(
+                [c for c in target if c.isalnum() or c == ' ']
+            ).rstrip()
+
+            output_file = os.path.join(
+                OUTPUT_FOLDER,
+                f"{safe_target_name}_{datestamp}.m3u"
+            )
+
             try:
                 with open(output_file, 'w', encoding='utf-8') as out_f:
                     out_f.write("#EXTM3U\n")
+
                     for channel in live_channels:
                         out_f.write(f"{channel['extinf']}\n")
                         out_f.write(f"{channel['url']}\n")
+
                 print(f"💾 File successfully saved to: {output_file}\n", flush=True)
+
             except Exception as e:
-                print(f"❌ Error writing output file: {e}\n", flush=True)
+                print(f"❌ Error writing file: {e}\n", flush=True)
+
         else:
             print("⚠️ No live streams survived verification. Skipping file save.\n", flush=True)
-
 
 # ---------------------
 # MAIN RUNTIME BLOCK
