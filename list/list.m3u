@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 18 500 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 18 522 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="OMNI.Vancouver.ca" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/spQ9FxW7/OMNI1-Vancouver-horizontal.png" group-title="Canada",OMNI Jan 28 657 am 1tv. (1tv Exp Jun 27, 2026)
 # http://fortv.cc:8080/U3qraJ/182044/57365
@@ -1278,8 +1278,10 @@ http://tv14s.xyz:8080/BenA@443/443@6377/10252
 # http://xxip25.top:8080/Randynj42@gmail.com/D8568837838C/57430
 # #EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" tvg-name="Game Show Network" tvg-logo="https://i.ibb.co/8x4tXvP/Game-Show-Network-2018-1.png" group-title="Game Shows",US Game Show Network kyt.
 # http://kytv.xyz:80/brendan1/brendan1/181956.ts
-#EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" tvg-name="Game Show Network" tvg-logo="https://i.ibb.co/8x4tXvP/Game-Show-Network-2018-1.png" group-title="Game Shows",US Game Show Network tv14s.
-http://tv14s.xyz:8080/BenA@443/443@6377/57430
+# #EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" tvg-name="Game Show Network" tvg-logo="https://i.ibb.co/8x4tXvP/Game-Show-Network-2018-1.png" group-title="Game Shows",US Game Show Network tv14s.
+# http://tv14s.xyz:8080/BenA@443/443@6377/57430
+#EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" tvg-name="Game Show Network" tvg-logo="https://i.ibb.co/8x4tXvP/Game-Show-Network-2018-1.png" group-title="Game Shows",US Game Show Network a-cdn.
+https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GameTV.Canada.ca2" tvg-name="Game TV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/game-tv-ca.png?raw=true" group-title="Game Shows",GameTV xv5.
 http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/6476/index.m3u8
@@ -1287,7 +1289,7 @@ http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/6476/index.m3u8
 # http://bgdc.live:25461/biosysinc/90941859/190882
 # #EXTINF:-1 tvg-id="GameTV.Canada.ca2" tvg-name="Game TV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/game-tv-ca.png?raw=true" group-title="Game Shows",GameTV kyt.
 # http://kytv.xyz:80/brendan1/brendan1/181957.ts
-#EXTINF:-1 tvg-id="" tvg-name="Game TV" tvg-logo="https://i.ibb.co/cKcYt5yw/game-plus-1.png" group-title="Game Shows",Game+ xv5.
+#EXTINF:-1 tvg-id="" tvg-name="Game TV" tvg-logo="https://i.ibb.co/cKcYt5yw/game-plus-1.png" group-title="Game Shows",Game+ a-cdn.
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 # #EXTINF:-1 tvg-id="TVO.ca2" tvg-name="tV Ontario HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tvo-ca.png?raw=true" group-title="Canada",TV Ontario 1tv.
 # http://tv14s.xyz:8080/BenA@443/443@6377/57369
@@ -1349,8 +1351,10 @@ http://kytv.xyz:80/brendan1/brendan1/176267.ts
 # http://tvmate.icu:8080/0Ru8WD/642274/57380
 # #EXTINF:-1 tvg-id="I149.60048.schedulesdirect.org" tvg-name="67 Cartoon Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/boomerang-ca.png?raw=true" group-title="Kids",Boomerang kst.
 # http://kstv.us:8080/live/4VUyfZBQzk/95104974615/40763.rtmp
-#EXTINF:-1 tvg-id="I149.60048.schedulesdirect.org" tvg-name="67 Cartoon Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/boomerang-ca.png?raw=true" group-title="Kids",Boomerang tv14s.
-http://tv14s.xyz:8080/BenA@443/443@6377/14741
+# #EXTINF:-1 tvg-id="I149.60048.schedulesdirect.org" tvg-name="67 Cartoon Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/boomerang-ca.png?raw=true" group-title="Kids",Boomerang tv14s.
+# http://tv14s.xyz:8080/BenA@443/443@6377/14741
+#EXTINF:-1 tvg-id="I149.60048.schedulesdirect.org" tvg-name="67 Cartoon Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/boomerang-ca.png?raw=true" group-title="Kids",Boomerang 23.
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 
 # #EXTINF:-1 tvg-id="Treehouse.ca2" tvg-name="68 Treehouse" tvg-logo="https://i.ibb.co/6vhKmNL/Treehouse-TV-logo-1.png" group-title="Kids",Treehouse .23
 # http://23.227.140.75:3050/johnhudson22132@gmail.com/mgSSMPm3mZ/418520
@@ -1751,10 +1755,14 @@ http://kytv.xyz:80/brendan1/brendan1/3195642.ts
 # http://23.227.140.75:3050/johnhudson22132@gmail.com/mgSSMPm3mZ/418081
 # #EXTINF:-1 tvg-id="5.StarMAX.HD.East.us2" tvg-name="5 StarMax" tvg-logo="https://i.ibb.co/TB4mSvTk/5-Star-Max-2011-1.png" group-title="Movies",5 StarMax ns1.
 # http://nodns1.top:8080/7681729957768199/899fa5156a0d/50416
-#EXTINF:-1 tvg-id="5.StarMAX.HD.East.us2" tvg-name="5 StarMax" tvg-logo="https://i.ibb.co/TB4mSvTk/5-Star-Max-2011-1.png" group-title="Movies",5 StarMax ott.
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=81a74ef0cf71e28d5d9bc55d5fd7921a:884e89f90a9f5cbaaa5c2a451e1d8f86
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/yfo5p7nmtt/out/v1/fdce98358ffb47c9b6314feb9cfeda3f/cenc.mpd
+
+# #EXTINF:-1 tvg-id="5.StarMAX.HD.East.us2" tvg-name="5 StarMax" tvg-logo="https://i.ibb.co/TB4mSvTk/5-Star-Max-2011-1.png" group-title="Movies",5 StarMax ott.
+# #KODIPROP:inputstream.adaptive.license_type=clearkey
+# #KODIPROP:inputstream.adaptive.license_key=81a74ef0cf71e28d5d9bc55d5fd7921a:884e89f90a9f5cbaaa5c2a451e1d8f86
+# https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/yfo5p7nmtt/out/v1/fdce98358ffb47c9b6314feb9cfeda3f/cenc.mpd
+#EXTINF:-1 tvg-id="5.StarMAX.HD.East.us2" tvg-name="5 StarMax" tvg-logo="https://i.ibb.co/TB4mSvTk/5-Star-Max-2011-1.png" group-title="Movies",5 StarMax 23.
+http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+
 # #EXTINF:-1 tvg-id="5.StarMAX.HD.East.us2" tvg-name="5 StarMax" tvg-logo="https://i.ibb.co/TB4mSvTk/5-Star-Max-2011-1.png" group-title="Movies",5 StarMax 23.237
 # http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 
