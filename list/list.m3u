@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 18 522 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 19 1013 a tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="OMNI.Vancouver.ca" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/spQ9FxW7/OMNI1-Vancouver-horizontal.png" group-title="Canada",OMNI Jan 28 657 am 1tv. (1tv Exp Jun 27, 2026)
 # http://fortv.cc:8080/U3qraJ/182044/57365
@@ -1109,8 +1109,10 @@ http://tv14s.xyz:8080/canglobaltv3/globe1344/135794
 # https://a1xs.vip/300008
 # #EXTINF:-1 tvg-id="MSNBC.HD.us2" tvg-name="MSNBC" tvg-logo="https://i.ibb.co/NczymLk/MS-Now-stacked.png" group-title="News",MS NOW tv14s.
 # http://tv14s.xyz:8080/BenA@443/443@6377/47332
-#EXTINF:-1 tvg-id="MSNBC.HD.us2" tvg-name="MSNBC" tvg-logo="https://i.ibb.co/NczymLk/MS-Now-stacked.png" group-title="News",MS NOW tv14s.
-http://tv14s.xyz:8080/1R9F9u/581580/21376
+# #EXTINF:-1 tvg-id="MSNBC.HD.us2" tvg-name="MSNBC" tvg-logo="https://i.ibb.co/NczymLk/MS-Now-stacked.png" group-title="News",MS NOW tv14s.
+# http://tv14s.xyz:8080/1R9F9u/581580/21376
+#EXTINF:-1 tvg-id="MSNBC.HD.us2" tvg-name="MSNBC" tvg-logo="https://i.ibb.co/NczymLk/MS-Now-stacked.png" group-title="News",MS NOW xtreamview.
+http://xtreamview.net:80/play/8IoF8OPXjNm--ocohSCYnYEpmr2geZHbIp3XlDL0g_8
 #EXTINF:-1 tvg-id="MSNBC.HD.us2" tvg-name="MSNBC" tvg-logo="https://i.ibb.co/NczymLk/MS-Now-stacked.png" group-title="News",MS NOW cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 # #EXTINF:-1 tvg-id="MSNBC.HD.us2" tvg-name="02 MSNBC" tvg-logo="https://i.ibb.co/NczymLk/MS-Now-stacked.png" group-title="News",MS NOW tvp.
@@ -1135,8 +1137,10 @@ http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/962/index.m3u8
 
 # #EXTINF:-1 tvg-id="I357.26849.schedulesdirect.org" tvg-name="US CNBC World" tvg-logo="https://i.ibb.co/dGHj9tn/CNBC-World-3.png" group-title="News",US CNBC World xip.
 # http://xxip25.top:8080/13yXsS/001616/20860
-#EXTINF:-1 tvg-id="I357.26849.schedulesdirect.org" tvg-name="US CNBC World" tvg-logo="https://i.ibb.co/dGHj9tn/CNBC-World-3.png" group-title="News",US CNBC World lunar.
-http://lunar.pm:8080/Tedandjon/Together2/25724
+# #EXTINF:-1 tvg-id="I357.26849.schedulesdirect.org" tvg-name="US CNBC World" tvg-logo="https://i.ibb.co/dGHj9tn/CNBC-World-3.png" group-title="News",US CNBC World lunar.
+# http://lunar.pm:8080/Tedandjon/Together2/25724
+#EXTINF:-1 tvg-id="I357.26849.schedulesdirect.org" tvg-name="US CNBC World" tvg-logo="https://i.ibb.co/dGHj9tn/CNBC-World-3.png" group-title="News",US CNBC World kytv.
+http://kytv.xyz:80/brendan1/brendan1/1846793.ts
 
 
 # #EXTINF:-1 tvg-id="65d92a8c8b24c80008e285c0" tvg-name="21 BBC News" tvg-logo="https://i.ibb.co/kDW3BtT/BBC-News-Logo-wine-1.png" group-title="News",BBC News pluto.
@@ -1228,8 +1232,10 @@ http://tv14s.xyz:8080/canglobaltv3/globe1344/46722
 
 # #EXTINF:-1 tvg-id="CuriosityStream.us2" tvg-name="Curiosity Stream" tvg-logo="https://i.ibb.co/k6zXzNc/Curiosity-Stream-White.png" group-title="Documentaries",US Curiosity Stream
 # http://fl7.moveonjoy.com/Curiosity_Stream/index.m3u8
-#EXTINF:-1 tvg-id="CuriosityStream.us2" tvg-name="Curiosity Stream" tvg-logo="https://i.ibb.co/k6zXzNc/Curiosity-Stream-White.png" group-title="Documentaries",US Curiosity Stream
-https://amg00170-curiositystream-amg00170c3-rakuten-us-2289.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynowrow-rakutenus/playlist.m3u8
+# #EXTINF:-1 tvg-id="CuriosityStream.us2" tvg-name="Curiosity Stream" tvg-logo="https://i.ibb.co/k6zXzNc/Curiosity-Stream-White.png" group-title="Documentaries",US Curiosity Stream
+# https://amg00170-curiositystream-amg00170c3-rakuten-us-2289.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynowrow-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="CuriosityStream.us2" tvg-name="Curiosity Stream" tvg-logo="https://i.ibb.co/k6zXzNc/Curiosity-Stream-White.png" group-title="Documentaries",US Curiosity Stream dzcunuwf.
+http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/521125
 
 # #EXTINF:-1 tvg-id="Smithsonian.Channel.Canada.ca" tvg-name="Smithsonian" tvg-logo="https://blueantmedia.com/wp-content/uploads/2020/04/Smithsonian-Transparent.png" group-title="Documentaries",Smithsonian 23.
 # http://23.227.140.75:3050/johnhudson22132@gmail.com/mgSSMPm3mZ/418509
@@ -1247,8 +1253,10 @@ https://amg00170-curiositystream-amg00170c3-rakuten-us-2289.playouts.now.amagi.t
 # http://trytv.icu:8080/96066144/96066144/47369
 # #EXTINF:-1 tvg-id="Smithsonian.HD.Network.us2" tvg-name="US Smithsonian (East)" tvg-logo="https://blueantmedia.com/wp-content/uploads/2020/04/Smithsonian-Transparent.png" group-title="Documentaries",US Smithsonian bgdc.    
 # http://bgdc.live:25461/biosysinc/90941859/10442
-#EXTINF:-1 tvg-id="Smithsonian.HD.Network.us2" tvg-name="US Smithsonian (East)" tvg-logo="https://blueantmedia.com/wp-content/uploads/2020/04/Smithsonian-Transparent.png" group-title="Documentaries",US Smithsonian tv14s.    
-http://tv14s.xyz:8080/BenA@443/443@6377/47369
+# #EXTINF:-1 tvg-id="Smithsonian.HD.Network.us2" tvg-name="US Smithsonian (East)" tvg-logo="https://blueantmedia.com/wp-content/uploads/2020/04/Smithsonian-Transparent.png" group-title="Documentaries",US Smithsonian tv14s.    
+# http://tv14s.xyz:8080/BenA@443/443@6377/47369
+#EXTINF:-1 tvg-id="Smithsonian.HD.Network.us2" tvg-name="US Smithsonian (East)" tvg-logo="https://blueantmedia.com/wp-content/uploads/2020/04/Smithsonian-Transparent.png" group-title="Documentaries",US Smithsonian kytv.    
+http://kytv.xyz:80/brendan1/brendan1/175930.ts
 
 # #EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA Network USATV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/1280px-USA_Network_logo_%282016%29.svg.png" group-title="USA",US USA Network   
 # http://fl7.moveonjoy.com/USA_Network/index.m3u8
@@ -1671,8 +1679,10 @@ http://kytv.xyz:80/brendan1/brendan1/176056.ts
 # http://fl7.moveonjoy.com/SHOWTIME_2/index.m3u8
 # #EXTINF:-1 tvg-id="I547.11116.schedulesdirect.org" tvg-name="Showtime 2 East" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-2-us.png?raw=true" group-title="Movies",Showtime 2 MJI.
 # http://212.102.60.231/SHOWTIME_2/index.m3u8
-#EXTINF:-1 tvg-id="I547.11116.schedulesdirect.org" tvg-name="Showtime 2 East" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-2-us.png?raw=true" group-title="Movies",Showtime 2 tvm.
-http://tvmate.icu:8080/0Ru8WD/642274/13219
+# #EXTINF:-1 tvg-id="I547.11116.schedulesdirect.org" tvg-name="Showtime 2 East" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-2-us.png?raw=true" group-title="Movies",Showtime 2 tvm.
+# http://tvmate.icu:8080/0Ru8WD/642274/13219
+#EXTINF:-1 tvg-id="I547.11116.schedulesdirect.org" tvg-name="Showtime 2 East" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-2-us.png?raw=true" group-title="Movies",Showtime 2 dalive.
+https://dalive.site:443/Sarita/Sarita/420400
 
 # #EXTINF:-1 tvg-id="xxxxxxx" tvg-name="SHOxBET / Showtime Beyond" tvg-logo="https://i.ibb.co/s1C66SV/SHO-x-BET-1.png" group-title="Movies",SHOxBET cdn1h.
 # http://cdn1host.online:2999/xman2/hhqgjFfHXF/1619
@@ -2262,6 +2272,8 @@ https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 https://jmp2.uk/plu-6176f39e709f160007ec61c3.m3u8
 #EXTINF:-1 tvg-id="Stirr4KTravelTV.us" tvg-logo="https://qqcdnpictest.mxplay.com/pic/3193.DistroTv.in/en/1x1/208x208/test_pic1690462555214.webp" group-title="Documentaries",4K Travel TV
 https://streams2.sofast.tv/ptnr-stirr/genre-Travel/lang-English/ctgr-Travel/title-4K-TRAVEL-TV-ENG/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
+#EXTINF:-1 tvg-id="AM061916" tvg-logo="https://tcl-channel-cdn.ideonow.com/static/channel/AM061916/14414003847477798-50_Cent_Action_SC_logo_color.jpg" group-title="Movies",50 Cent Action
+https://amg00353-amg00353c49-tclideo-na-10959.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-50centaction-tclideona/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&brand_name=TCL&cb=1797248897&channel_name=50+Cent+Action&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&ic=REPLACE_ME&ifa_type=REPLACE_ME&mute=0&network_name=TCL&placement=1&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-
 #EXTINF:-1 tvg-id="5f4d878d3d19b30007d2e782" tvg-logo="https://i.imgur.com/mgXeEE4.png" group-title="Movies",70s Cinema pluto.
 https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
 #EXTINF:-1 tvg-id="5ca525b650be2571e3943c63" tvg-logo="https://i.ibb.co/7tgJ4Y25/80s-rewind-stack.png" group-title="Movies",80s Rewind pluto.
@@ -2442,8 +2454,8 @@ http://kytv.xyz:80/brendan1/brendan1/2903288.ts
 #EXTINF:-1 tvg-name="24/7 FAMILY MATTERS" tvg-logo="https://image.tmdb.org/t/p/w500/gZqs0wj2QlMxwBbabIlo3C8hpr0.png" group-title="Limited Series",Family Matters kytv.
 http://kytv.xyz:80/brendan1/brendan1/388809.ts
 
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-6490c01f3b3ce9e1aaad95be" tvg-name="Fashion TV" tvg-logo="https://8upload.com/image/67e23b7d5c6b9/fashionhdhilay.png" group-title="Unlimited Series",FashionTV 4k plex.
-https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=jwWRJxT57XDj_mnibDDv
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-6490c01f3b3ce9e1aaad95be" tvg-name="Fashion TV" tvg-logo="https://8upload.com/image/67e23b7d5c6b9/fashionhdhilay.png" group-title="Unlimited Series",FashionTV 4k rakuten.
+https://amg01546-amg01546c1-rakuten-gb-9592.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01546-fashiontv-fashiontv-rakutengb/playlist.m3u8?ads_amagi_channel_id=1060&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=hobbies&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=7&ads_rtv_channel_name=fashion-tv_uk&ads_rtv_content_id=1279&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=cffefcf5-2b0d-44e8-9408-fe7fed6d89f5&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-64106a1075be345a863fe0d7" tvg-logo="https://i.ibb.co/NdPqspFc/Fifth-Gear.png" group-title="Automotive",Fifth Gear xumo.
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99951207
 #EXTINF:-1 tvg-id="CAAJ2700014EE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200020ID_20240520T222641SQUARE.png" group-title="Movies",FilmRise Action xumo.
@@ -2520,6 +2532,8 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-61f0489a3f2259f988094ddb.m3u8
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991176
 #EXTINF:-1 tvg-name="24/7 KEEPING UP WITH THE KARDASHIANS" tvg-logo="https://occ-0-8407-92.1.nflxso.net/dnm/api/v6/LmEnxtiAuzezXBjYXPuDgfZ4zZQ/AAAABdtTUiaof7IpxUiPztC0X9IBfznAcklOtBzD6aVkFooTKSFYE5ZZIPLhmC7BR5ixQ87mbyl_qiJQ2YyoKSQ2j7l3IvgXNoKqxMtfuUd48vTy.png" group-title="Limited Series",Keeping Up with the Kardashians 1tv.
 http://tv14s.xyz:8080/BenA@443/443@6377/66403
+#EXTINF:-1 tvg-id="XU646871" tvg-logo="https://tcl-channel-cdn.ideonow.com/static/channel/XU646871/1745951896390144577-ChannelLogoBackground_WithLogo_FilmRiseKimsConvenience_1920x1920.jpg" group-title="Unlimited Series",Kim's Convenience tcl.
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88884585/hls/master.m3u8?ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D&ads._fw_content_category=IAB1-5&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_coppa=0&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_h_x_country=US&ads._fw_is_lat=%5BLMT%5D&ads._fw_player_height=1080&ads._fw_player_width=1920&ads._fw_us_privacy=1YN-&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads.caid=FilmRise&ads.csid=tcl2_us_kimsconvenience_ssai&ads.genre=Action%252CAdventure%252CComedy%252CCrime%252CDrama%252CFamily%252CFantasy%252CHorror%252CMystery%252CRomance%252CSci-Fi%252CThriller%252CWar%252CWestern%252CSuperhero&ads.xumo_channelId=88884585&ads.xumo_channelName=FilmRise&ads.xumo_contentId=5&ads.xumo_contentName=FilmRise&ads.xumo_ifa=%5BIFA%5D&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_providerId=5&ads.xumo_providerName=FilmRise&ads.xumo_streamId=88884585&declaredCC1Language=en&includeAssetTags=true
 #EXTINF:-1 tvg-id="6132619f9ddaa50007e7dd86" tvg-chno="105" tvg-name="King of Queens" tvg-logo="https://images.pluto.tv/channels/62f4f414c2ba130007f8b24e/colorLogoPNG.png" group-title="Unlimited Series",King of Queens pluto.
 https://jmp2.uk/plu-62f4f414c2ba130007f8b24e.m3u8
 #EXTINF:-1 tvg-id="8ba514251e1a58b7b53368177baa1041" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400002DI_20240131T021510SQUARE.png_20240131021510.png" group-title="Documentaries",Law & Crime roku.
@@ -2737,6 +2751,8 @@ https://live-manifest.production-public.tubi.io/live/13228e92-c0a2-4c7f-b3f5-a35
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88814559/hls/master.m3u8?ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D&ads._fw_content_category=IAB12&ads._fw_content_genre=news&ads._fw_content_language=en&ads._fw_content_rating=tv-g&ads._fw_coppa=0&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_h_x_country=US&ads._fw_is_lat=%5BLMT%5D&ads._fw_player_height=1080&ads._fw_player_width=1920&ads._fw_us_privacy=1YN-&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads.caid=TodayAllDay&ads.csid=tcl2_us_todayallday_ssai&ads.xumo_channelId=88814559&ads.xumo_channelName=TodayAllDay&ads.xumo_contentId=179&ads.xumo_contentName=TodayAllDay&ads.xumo_ifa=%5BIFA%5D&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_providerId=179&ads.xumo_providerName=TodayAllDay&ads.xumo_streamId=88814559&declaredCC1Language=en&includeAssetTags=true
 #EXTINF:-1 tvg-id="DEBA3300030O1" tvg-name="Trace Urban" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9a/Traceurban2022.png" group-title="Music",Trace Urban
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="WU420494" tvg-logo="https://tcl-channel-cdn.ideonow.com/static/channel/WU420494/1698212918390179581-logo_color.png" group-title="True Crime",TruBlu
+https://5b53689367b9416f8a130fcca166455b.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/TCLTVPlus_TruBlu/playlist.m3u8?ads.app_bundle=%7BAPP_BUNDLE%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.consent=&ads.coppa=0&ads.custom=&ads.device_id=%7BDEVICE_ID%7D&ads.device_make=%7BDEVICE_MAKE%7D&ads.device_model=%7BDEVICE_MODEL%7D&ads.dnt=%7BDNT%7D&ads.gdpr=0&ads.givn=&ads.ifa_type=%7BIFA_TYPE%7D&ads.language=%7BLANGUAGE%7D&ads.u_paln=&ads.us_privacy=1YN-&ads.wurl_channel=1565&ads.wurl_name=TruBlu
 #EXTINF:-1 tvg-id="US1900002QK" tvg-logo="https://i.ibb.co/kyqRH2h/universal-monsters.png" group-title="Unlimited Series",Universal Monsters
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951264/hls/master.m3u8?ads.xumo_channelId=99951264
 #EXTINF:-1 tvg-id="USBB1500001GD" tvg-logo="https://i.ibb.co/X88MprJ/usa-today.png" group-title="News",USA Today plex.
@@ -2761,6 +2777,8 @@ https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
 https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8
 #EXTINF:-1 tvg-id="USBB4400018LR" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3000001QB_20230913T031548SQUARE.png_20230913031549.png" group-title="Unlimited Series",Wipeout Xtra tubi.
 https://live-manifest.production-public.tubi.io/live/ea70dfb3-0a75-4ca1-9151-476fb43f6230/playlist.m3u8
+#EXTINF:-1 tvg-id="AM772391" tvg-logo="https://tcl-channel-cdn.ideonow.com/static/channel/AM772391/13288092588610699-Wheels___Steel_SC_logo_color.png" group-title="Documentary",Wheels & Steel
+https://amg01775-amg01775c2-amgplt0093.playout.now3.amagi.tv/playlist/amg01775-amg01775c2-amgplt0093/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_domain=REPLACE_ME&app_name=REPLACE_ME&app_package=REPLACE_ME&app_store_url=REPLACE_ME&app_version=REPLACE_ME&brand_name=TCL&cb=1797248903&channel_name=Wheels+%26+Steel&content_livestream=REPLACE_ME&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&gpp=REPLACE_ME&gpp_sid=REPLACE_ME&ic=REPLACE_ME&idtype=REPLACE_ME&ifa_type=REPLACE_ME&inv_partner_domain=REPLACE_ME&is_lat=REPLACE_ME&iu=REPLACE_ME&lmt=REPLACE_ME&mute=0&network_name=TCL&operating_system=REPLACE_ME&placement=1&pod_ad_slots=REPLACE_ME&prodq=REPLACE_ME&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-
 #EXTINF:-1 tvg-id="5616f9c0ada51f8004c4b091" tvg-name="World Poker Tour" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200013IH_20230823T001850SQUARE.png_20230823001851.png" group-title="Unlimited Series",World Poker Tour pluto.
 https://jmp2.uk/plu-62ea4b755e8e770007387b79.m3u8
 #EXTINF:-1 tvg-id="CABC2300002VB" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900023QJ_20220427T054726SQUARE.png_20220427054727.png" group-title="Unlimited Series",Xplore roku.
@@ -2769,7 +2787,8 @@ https://jmp2.uk/rok-f230a0c3f7ba5804b42d88f5d3c20002.m3u8
 https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-5f170f01b898490041b49dd1.m3u8
 #EXTINF:-1 tvg-id="Young.Hollywood.distro" tvg-logo="https://i.ibb.co/34SBR0J/young-hollywood.png" group-title="Unlimited Series",Young Hollywood
 https://younghollywood-vizio.amagi.tv/playlist.m3u8
-
+#EXTINF:-1 tvg-id="XU106664" tvg-logo="https://tcl-channel-cdn.ideonow.com/static/channel/XU106664/16926906110380105-Z_nation_SC_logo_color.jpg" group-title="Horror",Z Nation
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88884552/hls/master.m3u8?ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D&ads._fw_content_category=IAB1-5&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_coppa=0&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_h_x_country=US&ads._fw_is_lat=%5BLMT%5D&ads._fw_player_height=1080&ads._fw_player_width=1920&ads._fw_us_privacy=1YN-&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads.caid=ZNation&ads.csid=tcl2_us_znation_ssai&ads.genre=Action%252CAdventure%252CComedy%252CCrime%252CDrama%252CFamily%252CFantasy%252CHorror%252CMystery%252CRomance%252CSci-Fi%252CThriller%252CWar%252CWestern%252CSuperhero&ads.xumo_channelId=88884552&ads.xumo_channelName=ZNation&ads.xumo_contentId=5&ads.xumo_contentName=ZNation&ads.xumo_ifa=%5BIFA%5D&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_providerId=5&ads.xumo_providerName=ZNation&ads.xumo_streamId=88884552&declaredCC1Language=en&includeAssetTags=true
 
 
 
