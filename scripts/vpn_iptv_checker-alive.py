@@ -125,16 +125,27 @@ def check_ffprobe():
         print(f"System ffprobe binary mapped at: {shutil.which('ffprobe')}", flush=True)
 
 
-def check_channel_live(url):
+def check_channel_live(url, user_agent=None, referrer=None):
     """Probes stream link configurations using direct ffprobe connection queries."""
     if not url:
         return False
+
+    ua = user_agent or (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    )
+
+    cmd = ["ffprobe", "-v", "error", "-user_agent", ua]
+    if referrer:
+        cmd.extend(["-headers", f"Referer: {referrer}\r\n"])
+    cmd.extend(["-show_streams", url])
+
     try:
         result = subprocess.run(
-            ["ffprobe", "-v", "error", "-show_streams", url],
+            cmd,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
-            timeout=15
+            timeout=25
         )
         return result.returncode == 0
     except (subprocess.TimeoutExpired, Exception):
@@ -155,17 +166,32 @@ def parse_and_check_m3u(m3u_path):
     channel_list = []
     for i, line in enumerate(lines):
         if line.startswith("#EXTINF"):
-            name = line.split(",", 1)[1] if "," in line else "Unknown"
-            url = lines[i + 1] if i + 1 < len(lines) else None
-            
+            name = line.split(",", 1)[1].strip() if "," in line else "Unknown"
+
             # String parsing exclusion filter for 'ott.' elements
             if "ott." in name.lower():
                 continue
-                
-            channel_list.append((name, url))
+
+            url = None
+            user_agent = None
+            referrer = None
+
+            # Scan lines following #EXTINF until the stream URL or next #EXTINF
+            for next_line in lines[i + 1:]:
+                if next_line.startswith("#EXTINF"):
+                    break
+                if next_line.startswith("#EXTVLCOPT:http-user-agent="):
+                    user_agent = next_line.split("=", 1)[1].strip()
+                elif next_line.startswith("#EXTVLCOPT:http-referrer="):
+                    referrer = next_line.split("=", 1)[1].strip()
+                elif not next_line.startswith("#"):
+                    url = next_line
+                    break
+
+            channel_list.append((name, url, user_agent, referrer))
 
     offline_channels = []
-    
+
     with tqdm(
         total=len(channel_list),
         desc="Validating IPTV Streams",
@@ -173,8 +199,8 @@ def parse_and_check_m3u(m3u_path):
         dynamic_ncols=True,
         disable=in_actions
     ) as pbar:
-        for name, url in channel_list:
-            alive = url and not url.startswith("#") and check_channel_live(url)
+        for name, url, user_agent, referrer in channel_list:
+            alive = bool(url) and check_channel_live(url, user_agent, referrer)
             if not alive:
                 status = "Empty URL Argument" if not url else "Offline"
                 offline_channels.append({
@@ -199,12 +225,11 @@ def parse_and_check_m3u(m3u_path):
 
     # Ensure parent folder directory structure paths exist
     os.makedirs(os.path.dirname(LOG_OUTPUT_PATH), exist_ok=True)
-    
+
     with open(LOG_OUTPUT_PATH, "w", encoding="utf-8") as yaml_out:
         yaml.dump(log_payload, yaml_out, default_flow_style=False, sort_keys=False)
-        
-    print(f"Metrics output generated successfully at: {LOG_OUTPUT_PATH}", flush=True)
 
+    print(f"Metrics output generated successfully at: {LOG_OUTPUT_PATH}", flush=True)
 
 # ---------- SYSTEM RUNTIME APPLICATION ENTRY ----------
 def main():
