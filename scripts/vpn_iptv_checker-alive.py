@@ -1,4 +1,4 @@
-# vpn_iptv_checker-alive.py Jun 26 2026 1025 am
+# vpn_iptv_checker-alive.py Dec 20 2026 958 am
 
 # brew install openvpn
 # brew install ffmpeg
