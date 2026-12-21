@@ -344,6 +344,7 @@ def build_fast_epg(tvg_ids: set):
         "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
         "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz",
         "https://i.mjh.nz/PlutoTV/all.xml",
+        "https://github.com/matthuisman/i.mjh.nz/raw/refs/heads/master/PlutoTV/all.xml.gz",
         "https://i.mjh.nz/Plex/all.xml",
         "https://i.mjh.nz/Roku/all.xml",
         "https://i.mjh.nz/SamsungTVPlus/all.xml",
