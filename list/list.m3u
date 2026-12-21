@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 21 1121 a tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 21 1158 a tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="OMNI.Vancouver.ca" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/spQ9FxW7/OMNI1-Vancouver-horizontal.png" group-title="Canada",OMNI Jan 28 657 am 1tv. (1tv Exp Jun 27, 2026)
 # http://fortv.cc:8080/Johnvlizzi@gmail.com/s3Q6Vkgev59/57365
@@ -572,6 +572,8 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57258
 # http://206.212.244.71:8080/4wVQA7/625159/47366
 #EXTINF:-1 tvg-id="Showcase.Television.Inc..(Canada).ca2" tvg-name="37 ShowCase" tvg-logo="https://i.ibb.co/NGc27gr/Showcase-logo-2.png" group-title="Movies",Showcase xv5.
 http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/6526/index.m3u8
+# #EXTINF:-1 tvg-id="Showcase.Television.Inc..(Canada).ca2" tvg-name="37 ShowCase" tvg-logo="https://i.ibb.co/NGc27gr/Showcase-logo-2.png" group-title="Movies",Showcase dalive.
+# https://dalive.site:443/Sarita/Sarita/420400
 # #EXTINF:-1 tvg-id="Showcase.Television.Inc..(Canada).ca2" tvg-name="37 ShowCase" tvg-logo="https://i.ibb.co/NGc27gr/Showcase-logo-2.png" group-title="Movies",Showcase 1tv.
 # http://tv14s.xyz:8080/BenA@443/443@6377/47366
 # #EXTINF:-1 tvg-id="Showcase.Television.Inc..(Canada).ca2" tvg-name="37 ShowCase" tvg-logo="https://i.ibb.co/NGc27gr/Showcase-logo-2.png" group-title="Movies",Showcase ua.
@@ -1208,8 +1210,10 @@ http://tv14s.xyz:8080/canglobaltv3/globe1344/2208
 # http://tv14s.xyz:8080/BenA@443/443@6377/16201
 # #EXTINF:-1 tvg-id="Paramount.Network.HD.us2" tvg-name="US Paramount USATV" tvg-logo="https://i.ibb.co/JqL8dDv/Paramount-Network-1.png" group-title="Movies",US Paramount 
 # http://fl7.moveonjoy.com/PARAMOUNT_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="Paramount.Network.HD.us2" tvg-name="US Paramount USATV" tvg-logo="https://i.ibb.co/JqL8dDv/Paramount-Network-1.png" group-title="Movies",US Paramount MJE. 
-http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+# #EXTINF:-1 tvg-id="Paramount.Network.HD.us2" tvg-name="US Paramount USATV" tvg-logo="https://i.ibb.co/JqL8dDv/Paramount-Network-1.png" group-title="Movies",US Paramount MJE. 
+# http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="Paramount.Network.HD.us2" tvg-name="US Paramount USATV" tvg-logo="https://i.ibb.co/JqL8dDv/Paramount-Network-1.png" group-title="Movies",US Paramount fortv. 
+http://fortv.cc:8080/Adam/Adamb@2020/16201
 
 # #EXTINF:-1 tvg-id="National.Geographic.Canada.HD.ca2" tvg-name="National Geographic" tvg-logo="https://i.ibb.co/rd0Q2WZ/National-Geographic-Logo-1.png" group-title="USA",National Geographic toh.
 # http://toh-users.xyz:8080/prattman12@hotmail.com/wz5KUUJ2VW/708850
@@ -1366,8 +1370,10 @@ http://kytv.xyz:80/brendan1/brendan1/176267.ts
 # http://kstv.us:8080/live/4VUyfZBQzk/95104974615/40763.rtmp
 # #EXTINF:-1 tvg-id="I149.60048.schedulesdirect.org" tvg-name="67 Cartoon Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/boomerang-ca.png?raw=true" group-title="Kids",Boomerang tv14s.
 # http://tv14s.xyz:8080/BenA@443/443@6377/14741
-#EXTINF:-1 tvg-id="I149.60048.schedulesdirect.org" tvg-name="67 Cartoon Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/boomerang-ca.png?raw=true" group-title="Kids",Boomerang 23.
-http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+# #EXTINF:-1 tvg-id="I149.60048.schedulesdirect.org" tvg-name="67 Cartoon Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/boomerang-ca.png?raw=true" group-title="Kids",Boomerang 23.
+# http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="I149.60048.schedulesdirect.org" tvg-name="67 Cartoon Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/boomerang-ca.png?raw=true" group-title="Kids",Boomerang xtreamview.
+http://xtreamview.net:80/play/8IoF8OPXjNm--ocohSCYnR5z3XFFLRT2s8y7THKZvDA
 
 # #EXTINF:-1 tvg-id="Treehouse.ca2" tvg-name="68 Treehouse" tvg-logo="https://i.ibb.co/6vhKmNL/Treehouse-TV-logo-1.png" group-title="Kids",Treehouse .23
 # http://23.227.140.75:3050/johnhudson22132@gmail.com/mgSSMPm3mZ/418520
@@ -1692,8 +1698,8 @@ http://kytv.xyz:80/brendan1/brendan1/176056.ts
 # http://212.102.60.231/SHOWTIME_2/index.m3u8
 # #EXTINF:-1 tvg-id="I547.11116.schedulesdirect.org" tvg-name="Showtime 2 East" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-2-us.png?raw=true" group-title="Movies",Showtime 2 tvm.
 # http://tvmate.icu:8080/0Ru8WD/642274/13219
-#EXTINF:-1 tvg-id="I547.11116.schedulesdirect.org" tvg-name="Showtime 2 East" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-2-us.png?raw=true" group-title="Movies",Showtime 2 dalive.
-https://dalive.site:443/Sarita/Sarita/420400
+#EXTINF:-1 tvg-id="I547.11116.schedulesdirect.org" tvg-name="Showtime 2 East" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-2-us.png?raw=true" group-title="Movies",Showtime 2 31.
+http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/156530
 
 # #EXTINF:-1 tvg-id="xxxxxxx" tvg-name="SHOxBET / Showtime Beyond" tvg-logo="https://i.ibb.co/s1C66SV/SHO-x-BET-1.png" group-title="Movies",SHOxBET cdn1h.
 # http://cdn1host.online:2999/xman2/hhqgjFfHXF/1619
@@ -1702,8 +1708,10 @@ https://dalive.site:443/Sarita/Sarita/420400
 # http://fl7.moveonjoy.com/SHOWTIME_EXTREME/index.m3u8
 # #EXTINF:-1 tvg-id="I549.18086.schedulesdirect.org" tvg-name="Showtime Extreme" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-extreme-us.png?raw=true" group-title="Movies",Showtime Extreme xip.
 # http://xxip25.top:8080/Randynj42@gmail.com/D8568837838C/13220
-#EXTINF:-1 tvg-id="I549.18086.schedulesdirect.org" tvg-name="Showtime Extreme" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-extreme-us.png?raw=true" group-title="Movies",*Showtime Extreme bgdc.
-http://bgdc.live:25461/biosysinc/90941859/14170
+# #EXTINF:-1 tvg-id="I549.18086.schedulesdirect.org" tvg-name="Showtime Extreme" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-extreme-us.png?raw=true" group-title="Movies",Showtime Extreme bgdc.
+# http://bgdc.live:25461/biosysinc/90941859/14170
+#EXTINF:-1 tvg-id="I549.18086.schedulesdirect.org" tvg-name="Showtime Extreme" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-extreme-us.png?raw=true" group-title="Movies",Showtime Extreme 31.
+http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/156532
 
 # #EXTINF:-1 tvg-id="I552.103892.schedulesdirect.org" tvg-name="Showtime Family Zone" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-family-zone-us.png?raw=true" group-title="Movies",Showtime Family Zone cdn1h.
 # http://cdn1host.online:2999/xman2/hhqgjFfHXF/1464
@@ -1713,8 +1721,10 @@ http://bgdc.live:25461/biosysinc/90941859/14170
 # http://nodns1.top:8080/7681729957768199/899fa5156a0d/50425
 # #EXTINF:-1 tvg-id="I552.103892.schedulesdirect.org" tvg-name="Showtime Family Zone" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-family-zone-us.png?raw=true" group-title="Movies",Showtime Family Zone 1tv.
 # http://tv14s.xyz:8080/BenA@443/443@6377/13481
-#EXTINF:-1 tvg-id="I552.103892.schedulesdirect.org" tvg-name="Showtime Family Zone" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-family-zone-us.png?raw=true" group-title="Movies",Showtime Family Zone cord.
-http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/13481
+# #EXTINF:-1 tvg-id="I552.103892.schedulesdirect.org" tvg-name="Showtime Family Zone" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-family-zone-us.png?raw=true" group-title="Movies",Showtime Family Zone cord.
+# http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/13481
+#EXTINF:-1 tvg-id="I552.103892.schedulesdirect.org" tvg-name="Showtime Family Zone" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-family-zone-us.png?raw=true" group-title="Movies",Showtime Family Zone dzcunuwf.
+http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/71896
 # #EXTINF:-1 tvg-id="I552.103892.schedulesdirect.org" tvg-name="Showtime Family Zone" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-family-zone-us.png?raw=true" group-title="Movies",Showtime Family Zone new.
 # http://newlife3.wanicelife.com:8880/D12m2770/52277683/60227
 
@@ -1749,15 +1759,19 @@ http://kytv.xyz:80/brendan1/brendan1/2521893.ts
 
 # #EXTINF:-1 tvg-id="I559.67929.schedulesdirect.org" tvg-name="EPIX_2" tvg-logo="https://i.ibb.co/0jYnG0cM/MGM-Hits-2023.png"group-title="Movies",MGM+ Hits 
 # http://fl7.moveonjoy.com/EPIX_HITS/index.m3u8
-#EXTINF:-1 tvg-id="I559.67929.schedulesdirect.org" tvg-name="EPIX_2" tvg-logo="https://i.ibb.co/0jYnG0cM/MGM-Hits-2023.png"group-title="Movies",MGM+ Hits tvm.
-http://tvmate.icu:8080/0Ru8WD/642274/12744
+# #EXTINF:-1 tvg-id="I559.67929.schedulesdirect.org" tvg-name="EPIX_2" tvg-logo="https://i.ibb.co/0jYnG0cM/MGM-Hits-2023.png"group-title="Movies",MGM+ Hits tvm.
+# http://tvmate.icu:8080/0Ru8WD/642274/12744
+#EXTINF:-1 tvg-id="I559.67929.schedulesdirect.org" tvg-name="EPIX_2" tvg-logo="https://i.ibb.co/0jYnG0cM/MGM-Hits-2023.png"group-title="Movies",MGM+ Hits enigmapanel.
+http://enigmapanel.shadowplay.solutions:8000/ManAnkerDav/2pm7CrUfSR/195500
 
 # #EXTINF:-1 tvg-id="MGM+.Drive-In.us2" tvg-name="EPIX_DRIVE_IN" tvg-logo="https://i.ibb.co/m5tyxnD2/MGM-Drive-In-2023.png"group-title="Movies",MGM+ Drive-In 
 # http://fl7.moveonjoy.com/EPIX_DRIVE_IN/index.m3u8
 # #EXTINF:-1 tvg-id="MGM+.Drive-In.us2" tvg-name="EPIX_DRIVE_IN" tvg-logo="https://i.ibb.co/m5tyxnD2/MGM-Drive-In-2023.png"group-title="Movies",MGM+ Drive-In tvm.
 # http://tvmate.icu:8080/0Ru8WD/642274/14193
-#EXTINF:-1 tvg-id="MGM+.Drive-In.us2" tvg-name="EPIX_DRIVE_IN" tvg-logo="https://i.ibb.co/m5tyxnD2/MGM-Drive-In-2023.png"group-title="Movies",MGM+ Drive-In bgdc.
-http://bgdc.live:25461/biosysinc/90941859/14166
+# #EXTINF:-1 tvg-id="MGM+.Drive-In.us2" tvg-name="EPIX_DRIVE_IN" tvg-logo="https://i.ibb.co/m5tyxnD2/MGM-Drive-In-2023.png"group-title="Movies",MGM+ Drive-In bgdc.
+# http://bgdc.live:25461/biosysinc/90941859/14166
+#EXTINF:-1 tvg-id="MGM+.Drive-In.us2" tvg-name="EPIX_DRIVE_IN" tvg-logo="https://i.ibb.co/m5tyxnD2/MGM-Drive-In-2023.png"group-title="Movies",MGM+ Drive-In xtreamview.
+http://xtreamview.net:80/play/8IoF8OPXjNm--ocohSCYnREqAaUQ7amaVUy7H-IRvL4
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/black-cinema-vod-us.png?raw=true" group-title="Movies",MGM Celebrates Black Cinema ott.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1797,7 +1811,7 @@ http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=3a5fc143bea61aa94eee0479933d5e72:8a365e8c3e2b8efdbcaab16d07c3b929
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/rckhgp0mdp/out/v1/3952b81ea31d45b38372b128371301d2/cenc.mpd
 
-#EXTINF:-1 tvg-id="Cinemax.-.Pacific.Feed.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cinemax-us.png?raw=true" group-title="Movies",Cinemax West ott.
+#EXTINF:-1 tvg-id="Cinemax.HD.(Pacific).us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cinemax-us.png?raw=true" group-title="Movies",Cinemax West ott.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=bf813dc4a32e0e9bcbce4446a65f4b12:eb9973b1a30c76812aa7ca8864b6a3c1
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/zewdvsfpre/out/v1/d65e537877cc4112b8fd88c6210f39da/cenc.mpd
