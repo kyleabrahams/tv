@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 21 1158 a tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 21 1220 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="OMNI.Vancouver.ca" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/spQ9FxW7/OMNI1-Vancouver-horizontal.png" group-title="Canada",OMNI Jan 28 657 am 1tv. (1tv Exp Jun 27, 2026)
 # http://fortv.cc:8080/Johnvlizzi@gmail.com/s3Q6Vkgev59/57365
@@ -1861,15 +1861,19 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/995zvakyej/out/v
 # https://maldivesn.net/hilaytv/starz
 # #EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="Starz HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-us.png?raw=true" group-title="Movies",Starz xip.
 # http://xxip25.top:8080/Randynj42@gmail.com/D8568837838C/9299
-#EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="Starz HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-us.png?raw=true" group-title="Movies",Starz bgdc.
-http://bgdc.live:25461/biosysinc/90941859/14915
+# #EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="Starz HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-us.png?raw=true" group-title="Movies",Starz bgdc.
+# http://bgdc.live:25461/biosysinc/90941859/14915
+#EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="Starz HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-us.png?raw=true" group-title="Movies",Starz dzcunuwf.
+http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/71862
 
 # #EXTINF:-1 tvg-id="Starz.Encore.Black.us2" tvg-name="Starz in Black" tvg-logo="https://i.ibb.co/rGskjw7r/Starz-Encore-In-black.png" group-title="Movies",Starz in Black cdn1h.
 # http://cdn1host.online:2999/xman2/hhqgjFfHXF/397
 # #EXTINF:-1 tvg-id="Starz.Encore.Black.us2" tvg-name="Starz in Black" tvg-logo="https://i.ibb.co/rGskjw7r/Starz-Encore-In-black.png" group-title="Movies",Starz in Black xip.
 # http://xxip25.top:8080/Randynj42@gmail.com/D8568837838C/17779
-#EXTINF:-1 tvg-id="Starz.Encore.Black.us2" tvg-name="Starz in Black" tvg-logo="https://i.ibb.co/rGskjw7r/Starz-Encore-In-black.png" group-title="Movies",Starz in Black bgdc.
-http://bgdc.live:25461/biosysinc/90941859/216179
+# #EXTINF:-1 tvg-id="Starz.Encore.Black.us2" tvg-name="Starz in Black" tvg-logo="https://i.ibb.co/rGskjw7r/Starz-Encore-In-black.png" group-title="Movies",Starz Encoure Black bgdc.
+# http://bgdc.live:25461/biosysinc/90941859/216179
+#EXTINF:-1 tvg-id="Starz.Encore.Black.us2" tvg-name="Starz in Black" tvg-logo="https://i.ibb.co/rGskjw7r/Starz-Encore-In-black.png" group-title="Movies",Starz Encoure Black dzcunuwf.
+http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/71875
 
 # #EXTINF:-1 tvg-id="StarzKidsFamilyEast.us" tvg-name="Starz Kids & Family" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-kids-and-family-us.png?raw=true" group-title="Movies",Starz Kids & Family cdn1h.
 # http://cdn1host.online:2999/xman2/hhqgjFfHXF/1248
@@ -1886,12 +1890,14 @@ http://bgdc.live:25461/biosysinc/90941859/216179
 # http://tv14s.xyz:8080/BenA@443/443@6377/17775
 # #EXTINF:-1 tvg-id="Starz.Cinema.HD.us2" tvg-name="Starz Cinema" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-cinema-us.png?raw=true" group-title="Movies",Starz Cinema bgdc.
 # http://bgdc.live:25461/biosysinc/90941859/14918
-#EXTINF:-1 tvg-id="Starz.Cinema.HD.us2" tvg-name="Starz Cinema" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-cinema-us.png?raw=true" group-title="Movies",Starz Cinema tv14s.
-http://tv14s.xyz:8080/BenA@443/443@6377/17775
+# #EXTINF:-1 tvg-id="Starz.Cinema.HD.us2" tvg-name="Starz Cinema" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-cinema-us.png?raw=true" group-title="Movies",Starz Cinema tv14s.
+# http://tv14s.xyz:8080/BenA@443/443@6377/17775
+#EXTINF:-1 tvg-id="Starz.Cinema.HD.us2" tvg-name="Starz Cinema" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-cinema-us.png?raw=true" group-title="Movies",Starz Cinema dzcunuwf.
+http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/71864
 
 # #EXTINF:-1 tvg-id="Starz.Comedy.HD.us2" tvg-name="Starz Comedy HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-comedy-us.png?raw=true" group-title="Movies",Starz Comedy
 # http://fl7.moveonjoy.com/STARZ_COMEDY/index.m3u8
-#EXTINF:-1 tvg-id="Starz.Comedy.HD.us2" tvg-name="Starz Comedy HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-comedy-us.png?raw=true" group-title="Movies",Starz Comedy MJE.
+#EXTINF:-1 tvg-id="Starz.Comedy.HD.us2" tvg-name="Starz Comedy HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-comedy-us.png?raw=true" group-title="Movies",Starz Comedy 23.
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 
 # #EXTINF:-1 tvg-id="Starz.Edge.HD.us2" tvg-name="Starz Edge FHD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-edge-us.png?raw=true" group-title="Movies",Starz Edge
@@ -1922,8 +1928,11 @@ http://bgdc.live:25461/biosysinc/90941859/14921
 # http://fl7.moveonjoy.com/STARZ_ENCORE_WESTERNS/index.m3u8
 # #EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" tvg-name="Starz Encore Westerns" tvg-logo="https://i.ibb.co/TxkwbsBG/Starz-Encore-Westerns.png" group-title="Classics",Starz Encore Westerns 1tv.
 # http://tv14s.xyz:8080/BenA@443/443@6377/16263
-#EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" tvg-name="Starz Encore Westerns" tvg-logo="https://i.ibb.co/TxkwbsBG/Starz-Encore-Westerns.png" group-title="Classics",Starz Encore Westerns bgdc.
-http://bgdc.live:25461/biosysinc/90941859/14922
+# #EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" tvg-name="Starz Encore Westerns" tvg-logo="https://i.ibb.co/TxkwbsBG/Starz-Encore-Westerns.png" group-title="Classics",Starz Encore Westerns bgdc.
+# http://bgdc.live:25461/biosysinc/90941859/14922
+#EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" tvg-name="Starz Encore Westerns" tvg-logo="https://i.ibb.co/TxkwbsBG/Starz-Encore-Westerns.png" group-title="Classics",Starz Encore Westerns xtreamview.
+http://xtreamview.net:80/play/8IoF8OPXjNm--ocohSCYnTYlikkjDbeaEg0gNdU4pe4
+
 
 # #EXTINF:-1 tvg-id="ITV1.HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/itv-1-uk.png?raw=true" group-title="UK",ITV 1 lunar.
 # http://lunar.pm:8080/Tedandjon/Together2/20815
@@ -2118,31 +2127,31 @@ https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv
 # http://bgdc.live:25461/biosysinc/90941859/14928
 # #EXTINF:-1 group-title="Movies" tvg-id="I1000.61179.schedulesdirect.org" tvg-logo="https://i.ibb.co/9HQKJP06/sky-cinema-drama.png" tvg-name="Sky Cinema Drama",Sky Drama tvvoo.
 # https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F199891985871f9d5627665
-#EXTINF:-1 group-title="Movies" tvg-id="I1000.61179.schedulesdirect.org" tvg-logo="https://i.ibb.co/9HQKJP06/sky-cinema-drama.png" tvg-name="Sky Cinema Drama",Sky Drama dzcunuwf.
+#EXTINF:-1 group-title="Movies" tvg-id="Sky.Drama.HD.uk" tvg-logo="https://i.ibb.co/9HQKJP06/sky-cinema-drama.png" tvg-name="Sky Cinema Drama",Sky Drama dzcunuwf.
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/348194
 
 # #EXTINF:-1 group-title="Movies" tvg-id="I1005.24040.schedulesdirect.org" tvg-logo="https://i.ibb.co/0RY41H1W/sky-cinema-family.png" tvg-name="Sky Cinema Family"Sky Family xy.
 # https://xyzdddd.mizhls.ru/lb/premium676/index.m3u8|Referer=https://cookiewebplay.xyz/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/132.0|Origin=https://cookiewebplay.xyz
 # #EXTINF:-1 group-title="Movies" tvg-id="I1005.24040.schedulesdirect.org" tvg-logo="https://i.ibb.co/0RY41H1W/sky-cinema-family.png" tvg-name="Sky Cinema Family",Sky Family tvm.
 # http://tvmate.icu:8080/0Ru8WD/642274/53699
-#EXTINF:-1 group-title="Movies" tvg-id="I1005.24040.schedulesdirect.org" tvg-logo="https://i.ibb.co/0RY41H1W/sky-cinema-family.png" tvg-name="Sky Cinema Family",Sky Family dzcunuwf.
+#EXTINF:-1 group-title="Movies" tvg-id="Sky.Family.HD.uk" tvg-logo="https://i.ibb.co/0RY41H1W/sky-cinema-family.png" tvg-name="Sky Cinema Family",Sky Family dzcunuwf.
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/69519
 
-# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats xy.
+# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.HD.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats xy.
 # https://xyzdddd.mizhls.ru/lb/premium674/index.m3u8|Referer=https://cookiewebplay.xyz/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/132.0|Origin=https://cookiewebplay.xyz
-# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats xip.
+# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.HD.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats xip.
 # http://xxip25.top:8080/13yXsS/001616/35249
-# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats 23.
+# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.HD.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats 23.
 # http://23.227.140.75:3050/wooldridgeaj@hotmail.com/JvLngJBukm/508119
-# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats ns1.
+# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.HD.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats ns1.
 # http://nodns1.top:8080/7681729957768199/899fa5156a0d/29891
-# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats",Sky Greats 63.
+# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.HD.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats",Sky Greats 63.
 # http://62.138.14.206:80/play/gM623NMJ2JxD2P59SbGV411kAJR2uicwuQhdkTbrjwE/ts
-# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats",Sky Greats tvm.
+# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.HD.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats",Sky Greats tvm.
 # http://tvmate.icu:8080/0Ru8WD/642274/35249
-#EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats",Sky Greats 31.
+#EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.HD.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats",Sky Greats 31.
 http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/147007
-# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats pro.
+# #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.HD.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats pro.
 # http://pro6666.com:8080/dr.davidhouri/598627/420730
 
 # #EXTINF:-1 group-title="Movies" tvg-id="Sky.Cinema.Hits.HD.uk" tvg-logo="https://i.ibb.co/cSWx5rTS/sky-cinema-hits.png" tvg-name="Sky Cinema Hits"Sky Hits xy.
@@ -2160,23 +2169,23 @@ http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/147007
 #EXTINF:-1 group-title="Movies" tvg-id="Sky.Cinema.Hits.HD.uk" tvg-logo="https://i.ibb.co/cSWx5rTS/sky-cinema-hits.png" tvg-name="Sky Cinema Hits",Sky Hits dzcunuwf.
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/980401
 
-# #EXTINF:-1 group-title="Movies" tvg-id="I1011.21107.schedulesdirect.org" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere"Sky Premier xy.
+# #EXTINF:-1 group-title="Movies" tvg-id="SkyPremiereHD.uk" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere"Sky Premier xy.
 # https://xyzdddd.mizhls.ru/lb/premium671/index.m3u8|Referer=https://cookiewebplay.xyz/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/132.0|Origin=https://cookiewebplay.xyz
-# #EXTINF:-1 group-title="Movies" tvg-id="I1011.21107.schedulesdirect.org" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere",Sky Premier xip.
+# #EXTINF:-1 group-title="Movies" tvg-id="SkyPremiereHD.uk" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere",Sky Premier xip.
 # http://xxip25.top:8080/13yXsS/001616/35256
-# #EXTINF:-1 group-title="Movies" tvg-id="I1011.21107.schedulesdirect.org" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere",Sky Premier 1tv.
+# #EXTINF:-1 group-title="Movies" tvg-id="SkyPremiereHD.uk" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere",Sky Premier 1tv.
 # http://1tv41.icu:8080/a0dMwj/624002/35256
-#EXTINF:-1 group-title="Movies" tvg-id="I1011.21107.schedulesdirect.org" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere",Sky Premier dzcunuwf.
+#EXTINF:-1 group-title="Movies" tvg-id="SkyPremiereHD.uk" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere",Sky Premier dzcunuwf.
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/17344
-# #EXTINF:-1 tvg-id="Sky.ScFi/HorHD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror xy.
+# #EXTINF:-1 tvg-id="Sky.Sci-Fi.HD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror xy.
 # https://xyzdddd.mizhls.ru/lb/premium681/index.m3u8|Referer=https://cookiewebplay.xyz/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/132.0|Origin=https://cookiewebplay.xyz
-# #EXTINF:-1 tvg-id="Sky.ScFi/HorHD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror xip.
+# #EXTINF:-1 tvg-id="Sky.Sci-Fi.HD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror xip.
 # http://xxip25.top:8080/13yXsS/001616/35248
-# #EXTINF:-1 tvg-id="Sky.ScFi/HorHD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror kyt.
+# #EXTINF:-1 tvg-id="Sky.Sci-Fi.HD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror kyt.
 # http://kytv.xyz:80/brendan1/brendan1/2060758.ts
-# #EXTINF:-1 tvg-id="Sky.ScFi/HorHD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror kyt.
+# #EXTINF:-1 tvg-id="Sky.Sci-Fi.HD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror kyt.
 # http://bgdc.live:25461/biosysinc/90941859/14932
-#EXTINF:-1 tvg-id="Sky.ScFi/HorHD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror dzcunuwf.
+#EXTINF:-1 tvg-id="Sky.Sci-Fi.HD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror dzcunuwf.
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/348189
 
 # #EXTINF:-1 group-title="Movies" tvg-id="Sky.Cinema.Select.uk" tvg-logo="https://i.ibb.co/qLj586sK/sky-cinema-select.png" tvg-name="Sky Cinema Select"Sky Select xy.
