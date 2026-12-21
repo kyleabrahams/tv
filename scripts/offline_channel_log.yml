@@ -1,145 +1,208 @@
-scan_timestamp: '2026-06-26T10:56:51.775037'
-total_monitored_channels: 601
-total_offline_channels: 171
+scan_timestamp: '2026-12-21T09:33:48.603700'
+total_monitored_channels: 625
+total_offline_channels: 198
 offline_channels_list:
-- name: FOX 29 WUTV bgdc.
+- name: FOX 29 WUTV tvsen6.
   status: Offline
-  url: http://bgdc.live:25461/biosysinc/90941859/215774
-- name: FX try.
+  url: https://tvsen6.aynaott.com/fox5dfjusdruj/index.m3u8
+- name: CBS New York cdn.
   status: Offline
-  url: http://trytv.icu:8080/96066144/96066144/57268
-- name: Peachtree lunar.
+  url: https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjkxOjE3OTc2MzQ4MDMzMDc6Y2RubGl2ZXR2LnR2OmY0NzM2ZjRmNTRhYjUzZWEuYzhlY2M5NDgzYTBlZDFlMTk4NzhjZjNkNmZhOTFjNjYxZWIxNzc4NmMxMWI5MjVjMDdlZDg4YjcwYTFmMTg1Zg
+- name: NBC 4 New York cdn.
   status: Offline
-  url: http://lunar.pm:8080/Tedandjon/Together2/67093
-- name: Travel + Escape bgdc.
+  url: https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTc2MzQ4MDQxMDU6Y2RubGl2ZXR2LnR2OmQ4MjU3OWZlYjdlYzYxYmUuYWExZGM3ODJkZjlhNThhOWFkNDUzODVlNmJmNTZkMjA5MDkwMjE3ZTIwYTdjMTIwYzc5Y2JiZjIxNGU3ZGQyNQ
+- name: ABC 7 cdn.
   status: Offline
-  url: http://bgdc.live:25461/dog1000/6066272133/190932
-- name: Showtime try.
+  url: https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTc2MzQ4MDI4Mzc6Y2RubGl2ZXR2LnR2OjFiMGQ2ZTVkNzQ2YzcyNzYuNTRjMDVmNmJkYzQwZTU1OTQxM2JjZWE2MzAwMWZmZTI4ZjAyZjljZWYwZWIwMjE0ZGVlZmFmYTNlNGI0ZjU4ZQ
+- name: UK H2 cord.
   status: Offline
-  url: http://trytv.icu:8080/96066144/96066144/46214
-- name: MGM+ lun.
+  url: http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/53692
+- name: US Cooking Channel tv14s.
   status: Offline
-  url: http://lunar.pm:8080/Tedandjon/Together2/18206
-- name: MGM+ Hits tvm.
+  url: http://tv14s.xyz:8080/BenA@443/443@6377/107960
+- name: PBS WNED cord.
   status: Offline
-  url: http://tvmate.icu:8080/0Ru8WD/642274/12744
-- name: CBBC lunar.
+  url: http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57276
+- name: US Lifetime kyt.
+  status: Offline
+  url: http://kytv.xyz:80/brendan1/brendan1/182001.ts
+- name: US Paramount MJE.
+  status: Offline
+  url: http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+- name: Boomerang 23.
+  status: Offline
+  url: http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+- name: Disney Junior tv14s.
+  status: Offline
+  url: http://tv14s.xyz:8080/BenA@443/443@6377/57349
+- name: HBO2 lunar.
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/18203
+- name: Silver Screen Classics bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/190924
+- name: Crave 1 tv14s.
+  status: Offline
+  url: http://tv14s.xyz:8080/KP@NMB2/3052052689/57309
+- name: Crave 2 tv14s.
+  status: Offline
+  url: http://tv14s.xyz:8080/KP@NMB2/3052052689/57310
+- name: Crave 4 tv14s.
+  status: Offline
+  url: http://tv14s.xyz:8080/KP@NMB2/3052052689/57311
+- name: Hollywood Suite 70's bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/16264
+- name: Hollywood Suite 90's kyt.
+  status: Offline
+  url: http://kytv.xyz:80/brendan1/brendan1/1108842.ts
+- name: Showtime 2 dalive.
+  status: Offline
+  url: https://dalive.site:443/Sarita/Sarita/420400
+- name: '*Showtime Extreme bgdc.'
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/14170
+- name: Showtime Family Zone cord.
+  status: Offline
+  url: http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/13481
+- name: MGM+ Drive-In bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/14166
+- name: 5 StarMax 23.
+  status: Offline
+  url: http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+- name: Cinemax MovieMax xv5.
+  status: Offline
+  url: http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/6155/index.m3u8
+- name: Starz bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/14915
+- name: Starz in Black bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/216179
+- name: Starz Encore bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/14921
+- name: Starz Encore Westerns bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/14922
+- name: ITV 1 tvvoo.
+  status: Offline
+  url: https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1523354211c0d2a37c0622
+- name: ITV 2 tvvoo.
+  status: Offline
+  url: https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F49367877168150ce3a7e0
+- name: ITV 3 tvvoo.
+  status: Offline
+  url: https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F537712899327b1f11eb82
+- name: ITV 4 tvvoo.
+  status: Offline
+  url: https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2452358419bb547b9d6149
+- name: '*CBBC lunar.'
   status: Offline
   url: http://lunar.pm:8080/Tedandjon/Together2/25477
-- name: BBC Alba xv5.
+- name: Channel 4 tvvoo.
   status: Offline
-  url: http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/19179/index.m3u8
-- name: Sky Arts bgdc.
+  url: https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F204211452484e5f0f0d019
+- name: '*Sky Arts bgdc.'
   status: Offline
   url: http://bgdc.live:25461/biosysinc/90941859/223457
+- name: '*Sky Atlantic lunar.'
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/20772
+- name: Sky Action bgdc.
+  status: Offline
+  url: https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1618904678c7bdd1ee6568
 - name: Sky Animation roc.
   status: Offline
   url: http://rocketfx.uk:8080/live/Toeintheknow/MupjnTXZVWpU/3cf224af-b99f-4296-a6ec-fa09058cd170.m3u
-- name: Sky Witness bgdc.
+- name: Sky Drama tvvoo.
+  status: Offline
+  url: https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F199891985871f9d5627665
+- name: Sky Family tvm.
+  status: Offline
+  url: http://tvmate.icu:8080/0Ru8WD/642274/53699
+- name: Sky Greats tvm.
+  status: Offline
+  url: http://tvmate.icu:8080/0Ru8WD/642274/35249
+- name: Sky Hits tvvoo.
+  status: Offline
+  url: https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2518336302f6bed3ba86be
+- name: Sky Premier 1tv.
+  status: Offline
+  url: http://1tv41.icu:8080/a0dMwj/624002/35256
+- name: '*Sky Sci-Fi Horror kyt.'
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/14932
+- name: '*Sky Select lunar.'
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/20916
+- name: Sky Comedy tvm.
+  status: Offline
+  url: https://7jep2q6xee5pjrv.fu8oefd4v2dvlmaarur6crfp.com/sunshine/AjVoG1xO3JHc35p4spfp_8K_6X37DHx4CO4-YLSH_8KKm_GJlRcgaX8f49nm0AAQ83-8L1rukZCrpuLliVnzt0jW7SgPpmv2ciGV22a8XRHQGBm92V2fpyZjf03lsKKhYoq9HabFrZHJSmXiDQBrxkXuBHu4in-YGOyTVnanp6yzANu4IO1EBM2G4PGnFH8M0qVGgu49tskHfHpQsgWcvhNfiqwvmXzOiaty9vL_MnVbVkoEY0OVc6nwyul3cp99v2Yq1bDmHuRToBXZnUk5sNZpl57t_RuPpj9x5tXGhKHmuc_20KlKYywBW88wnrO8/hls/index.m3u8
+- name: Sky History tvvoo.
+  status: Offline
+  url: https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4052383089dca4c19a071e
+- name: Sky Showcase xv5.
+  status: Offline
+  url: http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/19003/index.m3u8
+- name: '*Sky Witness bgdc.'
   status: Offline
   url: http://bgdc.live:25461/biosysinc/90941859/223263
 - name: Adventure Time bgdc.
   status: Offline
   url: http://bgdc.live:25461/biosysinc/90941859/232853
-- name: America's Voice News pluto.
-  status: Offline
-  url: https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8
 - name: BBC Travel
   status: Offline
   url: https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-65622eddb7d737841f30a4fd.m3u8
-- name: Best Action TV
+- name: "Bon App\xE9tit roku."
   status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Best Drama TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Best Thriller TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
+  url: https://jmp2.uk/rok-bab0626ab5655e569790befb4522806a.m3u8
 - name: Chuck bgdc.
   status: Offline
   url: http://bgdc.live:25461/biosysinc/90941859/230945
-- name: Cowboy Movie Channel
+- name: Comedy Dynamics roku.
   status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
+  url: https://jmp2.uk/rok-bc68164868385873a0f2b1c649fa2495.m3u8
 - name: Dateline plex.
   status: Offline
   url: https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-5fc70600598c41002da3dd19.m3u8
-- name: Dragon Ball Z 1tv.
+- name: Duck Tales lunar.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/79572
-- name: Drive+ Speed
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Duck Tales 1tv.
-  status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/125636
-- name: Escape TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Family Feud xumo.
-  status: Offline
-  url: https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991232
-- name: Family Guy 1tv.
-  status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/66317
-- name: Family Matters 1tv.
-  status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/125634
-- name: FashionTV 4k plex.
-  status: Offline
-  url: https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=jwWRJxT57XDj_mnibDDv
-- name: FilmRise Action xumo.
-  status: Offline
-  url: https://d3is52sgpnlx4c.cloudfront.net/10901/88885508/hls/master.m3u8?withResolution=true&ads.xumo_channelId=88885508
-- name: FilmRise Free Movies xumo.
-  status: Offline
-  url: https://d3is52sgpnlx4c.cloudfront.net/10901/88885512/hls/master.m3u8?withResolution=true&ads.xumo_channelId=88885512
+  url: http://lunar.pm:8080/Tedandjon/Together2/132658
 - name: Flipping Nation
   status: Offline
   url: https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-671bf04b128bc4121f80aef1/?X-Plex-Token=S5sJY3VqV4Kqjhpod9VA
-- name: Fresh Prince of Bel-Air 1tv.
+- name: Friends lunar.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/79559
-- name: Friends 1tv.
-  status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/66407
-- name: Full House 1tv.
-  status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/66269
-- name: Game of Thrones 1tv.
-  status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/66318
+  url: http://lunar.pm:8080/Tedandjon/Together2/132684
 - name: Gravitas Movies roku.
   status: Offline
   url: https://jmp2.uk/rok-973e467d44ac5410ba217c39c9c06958.m3u8
-- name: Impact Wrestling xumo.
+- name: Hallmark Channel MJE.
   status: Offline
-  url: https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991341
+  url: http://23.237.104.106:8080/USA_HALLMARK/index.m3u8
 - name: Inspector Gadget pluto.
   status: Offline
   url: https://jmp2.uk/plu-5d765786aad587cf4d0e2bf6.m3u8
+- name: Journy plex.
+  status: Offline
+  url: https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-61f0489a3f2259f988094ddb.m3u8
+- name: Just for Laughs TV
+  status: Offline
+  url: https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991176
 - name: Keeping Up with the Kardashians 1tv.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/66403
-- name: Law & Crime roku.
+  url: http://tv14s.xyz:8080/BenA@443/443@6377/66403
+- name: Looney Tunes lunar.
   status: Offline
-  url: https://jmp2.uk/rok-8ba514251e1a58b7b53368177baa1041.m3u8
-- name: Lol TV
+  url: http://lunar.pm:8080/Tedandjon/Together2/132751
+- name: MrBeast
   status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Looney Tunes 1tv.
-  status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/125638
-- name: Luxury Dreams TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
+  url: https://live-manifest.production-public.tubi.io/live/e8f55e68-0e26-44f2-afac-c132218b4ce9/playlist.m3u8
 - name: Outside TV roku.
   status: Offline
   url: https://jmp2.uk/rok-7bdac47dd6dd5204b00b1d0e4cbc9684.m3u8
-- name: Pluto TV Animals
-  status: Offline
-  url: https://jmp2.uk/stvp-GBAJ700001FH
 - name: Popstar! plex.
   status: Offline
   url: https://linear-10.frequency.stream/dist/plex/10/hls/master/playlist.m3u8?ads.plex_token=MorUy57ijWhGe4ixZb_T&ads.plex_id=5ef11487d33ab9004048a1d6&ads.device_id=df8e1a36-847d-5096-86a7-3803ed330ede&ads.dnt=0&ads.us_privacy=1---&checkedby:iptvcat.com
@@ -148,112 +211,202 @@ offline_channels_list:
   url: https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-63584a0cf8e2be1350f802a4.m3u8
 - name: Rick and Morty
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/66302
-- name: Saved by the Bell 1tv.
+  url: http://tv14s.xyz:8080/BenA@443/443@6377/66302
+- name: Saved by the Bell lunar.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/66344
-- name: Seinfeld 1tv.
+  url: http://lunar.pm:8080/Tedandjon/Together2/132798
+- name: Seinfeld lunar.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/66303
+  url: http://lunar.pm:8080/Tedandjon/Together2/132805
 - name: Sex and the City 1tv.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/125972
+  url: http://tv14s.xyz:8080/BenA@443/443@6377/125972
 - name: Star Trek 1tv.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/121115
+  url: http://tv14s.xyz:8080/BenA@443/443@6377/121115
 - name: Stingray Classica plex.
   status: Offline
   url: https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-62d7f68fb19cbf65dc7bef7d.m3u8
-- name: Teen Titans Go! 1tv.
+- name: Tastemade Home
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/125637
-- name: Tensions TV
+  url: https://jmp2.uk/rok-5a1dec25daac971f191b10e808ec0c5d.m3u8
+- name: Tastemade roku.
   status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: The Flintstones 1tv.
+  url: https://jmp2.uk/rok-e6416436e5d6510e9e22c23862deea23.m3u8
+- name: Tastemade Travel roku.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/120949
-- name: The Golden Girls 1tv.
+  url: https://jmp2.uk/rok-95a0b94ff13a4dc14fea6e9eb47ecf09.m3u8
+- name: TED SS.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/120948
+  url: https://jmp2.uk/stvp-CABB2500020SS
+- name: Tom & Jerry
+  status: Offline
+  url: https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
+- name: The Asylum roku.
+  status: Offline
+  url: https://jmp2.uk/rok-7e202ec14b17515a8e732f662aec155d.m3u8
+- name: The Flintstones lunar.
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/132829
+- name: The Golden Girls lunar.
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/132832
+- name: The Jack Hanna Channel roku.
+  status: Offline
+  url: https://jmp2.uk/rok-2b50362a8bbc5a12a203aa48e6ea9fe1.m3u8
+- name: The Jamie Oliver Channel roku.
+  status: Offline
+  url: https://jmp2.uk/rok-8fd0bc4f08285a12abb872f0b2e320d4.m3u8
 - name: The Sopranos 1tv.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/125971
+  url: http://tv14s.xyz:8080/BenA@443/443@6377/125971
+- name: TMZ tubi.
+  status: Offline
+  url: https://live-manifest.production-public.tubi.io/live/13228e92-c0a2-4c7f-b3f5-a35148426238/playlist.m3u8
+- name: Vevo Hip-Hop roku.
+  status: Offline
+  url: https://jmp2.uk/rok-8dc44c8fdea45f039c68f75bda233850.m3u8
+- name: Vevo R&B roku.
+  status: Offline
+  url: https://jmp2.uk/rok-6be3083b8ec2508495684e5087f8f86a.m3u8
+- name: Wipeout Xtra tubi.
+  status: Offline
+  url: https://live-manifest.production-public.tubi.io/live/ea70dfb3-0a75-4ca1-9151-476fb43f6230/playlist.m3u8
 - name: Xplore roku.
   status: Offline
   url: https://jmp2.uk/rok-f230a0c3f7ba5804b42d88f5d3c20002.m3u8
-- name: American Heroes Channel try.
+- name: Aspire bgdc.
   status: Offline
-  url: http://trytv.icu:8080/96066144/96066144/10456
-- name: Aspire try.
+  url: http://bgdc.live:25461/biosysinc/90941859/40539
+- name: AXS TV lunar.
   status: Offline
-  url: http://trytv.icu:8080/96066144/96066144/21927
+  url: http://lunar.pm:8080/Tedandjon/Together2/47718
 - name: BBC America MJI.
   status: Offline
   url: http://trytv.icu:8080/96066144/96066144/20194
 - name: BBC News MJI.
   status: Offline
   url: http://trytv.icu:8080/96066144/96066144/305067
-- name: BET try.
+- name: BET trytv.
   status: Offline
   url: http://trytv.icu:8080/96066144/96066144/13702
-- name: CSPAN try.
+- name: BET SOUL bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/40761
+- name: BET Jams bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/40760
+- name: Boomerang MJI.
+  status: Offline
+  url: http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+- name: Bounce MJE.
+  status: Offline
+  url: http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
+- name: Cleo TV lunar.
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/105644
+- name: CSPAN trytv.
   status: Offline
   url: http://trytv.icu:8080/96066144/96066144/136589
 - name: CW xip.
   status: Offline
   url: http://xxip25.top:8080/13yXsS/001616/120900
-- name: FXX try.
+- name: Destination America MJE.
+  status: Offline
+  url: http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8
+- name: Discovery Science 23.237
+  status: Offline
+  url: http://23.237.104.106:8080/USA_DISCOVERY/index.m3u8
+- name: FXX trytv.
   status: Offline
   url: http://trytv.icu:8080/96066144/96066144/46699
-- name: NewsNation try.
+- name: Great tvm.
+  status: Offline
+  url: http://tvmate.icu:8080/0Ru8WD/642274/18366
+- name: IFC bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/35379
+- name: ION Mystery bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/206771
+- name: NewsNation trytv.
   status: Offline
   url: http://trytv.icu:8080/96066144/96066144/161450
-- name: Nick JR try.
+- name: Nick JR lunar.
   status: Offline
-  url: http://trytv.icu:8080/96066144/96066144/46710
-- name: Outdoor Channel tvm.
+  url: http://lunar.pm:8080/Tedandjon/Together2/41614
+- name: Nick JR sew.
   status: Offline
-  url: http://tvmate.icu:8080/0Ru8WD/642274/9244
-- name: Pop try.
+  url: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8KSD5KFDXA6H88/31014/index.m3u8
+- name: Nickelodeon lunar.
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/8870
+- name: PixL bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/48054
+- name: Pop trytv.
   status: Offline
   url: http://trytv.icu:8080/96066144/96066144/20976
 - name: RFD-TV tvm.
   status: Offline
   url: http://tvmate.icu:8080/0Ru8WD/642274/17868
-- name: Travel Channel try.
+- name: Syfy MJE.
+  status: Offline
+  url: http://23.237.104.106:8080/USA_SYFY/index.m3u8
+- name: Travel Channel trytv.
   status: Offline
   url: http://trytv.icu:8080/96066144/96066144/9315
-- name: USA Network try.
+- name: USA Network trytv.
   status: Offline
   url: http://trytv.icu:8080/96066144/96066144/10252
+- name: Vice MJE.
+  status: Offline
+  url: http://23.237.104.106:8080/USA_VICETV/index.m3u8
+- name: ANT1 lunar.
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/121933
+- name: Nea TV tv14s.
+  status: Offline
+  url: http://tv14s.xyz:8080/canglobaltv3/globe1344/120974
+- name: RIK Sat neosfpoo.
+  status: Offline
+  url: http://neosfpoo.top:8080/69172353760952/31739633643938/4626
+- name: RIK Sat lunar.
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/122037
+- name: Mega lunar.
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/121989
 - name: Alpha TV cloud.
   status: Offline
   url: https://l4.cloudskep.com/alphacyp/acy/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OS8xOS8yMDIzIDc6NTc6MDAgUE0maGFzaF92YWx1ZT1aZHlYdmpZcy9BK2VGTnNzeVY5cWtRPT0mdmFsaWRtaW51dGVzPTMw
-- name: ACC Network ax.
+- name: Alpha TV lunar.
   status: Offline
-  url: https://a1xs.vip/40000016
-- name: Altitude Sports tv14s.
+  url: http://lunar.pm:8080/Tedandjon/Together2/121932
+- name: ACC Network bgdc.
   status: Offline
-  url: http://tv14s.xyz:8080/1R9F9u/581580/79545
-- name: Bein Sports .HY
+  url: http://bgdc.live:25461/biosysinc/90941859/38233
+- name: Altitude Sports cdtest.
   status: Offline
-  url: https://maldivesn.net/hilaytv/beinsports
-- name: CBS Sports Network .HY
+  url: https://cdtest.global.ssl.fastly.net/1788948232~0d03fe5e9c82a2a4e29e1ec8460552d6/channel/123/chunks.m3u8
+- name: Bein Sports cdtest.
   status: Offline
-  url: https://maldivesn.net/hilaytv/cbssports
-- name: ESPN2 ax.
+  url: https://cdtest.global.ssl.fastly.net/1788948232~289b3adbcbef11e2df1d297ce70a5764/channel/031/chunks.m3u8
+- name: BIG Network 23.237
   status: Offline
-  url: https://a1xs.vip/40000012
-- name: ESPNews .HY
+  url: http://23.237.104.106:8080/USA_BTN/index.m3u8
+- name: '*ESPN U cdtest.'
   status: Offline
-  url: https://maldivesn.net/hilaytv/espnnews
-- name: Fanduel Detroit tvm.
+  url: https://cdtest.global.ssl.fastly.net/1788948232~cebb1e0dea846b89ea92e3a4f005e6c5/channel/127/chunks.m3u8
+- name: Fanduel TV cdtest.
   status: Offline
-  url: http://tvmate.icu:8080/0Ru8WD/642274/20936
-- name: Fanduel Florida a1xs.
+  url: https://cdtest.global.ssl.fastly.net/1788948232~801b45a13d5b71d62fe0e4a8d566bfa2/channel/142/chunks.m3u8
+- name: Fanduel Detroit cdtest.
   status: Offline
-  url: https://a1xs.vip/4000050
+  url: https://cdtest.global.ssl.fastly.net/1788948232~c2c9c093bf4d12384b12d54d1d58776e/channel/68/chunks.m3u8
+- name: Fanduel Florida cdtest.
+  status: Offline
+  url: https://cdtest.global.ssl.fastly.net/1788948232~25fbc57d49d14a52b2cbff1941c1d898/channel/69/chunks.m3u8
 - name: Fanduel Great Lakes tvm.
   status: Offline
   url: http://tvmate.icu:8080/0Ru8WD/642274/139272
@@ -281,9 +434,12 @@ offline_channels_list:
 - name: Fanduel South tvm.
   status: Offline
   url: http://tvmate.icu:8080/0Ru8WD/642274/20931
-- name: Fanduel Southeast tvm.
+- name: Fanduel South West sew.
   status: Offline
-  url: http://tvmate.icu:8080/0Ru8WD/642274/2213
+  url: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/R3A7B6MZZFDCUL/31013/index.m3u8
+- name: Fanduel Southeast sew.
+  status: Offline
+  url: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/R3A7B6MZZFDCUL/31035/index.m3u8
 - name: Fanduel Sun tvm.
   status: Offline
   url: http://tvmate.icu:8080/0Ru8WD/642274/104917
@@ -299,219 +455,144 @@ offline_channels_list:
 - name: Fooseball TV
   status: Offline
   url: https://jmp2.uk/str-7281.m3u8
-- name: FOX Sports 1 try.
+- name: FOX Sports 2 bgdc
   status: Offline
-  url: http://trytv.icu:8080/96066144/96066144/1846
-- name: FOX Sports 2 23.237
-  status: Offline
-  url: http://23.237.104.106:8080/USA_FS2/index.m3u8
-- name: Fox Sports Racing xyj.
-  status: Offline
-  url: http://xyjnymwu.eldervpn.xyz:80/MQYASQF2/2Z6N7H9W/212531
+  url: http://bgdc.live:25461/biosysinc/90941859/99151
 - name: Golf Channel a1xs.
   status: Offline
   url: https://a1xs.vip/40000060
-- name: MASN xip.
+- name: MASN bgdc.
   status: Offline
-  url: http://xxip25.top:8080/13yXsS/001616/65697
-- name: MLB Network ax.
+  url: http://bgdc.live:25461/biosysinc/90941859/216841
+- name: MLB Network bgdc.
   status: Offline
-  url: https://a1xs.vip/40000030
-- name: MSG xip.
+  url: http://bgdc.live:25461/biosysinc/90941859/99231
+- name: MSG cdtest.
   status: Offline
-  url: http://xxip25.top:8080/13yXsS/001616/21090
-- name: MSG+ xyj.
+  url: https://cdtest.global.ssl.fastly.net/1788948232~0aecfbc38341767753ee68a75a460c35/channel/122/chunks.m3u8
+- name: MSG Sports Zone bgdc.
   status: Offline
-  url: http://xyjnymwu.eldervpn.xyz:80/MQYASQF2/2Z6N7H9W/181427
+  url: http://bgdc.live:25461/biosysinc/90941859/15081
+- name: MSG+ cdtest.
+  status: Offline
+  url: https://cdtest.global.ssl.fastly.net/1788948232~b827a8eeda9870529908c6cdf29872d5/channel/134/chunks.m3u8
 - name: MSG2 tvm.
   status: Offline
   url: http://tvmate.icu:8080/0Ru8WD/642274/21089
-- name: NBA TV MJI.
+- name: NBA TV sew.
   status: Offline
-  url: http://212.102.60.231/NBA_TV/index.m3u8
-- name: NESN xip.
+  url: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/R3A7B6MZZFDCUL/6491/index.m3u8
+- name: NESN bgdc.
   status: Offline
-  url: http://xxip25.top:8080/13yXsS/001616/31637
+  url: http://bgdc.live:25461/biosysinc/90941859/8821
+- name: NFL Network MJE.
+  status: Offline
+  url: http://23.237.104.106:8080/USA_NFL_NETWORK/index.m3u8
+- name: NFL Redzone cdtest.
+  status: Offline
+  url: https://cdtest.global.ssl.fastly.net/1788948232~0d0ad74078bf56aaf7e6602e3a55ac36/channel/011/chunks.m3u8
+- name: RACER Network 23.237
+  status: Offline
+  url: http://23.237.104.106:8080/USA_MAV_TV/index.m3u8
 - name: SEC Network xip.
   status: Offline
   url: http://xxip25.top:8080/13yXsS/001616/17608
-- name: SNY try.
+- name: SNY bgdc.
   status: Offline
-  url: http://trytv.icu:8080/96066144/96066144/20938
-- name: Spectrum Sports xip.
+  url: http://bgdc.live:25461/biosysinc/90941859/15080
+- name: Spectrum Sports cdtest.
   status: Offline
-  url: http://xxip25.top:8080/13yXsS/001616/31636
-- name: Swerve Combat roku.
+  url: https://cdtest.global.ssl.fastly.net/1788948232~277d1ada83716c21f1e7db97c88ab80c/channel/151/chunks.m3u8
+- name: Sportsnet 360 tv14s.
   status: Offline
-  url: https://jmp2.uk/rok-8c48bcf59acd57779977b83a41fac919.m3u8
+  url: http://tv14s.xyz:8080/KP@NMB2/3052052689/57299
+- name: Sportsnet Ontario tv14s.
+  status: Offline
+  url: http://tv14s.xyz:8080/KP@NMB2/3052052689/11649
+- name: Sportsnet World tv14s.
+  status: Offline
+  url: http://tv14s.xyz:8080/1R9F9u/581580/75675
+- name: TSN 1 lunar.
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/67052
+- name: TSN 1 sew.
+  status: Offline
+  url: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/R3A7B6MZZFDCUL/6521/index.m3u8
+- name: TSN 1 cdtest.
+  status: Offline
+  url: https://cdtest.global.ssl.fastly.net/1788948232~0298092b32ae1b21e1ebbb59f3b7ad6b/channel/58/chunks.m3u8
 - name: TSN 2 lunar.
   status: Offline
   url: http://lunar.pm:8080/Tedandjon/Together2/67050
+- name: TSN 2 sew.
+  status: Offline
+  url: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/R3A7B6MZZFDCUL/6492/index.m3u8
+- name: TSN 2 cdtest.
+  status: Offline
+  url: https://cdtest.global.ssl.fastly.net/1788948232~04e42d282a3d0e18c05017fa41eb4aef/channel/59/chunks.m3u8
 - name: TSN 3 lunar.
   status: Offline
   url: http://lunar.pm:8080/Tedandjon/Together2/9510
+- name: TSN 3 sew.
+  status: Offline
+  url: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/R3A7B6MZZFDCUL/6522/index.m3u8
+- name: TSN 3 cdtest.
+  status: Offline
+  url: https://cdtest.global.ssl.fastly.net/1788948232~d77e2028e19bcbd1c088aa7b683cde20/channel/60/chunks.m3u8
 - name: TSN 4 bgdc.
   status: Offline
   url: http://bgdc.live:25461/biosysinc/90941859/190953
 - name: TSN 4 sew.
   status: Offline
   url: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/R3A7B6MZZFDCUL/6445/index.m3u8
+- name: TSN 4 cdtest.
+  status: Offline
+  url: https://cdtest.global.ssl.fastly.net/1788948232~930afb609c6b8d64ae3d25037b2deda7/channel/61/chunks.m3u8
+- name: TSN 5 bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/38240
+- name: TSN 5 sew.
+  status: Offline
+  url: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/R3A7B6MZZFDCUL/6517/index.m3u8
+- name: TSN 5 cdtest.
+  status: Offline
+  url: https://cdtest.global.ssl.fastly.net/1788948232~9ace168a6c131281083a549d9a071b3e/channel/62/chunks.m3u8
+- name: UFC Fight Pass bgdc.
+  status: Offline
+  url: http://bgdc.live:25461/biosysinc/90941859/206859
 - name: Willow a1xs.
   status: Offline
   url: https://a1xs.vip/40000042
 - name: Womens Sports Network
   status: Offline
   url: https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-630fa9e577ec3866def38fa2/?X-Plex-Token=zbEDZJcYy3LysxHRrahD
-- name: WWE Network xip.
+- name: YES MJE.
   status: Offline
-  url: http://xxip25.top:8080/Randynj42@gmail.com/D8568837838C/11645
-- name: CBC Toronto 1tv.
+  url: http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
+- name: CBC Toronto bgdc.
   status: Offline
-  url: http://1tv41.icu:8080/nworbeilrahc@hotmail.com/T33yQRau4a/57260
-- name: CNN xip.
+  url: http://bgdc.live:25461/biosysinc/90941859/190940
+- name: MS NOW 41.
   status: Offline
-  url: http://xxip25.top:8080/13yXsS/001616/57398
-- name: Scifi World
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Encore
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Danger Vision TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Mercury
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Urban Action
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: The Explorers
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Bang Bang TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Lol TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Heartfelt TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Love 2 Hate TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Extras TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Mama Benz TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Colour Blind
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Edgy TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Outer Vision TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: JUST FOR LAUGHS GAGS
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: AWE PLUS
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: BRAT TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: DROOL
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
+  url: http://41.205.93.154:80/MSNBC/index.m3u8
 - name: RIC Plus
   status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Kiddo
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Cartoon TV Classics
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: SPACE SERIES
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Fight TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Kozoom
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Xtrem sports
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Sport Fishing TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: America Boating Channel
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: ChronoTV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: ITSF
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: MMA TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
+  url: https://streams2.sofast.tv/ptnr-yupptv/title-Ric_Plus/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/42997d52-337b-4fbe-8693-aa8605f5cfab/master.m3u8
 - name: MOTOR RACING
   status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: ACE TV
+  url: https://streams2.sofast.tv/ptnr-yupptv/title-motorracing_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/db917aee-4061-4081-b5fc-d5786defb057/master.m3u8?
+- name: MGM Presents
   status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Cricket Gold
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Hunt Fish TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Nautical Channel
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Yachting TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: LUXURY DREAMS TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: UNCHAINEDTV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Cowboy Movie Channel
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Horror TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Tensions TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Drive In Movie Channel
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: Kung Fu
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: BEST ACTION TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: BEST DRAMA TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
-- name: BEST THRILLER TV
-  status: Offline
-  url: '#KODIPROP:inputstream=inputstream.adaptive'
+  url: https://jmp2.uk/rok-5263332f746c6b1bed25aa6c105a79d9.m3u8
 - name: FilmRise Action
   status: Offline
   url: https://jmp2.uk/rok-0abef49cfd6759b18f2ce64290cbdda3.m3u8
+- name: CNN tv14s.2
+  status: Offline
+  url: http://tv14s.xyz:8080/KP@NMB2/3052052689/1817
+- name: MS NOW lunar.
+  status: Offline
+  url: http://lunar.pm:8080/Tedandjon/Together2/9326
+- name: 'Bill Maher: Is Anyone Else Seeing This? (2025)'
+  status: Offline
+  url: http://1tv41.icu:8080/movie/nworbeilrahc@hotmail.com/T33yQRau4a/226197.mp4

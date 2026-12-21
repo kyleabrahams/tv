@@ -1,6 +1,6 @@
 #!/Volumes/Kyle4tb1223/Documents/Github/tv/scripts/myenv/bin/python3.14
 import sys
-from pip._internal.cli.main import main
+from pip._internal.cli.main import cli
 if __name__ == '__main__':
     sys.argv[0] = sys.argv[0].removesuffix('.exe')
-    sys.exit(main())
+    sys.exit(cli())

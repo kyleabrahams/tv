@@ -1,28 +1,28 @@
-# vpn_iptv_checker-alive.py Dec 20 2026 958 am
+#!/usr/bin/env python3
+# vpn_iptv_checker-alive.py Dec 21 2026 913 am
 
 # brew install openvpn
 # brew install ffmpeg
-# pip3 install tqdm
-# pip3 install pyyaml
-# npm install -g iptv-checker
-# export PATH="$HOME/.nvm/versions/node/v20.18.0/bin:$PATH"
-# source ~/.zshrc
-# add repo
-# git clone https://github.com/freearhey/iptv-checker.git
+# pip3 install tqdm pyyaml requests urllib3
 # python3 /Volumes/Kyle4tb1223/Documents/Github/tv/scripts/vpn_iptv_checker-alive.py
 
-#!/usr/bin/env python3
 import os
 import sys
 import time
 import shutil
 import tempfile
 import subprocess
+import urllib.parse
 from datetime import datetime
 import yaml
+import requests
+import urllib3
 from tqdm import tqdm
 
 # ---------- CONFIG ----------
+# Suppress SSL warnings if FAST CDNs use self-signed/edge certs
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
 # Dynamically locate the absolute directory where this script file lives
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 # Navigate up one folder to hit the root level of your repository
@@ -38,7 +38,7 @@ VPN_CONFIG = os.path.join(REPO_ROOT, "VPN", "ca.protonvpn.udp.ovpn")
 LOG_OUTPUT_PATH = os.path.join(SCRIPT_DIR, "offline_channel_log.yml")
 
 # Timeout buffer allocation for VPN network handshake setup (seconds)
-VPN_WAIT = 10  
+VPN_WAIT = 10
 
 # Local hardcoded fallback authentication configuration for Mac environments
 CRED_FILE = "/Volumes/Kyle4tb1223/Documents/_VPN/proton_credentials.txt"
@@ -125,27 +125,96 @@ def check_ffprobe():
         print(f"System ffprobe binary mapped at: {shutil.which('ffprobe')}", flush=True)
 
 
+def parse_url_and_headers(raw_url, ext_ua=None, ext_ref=None):
+    """Extracts inline pipe headers (e.g., url|User-Agent=X&Referer=Y) if present."""
+    if not raw_url:
+        return None, None, None
+
+    url = raw_url
+    ua = ext_ua
+    ref = ext_ref
+
+    if "|" in raw_url:
+        url, header_str = raw_url.split("|", 1)
+        params = urllib.parse.parse_qs(header_str)
+        if "User-Agent" in params:
+            ua = params["User-Agent"][0]
+        elif "user-agent" in params:
+            ua = params["user-agent"][0]
+
+        if "Referer" in params:
+            ref = params["Referer"][0]
+        elif "referer" in params:
+            ref = params["referer"][0]
+
+    return url.strip(), ua, ref
+
+
 def check_channel_live(url, user_agent=None, referrer=None):
-    """Probes stream link configurations using direct ffprobe connection queries."""
-    if not url:
+    """Validates FAST and standard IPTV streams via HLS manifest check + lightweight ffprobe."""
+    clean_url, ua, ref = parse_url_and_headers(url, user_agent, referrer)
+    if not clean_url:
         return False
 
-    ua = user_agent or (
+    ua = ua or (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     )
 
-    cmd = ["ffprobe", "-v", "error", "-user_agent", ua]
-    if referrer:
-        cmd.extend(["-headers", f"Referer: {referrer}\r\n"])
-    cmd.extend(["-show_streams", url])
+    req_headers = {
+        "User-Agent": ua,
+        "Accept": "*/*",
+        "Connection": "keep-alive",
+    }
+
+    if ref:
+        req_headers["Referer"] = ref
+        # FAST CDNs frequently require Origin alongside Referer
+        parsed_ref = urllib.parse.urlparse(ref)
+        if parsed_ref.scheme and parsed_ref.netloc:
+            req_headers["Origin"] = f"{parsed_ref.scheme}://{parsed_ref.netloc}"
+
+    # 1️⃣ FAST-PATH: Verify HLS (.m3u8) manifest directly via HTTP
+    # Avoids ffprobe hanging on SSAI ad-stitching transitions
+    if ".m3u8" in clean_url.lower():
+        try:
+            resp = requests.get(
+                clean_url,
+                headers=req_headers,
+                timeout=12,
+                allow_redirects=True,
+                verify=False,
+            )
+            if resp.status_code == 200 and "#EXTM3U" in resp.text:
+                return True
+        except Exception:
+            pass  # Fall back to ffprobe if HTTP check is inconclusive
+
+    # 2️⃣ FALLBACK / NON-HLS: Lightweight ffprobe check
+    ffprobe_headers = ["Accept: */*\r\n"]
+    if ref:
+        ffprobe_headers.append(f"Referer: {ref}\r\n")
+        if "Origin" in req_headers:
+            ffprobe_headers.append(f"Origin: {req_headers['Origin']}\r\n")
+
+    cmd = [
+        "ffprobe",
+        "-v", "error",
+        "-user_agent", ua,
+        "-headers", "".join(ffprobe_headers),
+        "-analyzeduration", "5000000",   # Cap analysis to 5s (prevents ad-break hangs)
+        "-probesize", "5000000",         # Cap probe size to 5MB
+        "-rw_timeout", "10000000",       # 10s network read/write timeout (microseconds)
+        "-show_entries", "format=format_name",
+        clean_url,
+    ]
 
     try:
         result = subprocess.run(
             cmd,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
-            timeout=25
+            timeout=20,
         )
         return result.returncode == 0
     except (subprocess.TimeoutExpired, Exception):
@@ -230,6 +299,7 @@ def parse_and_check_m3u(m3u_path):
         yaml.dump(log_payload, yaml_out, default_flow_style=False, sort_keys=False)
 
     print(f"Metrics output generated successfully at: {LOG_OUTPUT_PATH}", flush=True)
+
 
 # ---------- SYSTEM RUNTIME APPLICATION ENTRY ----------
 def main():
