@@ -1,5 +1,6 @@
 {
     "workbench.colorTheme": "Default High Contrast",
     "remote.SSH.showLoginTerminal": true,
-    "remote.SSH.useLocalServer": false
+    "remote.SSH.useLocalServer": false,
+    "python-envs.defaultEnvManager": "ms-python.python:system"
 }
