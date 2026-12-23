@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 418 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 452 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="OMNI.Vancouver.ca" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/spQ9FxW7/OMNI1-Vancouver-horizontal.png" group-title="Canada",OMNI Jan 28 657 am 1tv. (1tv Exp Jun 27, 2026)
 # http://fortv.cc:8080/Johnvlizzi@gmail.com/s3Q6Vkgev59/57365
@@ -228,6 +228,7 @@ http://tv14s.xyz:8080/BenA@443/443@6377/57393
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/26da6e5f-0320-440e-b8b0-c5bf0ac95941/4.m3u8
 
 #EXTINF:-1 tvg-id="CA1400004AE" tvg-name="12 CTV News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400004AE_20240709T002014SQUARE.png" group-title="News",CTV News plex.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6685c1a1b53e3bc0fd169e1d/?X-Plex-Token=imhnsHKEzbTyXBtwwjPA
 #EXTINF:-1 tvg-id="62cc00b3b821cf00070f82c3" tvg-name="13 CTV News Explore" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/global-news-ca.png?raw=true" group-title="News",Global News Toronto pluto.
 https://jmp2.uk/plu-62cc00b3b821cf00070f82c3.m3u8
@@ -1159,10 +1160,10 @@ https://d3pxo1qcgzxtxs.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 # http://23.237.104.106:8080/USA_HLN/index.m3u8
 # #EXTINF:-1 tvg-id="I425.113876.schedulesdirect.org" tvg-name="HLN USATV" tvg-logo="https://i.ibb.co/Vj4Fsxg/HLNLogo2023-1.png" group-title="Canada",HLN 
 # http://fl7.moveonjoy.com/HLN/index.m3u8
-# #EXTINF:-1 tvg-id="I425.113876.schedulesdirect.org" tvg-name="HLN USATV" tvg-logo="https://i.ibb.co/Vj4Fsxg/HLNLogo2023-1.png" group-title="Canada",HLN fortv.
-# http://fortv.cc:8080/Adam/Adamb@2020/57441
-#EXTINF:-1 tvg-id="I425.113876.schedulesdirect.org" tvg-name="HLN USATV" tvg-logo="https://i.ibb.co/Vj4Fsxg/HLNLogo2023-1.png" group-title="Canada",HLN 23.
-http://23.237.104.106:8080/USA_HLN/index.m3u
+#EXTINF:-1 tvg-id="I425.113876.schedulesdirect.org" tvg-name="HLN USATV" tvg-logo="https://i.ibb.co/Vj4Fsxg/HLNLogo2023-1.png" group-title="Canada",HLN fortv.
+http://fortv.cc:8080/Adam/Adamb@2020/57441
+# #EXTINF:-1 tvg-id="I425.113876.schedulesdirect.org" tvg-name="HLN USATV" tvg-logo="https://i.ibb.co/Vj4Fsxg/HLNLogo2023-1.png" group-title="Canada",HLN 23.
+# http://23.237.104.106:8080/USA_HLN/index.m3u
 
 # #EXTINF:-1 tvg-id="6508be683a0d700008c534e4" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/abc-us.png?raw=true" group-title="News",ABC News Live pluto.
 # https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
