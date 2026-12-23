@@ -1,0 +1,371 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/kyleabrahams/tv/main/scripts/www/epg.xml"
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BBC News
+http://185.19.191.4:8090/BBCNEWS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",CNBC
+http://185.19.191.4:8090/CNBC/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",CNN
+http://185.19.191.4:8090/CNN/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Euronews
+http://185.19.191.4:8090/Euronews/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ITV 2
+http://185.19.191.4:8090/ITV2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",PBS
+http://185.19.191.4:8090/PBS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BBC Four
+http://185.19.191.4:8090/BBC4/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Cbeebies
+http://185.19.191.4:8090/CBeebies/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NRK 1
+http://185.19.191.4:8090/NRK1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",MTV 3
+http://185.19.191.4:8090/MTV3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BBC News
+http://185.19.191.181:8090/BBCNEWS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",CNBC
+http://185.19.191.181:8090/CNBC/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",CNN
+http://185.19.191.181:8090/CNN/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Euronews
+http://185.19.191.181:8090/Euronews/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ITV 2
+http://185.19.191.181:8090/ITV2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",PBS
+http://185.19.191.181:8090/PBS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BBC Four
+http://185.19.191.181:8090/BBC4/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Cbeebies
+http://185.19.191.181:8090/CBeebies/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NRK 1
+http://185.19.191.181:8090/NRK1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",MTV 3
+http://185.19.191.181:8090/MTV3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Tennis
+http://194.76.0.216/Tennis/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",AXN
+http://194.76.0.216/AXN/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",CNBC
+http://194.76.0.216/CNBC/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Fox Sports 1
+http://194.76.0.216/Fox_Sports_1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",MCM
+http://194.76.0.216/MCM/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NICKELODEON
+http://194.76.0.216/NICKELODEON/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Rtl 9
+http://194.76.0.216/rtl-9/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TBS
+http://194.76.0.216/TBS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TCM
+http://194.76.0.216/TCM/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TLC HD
+http://194.76.0.216/TLC-HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",VH 1
+http://194.76.0.216/VH1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Action
+http://194.76.0.216/Action/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",AMCHD
+http://185.246.209.113:80/AMCHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ANIMALPLANETHD
+http://185.246.209.113:80/ANIMALPLANETHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",AWEHD
+http://185.246.209.113:80/AWEHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BBC 1HD
+http://185.246.209.113:80/BBC1HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BBC 2HD
+http://185.246.209.113:80/BBC2HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BBC 3HD
+http://185.246.209.113:80/BBC3HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BTNHD
+http://185.246.209.113:80/BTNHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",CHCHHD
+http://185.246.209.113:80/CHCHHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",DISCOVERYHD
+http://185.246.209.113:80/DISCOVERYHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",DTOURHD
+http://185.246.209.113:80/DTOURHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",EIHD
+http://185.246.209.113:80/EIHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",FXXHD
+http://185.246.209.113:80/FXXHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",FYIHD
+http://185.246.209.113:80/FYIHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",GSNHD
+http://185.246.209.113:80/GSNHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",HGTVHD
+http://185.246.209.113:80/HGTVHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",IDHD
+http://185.246.209.113:80/IDHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",IFCHD
+http://185.246.209.113:80/IFCHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",LOVENATUREHD
+http://185.246.209.113:80/LOVENATUREHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",MTV 2HD
+http://185.246.209.113:80/MTV2HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NATGEOHD
+http://185.246.209.113:80/NATGEOHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NATGEOWILDHD
+http://185.246.209.113:80/NATGEOWILDHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NBAHD
+http://185.246.209.113:80/NBAHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",OMNI 1HD
+http://185.246.209.113:80/OMNI1HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",OMNI 2HD
+http://185.246.209.113:80/OMNI2HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",OWNHD
+http://185.246.209.113:80/OWNHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",SHOWCASEHD
+http://185.246.209.113:80/SHOWCASEHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TLCHD
+http://185.246.209.113:80/TLCHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TSN 1HD
+http://185.246.209.113:80/TSN1HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TSN 2HD
+http://185.246.209.113:80/TSN2HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TSN 3HD
+http://185.246.209.113:80/TSN3HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TSN 4HD
+http://185.246.209.113:80/TSN4HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TSN 5HD
+http://185.246.209.113:80/TSN5HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Bbcearth HD
+http://185.246.209.113/BBCEarthHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BET
+http://185.246.209.113/BET/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Discovery Science
+http://185.246.209.113/DiscoveryScience/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPNU
+http://185.246.209.113/ESPNU/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Fight Network
+http://185.246.209.113/FightNetwork/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Hallmark
+http://185.246.209.113/Hallmark/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NATGEOHD
+http://185.246.209.113/NATGEOHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Outdoor HD
+http://185.246.209.113/OutdoorHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Racing UK
+http://185.246.209.113/RacingUK/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sky Arts
+http://185.246.209.113/SkyArts/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TLCHD
+http://185.246.209.113/TLCHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Travel
+http://185.246.209.113/Travel/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sky Documentaries
+http://185.246.209.113/SkyDocumentaries/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Cottage Life
+http://185.246.209.113/CottageLife/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",T+E
+http://185.246.209.113/T+E/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Vision TV
+http://185.246.209.113/VisionTV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",MSNBC
+http://185.246.209.113/MSNBC/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sky Crime
+http://185.246.209.113/SkyCrime/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sky Atlantic
+http://185.246.209.113/SkyAtlantic/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sky Sports Premier League
+http://185.246.209.113/SkySportsPremierLeague/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sky Sports Cricket
+http://185.246.209.113/SkySportsCricket/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sky Sports Golf
+http://185.246.209.113/SkySportsGolf/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sky Sports Action
+http://185.246.209.113/SkySportsAction/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Alibi
+http://185.246.209.113/Alibi/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Eden
+http://185.246.209.113/Eden/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TLCUK
+http://185.246.209.113/TLCUK/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Animal Planet UK
+http://185.246.209.113/AnimalPlanetUK/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Nat Geo Wild UK
+http://185.246.209.113/NatGeoWildUK/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",History UK
+http://185.246.209.113/HistoryUK/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Discovery Family
+http://185.246.209.113/DiscoveryFamily/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Zee News
+http://185.246.209.113/ZeeNews/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Ndtvindia
+http://185.246.209.113/NDTVIndia/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Abpnews
+http://185.246.209.113/ABPNews/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",News 18india
+http://185.246.209.113/News18India/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Geo Kahani
+http://185.246.209.113/GeoKahani/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Arydigital
+http://185.246.209.113/ARYDigital/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Hum Masala
+http://185.246.209.113/HumMasala/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Hum Sitaray
+http://185.246.209.113/HumSitaray/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Infosport
+http://212.102.60.80/Infosport/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Ntv
+http://149.255.154.194/ntv/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Test
+http://149.255.154.194/test/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BBC One
+http://193.239.186.231/BBC1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BRAZZERS
+http://193.239.186.231/BRAZZERS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN
+http://193.239.186.231/ESPN/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN 2
+http://193.239.186.231/ESPN2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ZDF
+http://193.239.186.231/ZDF/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NPO 1
+http://193.239.186.231/NPO1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NPO 3
+http://193.239.186.231/NPO3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",RTL 5
+http://193.239.186.231/RTL5/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",RTL 8
+http://193.239.186.231/RTL8/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",SBS 9
+http://193.239.186.231/SBS9/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN 3
+http://193.239.186.231/ESPN3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN 4
+http://193.239.186.231/ESPN4/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",AT 5
+http://193.239.186.231/AT5/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",RTL
+http://193.239.187.106/RTL/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",RTL 2
+http://193.239.187.106/RTL2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",VOX
+http://193.239.187.106/VOX/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BBC Two
+http://193.239.187.97/BBC2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",FOX
+http://193.239.187.97/FOX/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ID
+http://193.239.187.97/ID/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TLC
+http://193.239.187.97/TLC/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NPO 2
+http://193.239.187.97/NPO2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",RTL 4
+http://193.239.187.97/RTL4/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",RTL 7
+http://193.239.187.97/RTL7/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",RTLZ
+http://193.239.187.97/RTLZ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",SBS 6
+http://193.239.187.97/SBS6/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",L 1TV
+http://193.239.187.97/L1TV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BRAZZERS
+http://193.239.187.102/BRAZZERS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",CNN
+http://193.239.187.102/CNN/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Euronews
+http://193.239.187.102/EURONEWS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",MTV
+http://193.239.187.102/MTV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ONS
+http://193.239.187.102/ONS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Nick Toons
+http://193.239.186.232/NickToons/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",NTV
+http://193.239.186.232/NTV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",BBC Four
+http://193.239.186.232/BBC4/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",AT 5
+http://193.239.186.232/AT5/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",VOX
+http://23.88.66.93/VOX/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Face
+http://23.88.66.93/Face/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",HAYAT
+http://23.88.66.93/HAYAT/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",HBO
+http://23.88.66.93/HBO/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",HRT 1
+http://23.88.66.93/HRT_1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Pink Film
+http://23.88.66.93/Pink_Film/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ZDF
+http://23.88.66.93/ZDF/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ARD
+http://23.88.66.93/ARD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Cinemania
+http://23.88.66.93/Cinemania/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Fox
+http://23.88.66.93/Fox/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Fox Life
+http://23.88.66.93/Fox_Life/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Minimax
+http://23.88.66.93/Minimax/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Discovery
+http://23.88.66.93/Discovery/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",105
+http://85.11.144.9:3341/105
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Keshet 12
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Kan 11
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/kan11_subs/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Free Movies 10
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",I 24 He
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/i24_he/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Ch 14
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/ch14/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Reshet 13
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sport 5
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sport 5 Plus
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sport 5 Starz
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sport 5 Gold
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sport 5 Live
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sport 5 Max
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sport 5 4k Avc
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Channel 16
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",One 1
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",One 2
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",One Edge
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",One Doco
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Vamos
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Viva
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Viva Plus
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Daily Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Free Global
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Free Movies Family
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Free Movies Romance
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Free Movies Comedy
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Free Movies Action
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Free Movies Thriller
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Free Movies Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Free Movies Horror
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Free Israeli Movies
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8

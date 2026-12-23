@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 21 850 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 418 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="OMNI.Vancouver.ca" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/spQ9FxW7/OMNI1-Vancouver-horizontal.png" group-title="Canada",OMNI Jan 28 657 am 1tv. (1tv Exp Jun 27, 2026)
 # http://fortv.cc:8080/Johnvlizzi@gmail.com/s3Q6Vkgev59/57365
@@ -1159,8 +1159,10 @@ https://d3pxo1qcgzxtxs.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 # http://23.237.104.106:8080/USA_HLN/index.m3u8
 # #EXTINF:-1 tvg-id="I425.113876.schedulesdirect.org" tvg-name="HLN USATV" tvg-logo="https://i.ibb.co/Vj4Fsxg/HLNLogo2023-1.png" group-title="Canada",HLN 
 # http://fl7.moveonjoy.com/HLN/index.m3u8
-#EXTINF:-1 tvg-id="I425.113876.schedulesdirect.org" tvg-name="HLN USATV" tvg-logo="https://i.ibb.co/Vj4Fsxg/HLNLogo2023-1.png" group-title="Canada",HLN fortv.
-http://fortv.cc:8080/Adam/Adamb@2020/57441
+# #EXTINF:-1 tvg-id="I425.113876.schedulesdirect.org" tvg-name="HLN USATV" tvg-logo="https://i.ibb.co/Vj4Fsxg/HLNLogo2023-1.png" group-title="Canada",HLN fortv.
+# http://fortv.cc:8080/Adam/Adamb@2020/57441
+#EXTINF:-1 tvg-id="I425.113876.schedulesdirect.org" tvg-name="HLN USATV" tvg-logo="https://i.ibb.co/Vj4Fsxg/HLNLogo2023-1.png" group-title="Canada",HLN 23.
+http://23.237.104.106:8080/USA_HLN/index.m3u
 
 # #EXTINF:-1 tvg-id="6508be683a0d700008c534e4" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/abc-us.png?raw=true" group-title="News",ABC News Live pluto.
 # https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
@@ -1937,7 +1939,8 @@ http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/156609
 #EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" tvg-name="Starz Encore Westerns" tvg-logo="https://i.ibb.co/TxkwbsBG/Starz-Encore-Westerns.png" group-title="Classics",Starz Encore Westerns xtreamview.
 http://xtreamview.net:80/play/8IoF8OPXjNm--ocohSCYnTYlikkjDbeaEg0gNdU4pe4
 
-
+#EXTINF:-1 tvg-id="" tvg-name="MTV 3" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/nordic/finland/mtv3-fi.png?raw=true" group-title="Finland",MTV3
+http://185.19.191.181:8090/MTV3/index.m3u8
 # #EXTINF:-1 tvg-id="ITV1.HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/itv-1-uk.png?raw=true" group-title="UK",itv 1 lunar.
 # http://lunar.pm:8080/Tedandjon/Together2/20815
 # #EXTINF:-1 tvg-id="ITV1.HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/itv-1-uk.png?raw=true" group-title="UK",itv 1 sewv654.
@@ -2009,7 +2012,8 @@ http://kytv.xyz:80/brendan1/brendan1/189897.ts
 # http://rocketfx.uk:8080/live/Toeintheknow/MupjnTXZVWpU/ba3d2fb7-35d4-4ad2-889c-76ce32714624.m3u
 #EXTINF:-1 tvg-id="BBC.Two.HD.uk" tvg-name="BBC Two England HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-two-uk.png?raw=true" group-title="UK",BBC Two n-5-1.
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
-
+# #EXTINF:-1 tvg-id="BBC.Two.HD.uk" tvg-name="BBC Two England HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-two-uk.png?raw=true" group-title="UK",BBC Two 193.
+# http://193.239.187.97/BBC2/index.m3u8
 
 # #EXTINF:-1 tvg-id="BBC.Two.HD.uk" tvg-name="BBC Two England HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-two-uk.png?raw=true" group-title="UK" ,BBC Two .nex
 # https://streamer.nexyl.uk/69ef899e-8ca9-4537-9f1a-fe8b4216afbb.m3u8
