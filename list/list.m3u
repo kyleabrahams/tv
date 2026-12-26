@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 24 1057 a tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 26 723 a tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -358,7 +358,7 @@ http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/6423/index.m3u8
 
 # #EXTINF:-1 tvg-id="677f929054f43dad4b325c1c" tvg-name="21 Just for Laughs Gags" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD600002HT_20240214T035021SQUARE.png_20240214035022.png" group-title="Comedy",Just for Laughs Gags pluto.
 # https://jmp2.uk/plu-677f929054f43dad4b325c1c.m3u8
-#EXTINF:-1 tvg-id="677f929054f43dad4b325c1c" tvg-name="21 Just for Laughs Gags" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD600002HT_20240214T035021SQUARE.png_20240214035022.png" group-title="Comedy",Just for Laughs Gags tcl.
+#EXTINF:-1 tvg-id="XU901253" tvg-name="21 Just for Laughs Gags" tvg-logo="https://tcl-channel-cdn.ideonow.com/static/channel/XU901253/1710489744135071892-logo_color.png" group-title="Comedy",Just for Laughs Gags tcl.
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88814545/hls/master.m3u8?ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D&ads._fw_content_category=IAB1-4&ads._fw_content_genre=humor&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_coppa=0&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_h_x_country=US&ads._fw_is_lat=%5BLMT%5D&ads._fw_player_height=1080&ads._fw_player_width=1920&ads._fw_us_privacy=1YN-&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads.caid=JustForLaughsGags&ads.csid=tcl2_us_justforlaughsgags_ssai&ads.genre=Comedy&ads.xumo_channelId=88814545&ads.xumo_channelName=JustForLaughsGags&ads.xumo_contentId=146&ads.xumo_contentName=JustForLaughsGags&ads.xumo_ifa=%5BIFA%5D&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_providerId=146&ads.xumo_providerName=JustForLaughsGags&ads.xumo_streamId=88814545&declaredCC1Language=en&includeAssetTags=true
 
 # #EXTINF:-1 tvg-id="TSC.(TSC).ca" tvg-name="the Shopping Channel" tvg-logo="https://i.ibb.co/KFFhjfr/TSC-logo-1-1.png" group-title="Canada",The Shopping Channel
@@ -1341,6 +1341,10 @@ http://tv14s.xyz:8080/canglobaltv3/globe1344/57369
 # http://xxip25.top:8080/13yXsS/001616/63850
 # #EXTINF:-1 tvg-id="YTVP.ca2" tvg-name="25 YTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/29/YTV_Canada_logo.png" group-title="Kids",YTV xyj.
 # http://xyjnymwu.eldervpn.xyz:80/MQYASQF2/2Z6N7H9W/176047
+
+# #EXTINF:-1 tvg-id="TVOKids.ca@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tvokids-logo.png/1920px-Tvokids-logo.png" group-title="Kids",TVOKids
+# https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+
 #EXTINF:-1 tvg-id="YTVP.ca2" tvg-name="25 YTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/29/YTV_Canada_logo.png" group-title="Kids",YTV kyt.
 http://kytv.xyz:80/brendan1/brendan1/182222.ts
 
@@ -2340,6 +2344,9 @@ https://jmp2.uk/stvp-CA2900005KG
 #EXTINF:-1 tvg-id="TheBigBangTheory.ca" tvg-name="The Big Bang Theory" tvg-logo="https://i.ibb.co/xSMmQPkn/The-Big-Bang-Theory-logo-1.png" group-title="Limited Series",The Big Bang Theory kytv.
 http://kytv.xyz:80/brendan1/brendan1/1356094.ts
 
+#EXTINF:-1 tvg-id="CA1400009E5" tvg-name="The Mightiest by CTV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400009E5_20260421T140307SQUARE.png" group-title="Unimited Series",The Mightiest by CTV
+https://jmp2.uk/stvp-CA1400009E5
+
 # #EXTINF:-1 tvg-name="24/7 How Its Made" tvg-logo="https://i.ibb.co/Cshq0qyF/How-It-s-Made-old-and-new-logo-1.png" group-title="Limited Series",How It's Made
 # http://ua-iptv.com:8080/Balcony11/8036405556/700629
 # #EXTINF:-1 tvg-name="24/7 How Its Made" tvg-logo="https://i.ibb.co/Cshq0qyF/How-It-s-Made-old-and-new-logo-1.png" group-title="Limited Series",How It's Made lunar.
@@ -2493,7 +2500,7 @@ https://jmp2.uk/rok-447d63b6da208bb796b69f0383c474a1.m3u8
 https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-5fc70600598c41002da3dd19.m3u8
 #EXTINF:-1 tvg-id="62e92951c2db99000787c00d" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400017N3_20240625T011308SQUARE.png" group-title="Game Shows",Deal or no Deal pluto.
 https://jmp2.uk/plu-62e92951c2db99000787c00d.m3u8
-#EXTINF:-1 channel-id="USBC3600005U9" tvg-id="USBC3600005U9" tvg-chno="2980" tvg-name="FAST TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600005U9_20260117T020342SQUARE.png" group-title="Automotive",Discovery Turbo TV tubi.
+#EXTINF:-1 channel-id="USBC3600005U9" tvg-id="AM983575" tvg-chno="2980" tvg-name="FAST TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600005U9_20260117T020342SQUARE.png" group-title="Automotive",Discovery Turbo TV tubi.
 https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8
 #EXTINF:-1 tvg-id="d93912b4b21158fd95af2ceb8979c586" tvg-name="Dove Channel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700016JY_20240520T221459SQUARE.png" group-title="Unlimited Series",Dove roku.
 https://jmp2.uk/rok-d93912b4b21158fd95af2ceb8979c586.m3u8
@@ -2623,7 +2630,7 @@ https://jmp2.uk/plu-6728c87cc7626f0008b28149.m3u8
 https://jmp2.uk/plu-68b9b0dbf9cf3d7cb9f56d88.m3u8
 #EXTINF:-1 tvg-id="CABB2500030GT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1000003HL_20240520T221245SQUARE.png" group-title="Documentaries",Journy plex.
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-61f0489a3f2259f988094ddb.m3u8
-#EXTINF:-1 tvg-id="ESBC2700008SK" tvg-logo="https://i.ibb.co/VQ3F988/just-for-laughs-vod.png" group-title="Comedy",Just for Laughs TV
+#EXTINF:-1 tvg-id="XU901253" tvg-logo="https://i.ibb.co/VQ3F988/just-for-laughs-vod.png" group-title="Comedy",Just for Laughs TV
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991176
 #EXTINF:-1 tvg-name="24/7 KEEPING UP WITH THE KARDASHIANS" tvg-logo="https://occ-0-8407-92.1.nflxso.net/dnm/api/v6/LmEnxtiAuzezXBjYXPuDgfZ4zZQ/AAAABdtTUiaof7IpxUiPztC0X9IBfznAcklOtBzD6aVkFooTKSFYE5ZZIPLhmC7BR5ixQ87mbyl_qiJQ2YyoKSQ2j7l3IvgXNoKqxMtfuUd48vTy.png" group-title="Limited Series",Keeping Up with the Kardashians 1tv.
 http://tv14s.xyz:8080/1R9F9u/581580/66403

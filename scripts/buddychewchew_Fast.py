@@ -1,0 +1,132 @@
+import os
+import requests
+
+GITHUB_M3U_URLS = [
+    # Example format:
+    "https://raw.githubusercontent.com/BuddyChewChew/plutorefs/heads/main/pluto_us.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/pluto/refs/heads/main/pluto_ca.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/plutorefs/heads/main/pluto_gb.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/lg/lg-channels.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/roku/roku.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/buddylive-combined/refs/heads/main/combined_playlist.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/TheTVApp.m3u8",
+    "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/tv.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_au.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_ca.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_us.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_gb.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plutotv_ca.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plutotv_gb.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plutotv_us.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/samsungtvplus_ca.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/samsungtvplus_gb.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/samsungtvplus_us.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/tubi_all.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/refs/heads/main/playlist.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl.m3u8",
+    "https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u"
+]
+
+OUTPUT_FILE = "/Volumes/Kyle4tb1223/Documents/Github/tv/list/buddychewchew_Fast.m3u"
+M3U_HEADER = '#EXTM3U url-tvg="https://raw.githubusercontent.com/kyleabrahams/tv/main/scripts/www/epg.xml"'
+
+
+def get_playlist_name(url):
+    """Derives the playlist name from the URL filename (and repo name if generic)."""
+    filename = url.rstrip("/").split("/")[-1]
+    name = os.path.splitext(filename)[0]
+    if name.lower() in ("playlist", "combined_playlist"):
+        parts = url.split("/")
+        if len(parts) >= 5:
+            return parts[4]
+    return name
+
+
+def tag_channel_name(extinf_line, playlist_name):
+    """Appends [playlist_name] only to the output channel name after the last comma."""
+    if not extinf_line:
+        return "", ""
+
+    if "," in extinf_line:
+        meta, raw_name = extinf_line.rsplit(",", 1)
+        clean_name = raw_name.strip()
+        tagged_name = f"{clean_name} [{playlist_name}]" if playlist_name else clean_name
+        return tagged_name, f"{meta},{tagged_name}"
+
+    return "", extinf_line
+
+
+def fetch_and_merge_m3u(urls, output_path):
+    if not os.path.exists("/Volumes/Kyle4tb1223"):
+        print("Error: External drive '/Volumes/Kyle4tb1223' is not mounted.")
+        return
+
+    if not urls:
+        print("No URLs provided in GITHUB_M3U_URLS.")
+        return
+
+    seen_stream_urls = set()
+    channels = []
+    headers = {"User-Agent": "Mozilla/5.0"}
+
+    for url in urls:
+        playlist_name = get_playlist_name(url)
+        print(f"Fetching [{playlist_name}]: {url}")
+        try:
+            response = requests.get(url, headers=headers, timeout=15)
+            response.raise_for_status()
+            lines = response.text.splitlines()
+
+            current_extinf = None
+            extra_tags = []
+
+            for line in lines:
+                line = line.strip()
+                if not line or line.startswith("#EXTM3U"):
+                    continue
+
+                if line.startswith("#EXTINF"):
+                    current_extinf = line
+                    extra_tags = []
+                elif line.startswith("#EXTVLCOPT") or line.startswith("#KODIPROP"):
+                    extra_tags.append(line)
+                elif line.startswith("#"):
+                    continue
+                else:
+                    stream_url = line
+                    if stream_url not in seen_stream_urls:
+                        seen_stream_urls.add(stream_url)
+                        tagged_name, updated_extinf = tag_channel_name(current_extinf, playlist_name)
+                        channels.append({
+                            "name": tagged_name,
+                            "extinf": updated_extinf,
+                            "tags": list(extra_tags),
+                            "url": stream_url,
+                        })
+
+                    current_extinf = None
+                    extra_tags = []
+
+        except requests.RequestException as e:
+            print(f"Error fetching {url}: {e}")
+
+    # Sort channels A-Z by output channel name (case-insensitive)
+    channels.sort(key=lambda ch: ch["name"].lower())
+
+    merged_entries = [M3U_HEADER]
+    for ch in channels:
+        if ch["extinf"]:
+            merged_entries.append(ch["extinf"])
+        merged_entries.extend(ch["tags"])
+        merged_entries.append(ch["url"])
+
+    os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(merged_entries) + "\n")
+
+    print(f"\nDone! Saved {len(channels)} sorted unique streams to '{output_path}'.")
+
+
+if __name__ == "__main__":
+    fetch_and_merge_m3u(GITHUB_M3U_URLS, OUTPUT_FILE)

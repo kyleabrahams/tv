@@ -353,7 +353,8 @@ def build_fast_epg(tvg_ids: set):
         "https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz",
         "https://i.mjh.nz/SamsungTVPlus/all.xml",
         "https://i.mjh.nz/SamsungTVPlus/ca.xml.gz",
-        "https://raw.githubusercontent.com/acidjesuz/EPGTalk/refs/heads/master/guide.xml"
+        "https://raw.githubusercontent.com/acidjesuz/EPGTalk/refs/heads/master/guide.xml",
+        "https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.xml"
     ]
 
     seen_channels = {}
