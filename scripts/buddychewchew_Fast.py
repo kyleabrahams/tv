@@ -1,4 +1,6 @@
 import os
+import re
+from datetime import datetime
 import requests
 
 GITHUB_M3U_URLS = [
@@ -43,13 +45,17 @@ def get_playlist_name(url):
     return name
 
 
-def tag_channel_name(extinf_line, playlist_name):
-    """Appends [playlist_name] only to the output channel name after the last comma."""
+def clean_and_tag_extinf(extinf_line, playlist_name):
+    """Removes stray commas between #EXTINF attributes and appends [playlist_name] to the channel name."""
     if not extinf_line:
         return "", ""
 
     if "," in extinf_line:
         meta, raw_name = extinf_line.rsplit(",", 1)
+
+        # Clean stray commas after quoted attribute values (e.g., Roku's tvg-id="...", tvg-name="...")
+        meta = re.sub(r'"\s*,\s*', '" ', meta).strip()
+
         clean_name = raw_name.strip()
         tagged_name = f"{clean_name} [{playlist_name}]" if playlist_name else clean_name
         return tagged_name, f"{meta},{tagged_name}"
@@ -97,7 +103,7 @@ def fetch_and_merge_m3u(urls, output_path):
                     stream_url = line
                     if stream_url not in seen_stream_urls:
                         seen_stream_urls.add(stream_url)
-                        tagged_name, updated_extinf = tag_channel_name(current_extinf, playlist_name)
+                        tagged_name, updated_extinf = clean_and_tag_extinf(current_extinf, playlist_name)
                         channels.append({
                             "name": tagged_name,
                             "extinf": updated_extinf,
@@ -113,6 +119,14 @@ def fetch_and_merge_m3u(urls, output_path):
 
     # Sort channels A-Z by output channel name (case-insensitive)
     channels.sort(key=lambda ch: ch["name"].lower())
+
+    # Stamp the first channel (both display name after comma and tvg-name if present)
+    if channels and channels[0]["extinf"]:
+        stamp = datetime.now().strftime("%I:%M %p %b %d").lstrip("0").replace(" 0", " ")
+        ext = f"{channels[0]['extinf']} ({stamp})"
+        if 'tvg-name="' in ext:
+            ext = re.sub(r'tvg-name="([^"]*)"', rf'tvg-name="\1 ({stamp})"', ext)
+        channels[0]["extinf"] = ext
 
     merged_entries = [M3U_HEADER]
     for ch in channels:
