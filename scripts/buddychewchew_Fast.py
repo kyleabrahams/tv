@@ -3,6 +3,9 @@ import re
 from datetime import datetime
 import requests
 
+# --- CONFIGURATION ---
+DEDUPLICATE_CHANNELS = True  # Set to True to remove duplicate channel names (prioritizing Canada), False to keep all
+
 GITHUB_M3U_URLS = [
     # Example format:
     "https://raw.githubusercontent.com/BuddyChewChew/plutorefs/heads/main/pluto_us.m3u",
@@ -13,7 +16,7 @@ GITHUB_M3U_URLS = [
     "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/buddylive-combined/refs/heads/main/combined_playlist.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/TheTVApp.m3u8",
-    "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/tv.m3u",
+    # "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/tv.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_ca.m3u",
     # "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_au.m3u",
     # "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_us.m3u",
@@ -48,7 +51,7 @@ def get_playlist_name(url):
 def clean_and_tag_extinf(extinf_line, playlist_name):
     """Removes stray commas between #EXTINF attributes and appends [playlist_name] to the channel name."""
     if not extinf_line:
-        return "", ""
+        return "", "", ""
 
     if "," in extinf_line:
         meta, raw_name = extinf_line.rsplit(",", 1)
@@ -58,9 +61,35 @@ def clean_and_tag_extinf(extinf_line, playlist_name):
 
         clean_name = raw_name.strip()
         tagged_name = f"{clean_name} [{playlist_name}]" if playlist_name else clean_name
-        return tagged_name, f"{meta},{tagged_name}"
+        return clean_name, tagged_name, f"{meta},{tagged_name}"
 
-    return "", extinf_line
+    return "", "", extinf_line
+
+
+def get_region_priority(playlist_name, extinf_line):
+    """
+    Returns a priority score (lower = higher priority).
+    Canada = 1, US = 2, UK/GB = 3, AU = 4, Other = 5.
+    """
+    pl = playlist_name.lower()
+    ext = extinf_line.lower()
+
+    if pl.endswith("_ca") or "canada" in pl or 'group-title="canada"' in ext:
+        return 1
+    if pl.endswith("_us") or pl in ("roku", "xumo_playlist", "tcl", "airy_channels", "thetvapp"):
+        return 2
+    if pl.endswith("_gb") or pl == "rakutentv":
+        return 3
+    if pl.endswith("_au"):
+        return 4
+    return 5
+
+
+def normalize_channel_key(base_name):
+    """Normalizes channel names so minor punctuation/spacing differences still match as duplicates."""
+    # Strip trailing region tags if already present in source (e.g., "(Canada)" or "(CA)")
+    name = re.sub(r"\s*\((canada|ca|us|usa|uk|gb|au)\)\s*$", "", base_name, flags=re.IGNORECASE)
+    return re.sub(r"[^a-z0-9]+", "", name.lower())
 
 
 def fetch_and_merge_m3u(urls, output_path):
@@ -103,12 +132,14 @@ def fetch_and_merge_m3u(urls, output_path):
                     stream_url = line
                     if stream_url not in seen_stream_urls:
                         seen_stream_urls.add(stream_url)
-                        tagged_name, updated_extinf = clean_and_tag_extinf(current_extinf, playlist_name)
+                        base_name, tagged_name, updated_extinf = clean_and_tag_extinf(current_extinf, playlist_name)
                         channels.append({
+                            "base_name": base_name,
                             "name": tagged_name,
                             "extinf": updated_extinf,
                             "tags": list(extra_tags),
                             "url": stream_url,
+                            "priority": get_region_priority(playlist_name, updated_extinf),
                         })
 
                     current_extinf = None
@@ -116,6 +147,15 @@ def fetch_and_merge_m3u(urls, output_path):
 
         except requests.RequestException as e:
             print(f"Error fetching {url}: {e}")
+
+    # Optional deduplication prioritizing Canadian sources
+    if DEDUPLICATE_CHANNELS:
+        best_by_channel = {}
+        for ch in channels:
+            key = normalize_channel_key(ch["base_name"]) or ch["url"]
+            if key not in best_by_channel or ch["priority"] < best_by_channel[key]["priority"]:
+                best_by_channel[key] = ch
+        channels = list(best_by_channel.values())
 
     # Sort channels A-Z by output channel name (case-insensitive)
     channels.sort(key=lambda ch: ch["name"].lower())
@@ -139,7 +179,8 @@ def fetch_and_merge_m3u(urls, output_path):
     with open(output_path, "w", encoding="utf-8") as f:
         f.write("\n".join(merged_entries) + "\n")
 
-    print(f"\nDone! Saved {len(channels)} sorted unique streams to '{output_path}'.")
+    mode_label = "deduplicated (Canada prioritized)" if DEDUPLICATE_CHANNELS else "all unique URL"
+    print(f"\nDone! Saved {len(channels)} {mode_label} streams to '{output_path}'.")
 
 
 if __name__ == "__main__":
