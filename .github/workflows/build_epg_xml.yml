@@ -50,14 +50,14 @@ jobs:
     #- name: Remove old dummy EPG files
       #run: rm -f $GITHUB_WORKSPACE/scripts/_epg-end/dummy--epg---end.xml
 
-    # Delete existing epg.xml
-    - name: Remove existing epg.xml
+    # Delete existing epg.xml.gz
+    - name: Remove existing epg.xml.gz
       run: |
-        if [ -f $GITHUB_WORKSPACE/scripts/www/epg.xml ]; then
-          rm -f $GITHUB_WORKSPACE/scripts/www/epg.xml
-          echo "epg.xml removed"
+        if [ -f $GITHUB_WORKSPACE/scripts/www/epg.xml.gz ]; then
+          rm -f $GITHUB_WORKSPACE/scripts/www/epg.xml.gz
+          echo "epg.xml.gz removed"
         else
-          echo "epg.xml not found"
+          echo "epg.xml.gz not found"
         fi
 
     # List the contents before and after the process
@@ -79,7 +79,7 @@ jobs:
       run: |
         git status
         if [ -n "$(git status --porcelain)" ]; then
-          git add ./scripts/_epg-end/* ./scripts/www/epg.xml
+          git add ./scripts/_epg-end/* ./scripts/www/epg.xml.gz
           git commit -m "Update generated EPG file and related changes"
           git push
         else
