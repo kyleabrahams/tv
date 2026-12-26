@@ -810,18 +810,30 @@ def write_epg_single_line(root, save_path):
 
 ########## Step 14b: M3U tvg-id helpers ##########
 
-def get_tvg_ids_from_m3u(m3u_file):
+def get_tvg_ids_from_m3u(m3u_files):
     """
-    Read a .m3u file and return a set of all tvg-ids found.
-    Ignores empty or malformed lines.
+    Read one or more .m3u files and return a combined set of all tvg-ids found.
+    Accepts either a single file path or a list/tuple of file paths.
     """
+    if isinstance(m3u_files, (str, os.PathLike)):
+        m3u_files = [m3u_files]
+
     tvg_ids = set()
-    with open(m3u_file, "r", encoding="utf-8") as f:
-        for line in f:
-            match = re.search(r'tvg-id="([^"]+)"', line)
-            if match:
-                tvg_ids.add(match.group(1).strip())
-    logger.info(f"✅ Found {len(tvg_ids)} TVG IDs in {m3u_file}")
+    for m3u_file in m3u_files:
+        if not os.path.exists(m3u_file):
+            logger.warning(f"⚠️ M3U file not found, skipping: {m3u_file}")
+            continue
+
+        file_ids = set()
+        with open(m3u_file, "r", encoding="utf-8") as f:
+            for line in f:
+                match = re.search(r'tvg-id="([^"]+)"', line)
+                if match:
+                    file_ids.add(match.group(1).strip())
+        tvg_ids.update(file_ids)
+        logger.info(f"✅ Found {len(file_ids)} unique TVG IDs in {m3u_file}")
+
+    logger.info(f"📋 Total combined TVG IDs across all M3U files: {len(tvg_ids)}")
     return tvg_ids
 
 
@@ -835,10 +847,10 @@ def filter_epg_by_tvg_ids(root, tvg_ids):
     # Filter channels
     for channel in root.findall("channel"):
         cid = channel.get("id", "").strip()
-        # TVG ID may be in an attribute or child element
+        # TVG ID may be in the channel 'id', a 'tvg-id' attribute, or a child element
         tvg_id = (channel.get("tvg-id") or channel.findtext("tvg-id") or "").strip()
 
-        if tvg_id in tvg_ids:
+        if cid in tvg_ids or tvg_id in tvg_ids:
             filtered_root.append(channel)
             valid_channels.add(cid)
 
@@ -851,22 +863,14 @@ def filter_epg_by_tvg_ids(root, tvg_ids):
     return filtered_root
 
 
-
 ########## Step 15: Save the merged EPG file and log success
 try:
-    # merged_tree = ET.ElementTree(merged_root)
-    # merged_tree.write(save_path, encoding="utf-8", xml_declaration=True)
     write_epg_single_line(merged_root, save_path)
-    # logger.info(f"✅ EPG file saved to {save_path}")
-    
 except Exception as e:
-    # Log error if save fails
-    error_message = f"❌Failed to save EPG file - Error: {e}"
+    error_message = f"❌ Failed to save EPG file - Error: {e}"
     logging.error(error_message)
     logger.info(error_message)
-  
 
-  
 
 ########## Step 16: __main__ block (TVG-ID filtered) ##########
 if __name__ == "__main__":
@@ -880,10 +884,13 @@ if __name__ == "__main__":
     save_path = os.path.join(script_dir, "www", "epg.xml")
     ensure_permissions(save_path)
 
-    # Load TVG IDs from M3U
-    m3u_file = os.path.join(script_dir, "..", "list", "list.m3u")
-    tvg_ids = get_tvg_ids_from_m3u(m3u_file) if os.path.exists(m3u_file) else set()
-    logger.info(f"📋 Loaded {len(tvg_ids)} TVG IDs from M3U" if tvg_ids else "⚠️ No TVG IDs loaded")
+    # Load TVG IDs from multiple M3U files
+    m3u_files = [
+        os.path.join(script_dir, "..", "list", "list.m3u"),
+        os.path.join(script_dir, "..", "list", "buddychewchew_Fast.m3u"),
+    ]
+    tvg_ids = get_tvg_ids_from_m3u(m3u_files)
+    logger.info(f"📋 Loaded {len(tvg_ids)} TVG IDs from M3U files" if tvg_ids else "⚠️ No TVG IDs loaded")
 
     # -------------------------
     # Step 1: Build fast EPG
