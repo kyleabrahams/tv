@@ -7,6 +7,7 @@ import os  # File and directory operations (paths, creating folders, permissions
 import re  # Regular expressions for searching and modifying text patterns
 import io  # In-memory streams for handling bytes/text like files
 import gzip  # Read and write .gz compressed files
+import shutil  # High-level file operations (copy, move, delete)
 import time  # Basic time functions (timestamps, delays)
 import logging  # Logging framework for structured console/file output
 import subprocess  # Run external commands or scripts from Python
@@ -36,6 +37,8 @@ import pytz  # Timezone handling (needed for accurate EPG timestamps)
 
 
 ########## Step 2: === Configuration ===
+
+COMPRESS_EPG_GZ = True  # True = output epg.xml.gz (recommended for GitHub), False = output uncompressed epg.xml
 
 # Detect if running in GitHub Actions
 CI_SAFE = os.getenv("GITHUB_ACTIONS") == "true"
@@ -345,6 +348,7 @@ def build_fast_epg(tvg_ids: set):
         "https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml",
         "https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl_epg.xml",
         "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz",
+        "https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/refs/heads/main/lg_channels_us.xml",
         "https://i.mjh.nz/PlutoTV/all.xml",
         "https://github.com/matthuisman/i.mjh.nz/raw/refs/heads/master/PlutoTV/all.xml.gz",
         "https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/ca.xml.gz",
@@ -865,7 +869,14 @@ def filter_epg_by_tvg_ids(root, tvg_ids):
 
 ########## Step 15: Save the merged EPG file and log success
 try:
-    write_epg_single_line(merged_root, save_path)
+    if save_path.endswith(".gz"):
+        temp_xml_path = save_path[:-3]
+        write_epg_single_line(merged_root, temp_xml_path)
+        with open(temp_xml_path, "rb") as f_in, gzip.open(save_path, "wb", compresslevel=9) as f_out:
+            shutil.copyfileobj(f_in, f_out)
+        os.remove(temp_xml_path)
+    else:
+        write_epg_single_line(merged_root, save_path)
 except Exception as e:
     error_message = f"❌ Failed to save EPG file - Error: {e}"
     logging.error(error_message)
@@ -881,8 +892,9 @@ if __name__ == "__main__":
     epg_end_dir = os.path.join(script_dir, "_epg-end")
     os.makedirs(epg_end_dir, exist_ok=True)
 
-    save_path = os.path.join(script_dir, "www", "epg.xml")
-    ensure_permissions(save_path)
+    raw_xml_path = os.path.join(script_dir, "www", "epg.xml")
+    final_save_path = f"{raw_xml_path}.gz" if COMPRESS_EPG_GZ else raw_xml_path
+    ensure_permissions(final_save_path)
 
     # Load TVG IDs from multiple M3U files
     m3u_files = [
@@ -933,22 +945,33 @@ if __name__ == "__main__":
     # -------------------------
     logger.info(f"🔄 Merging {len(epg_files)} EPG files...")
     try:
-        build_data(epg_files, save_path, tvg_ids=tvg_ids, folder_path=epg_end_dir)
+        build_data(epg_files, raw_xml_path, tvg_ids=tvg_ids, folder_path=epg_end_dir)
+
+        if COMPRESS_EPG_GZ:
+            logger.info(f"🗜️ Compressing {raw_xml_path} -> {final_save_path}...")
+            with open(raw_xml_path, "rb") as f_in, gzip.open(final_save_path, "wb", compresslevel=9) as f_out:
+                shutil.copyfileobj(f_in, f_out)
+            os.remove(raw_xml_path)  # Remove large uncompressed XML so GitHub doesn't reject it
     except Exception as e:
-        logger.error(f"❌ Failed to merge EPG files: {e}")
+        logger.error(f"❌ Failed to merge/compress EPG files: {e}")
         sys.exit(1)
 
     # -------------------------
-    # Step 5: Final sanity check
+    # Step 5: Final sanity check (supports both .xml and .xml.gz)
     # -------------------------
     try:
-        tree = ET.parse(save_path)
+        if final_save_path.endswith(".gz"):
+            with gzip.open(final_save_path, "rb") as f:
+                tree = ET.parse(f)
+        else:
+            tree = ET.parse(final_save_path)
+
         root = tree.getroot()
         if not root.findall("channel"):
-            logger.warning("⚠️ epg.xml has no channels after merge")
+            logger.warning("⚠️ EPG file has no channels after merge")
         if not root.findall("programme"):
-            logger.warning("⚠️ epg.xml has no programmes after merge")
+            logger.warning("⚠️ EPG file has no programmes after merge")
     except Exception as e:
-        logger.error(f"❌ Failed to read final epg.xml for sanity check: {e}")
+        logger.error(f"❌ Failed to read final EPG file for sanity check: {e}")
 
-    logger.info(f"✅ epg.xml successfully created at: {save_path}")
+    logger.info(f"✅ EPG successfully created at: {final_save_path}")
