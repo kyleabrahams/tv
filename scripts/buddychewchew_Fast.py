@@ -2,9 +2,11 @@ import os
 import re
 from datetime import datetime
 import requests
+import html
+
 
 # --- CONFIGURATION ---
-DEDUPLICATE_CHANNELS = True  # Set to True to remove duplicate channel names (prioritizing Canada), False to keep all
+DEDUPLICATE_CHANNELS = True  # Set to True / False to remove duplicate channel names (prioritizing Canada), False to keep all
 
 GITHUB_M3U_URLS = [
     # Example format:
@@ -49,21 +51,32 @@ def get_playlist_name(url):
 
 
 def clean_and_tag_extinf(extinf_line, playlist_name):
-    """Removes stray commas between #EXTINF attributes and appends [playlist_name] to the channel name."""
+    """Unescapes HTML entities, cleans messy sports UTC timestamps, removes stray commas, and appends [playlist_name]."""
     if not extinf_line:
         return "", "", ""
 
-    if "," in extinf_line:
+    extinf_line = html.unescape(extinf_line)
+
+    # Split on the comma after the last quoted attribute
+    match = re.match(r'^(#EXTINF:[^"\s]*(?:\s+[a-zA-Z0-9_-]+="[^"]*"\s*,?)*)\s*,(.*)$', extinf_line)
+    if match:
+        meta = match.group(1)
+        raw_name = match.group(2)
+    elif "," in extinf_line:
         meta, raw_name = extinf_line.rsplit(",", 1)
+    else:
+        return "", "", extinf_line
 
-        # Clean stray commas after quoted attribute values (e.g., Roku's tvg-id="...", tvg-name="...")
-        meta = re.sub(r'"\s*,\s*', '" ', meta).strip()
+    # Clean stray commas between quoted attribute values
+    meta = re.sub(r'"\s*,\s*', '" ', meta).strip()
 
-        clean_name = raw_name.strip()
-        tagged_name = f"{clean_name} [{playlist_name}]" if playlist_name else clean_name
-        return clean_name, tagged_name, f"{meta},{tagged_name}"
+    # Strip duplicate UTC timestamps like " - 6/6/26 - 1:40:00 AM UTC" or " - 6/6/26, 1:40:00 AM UTC"
+    utc_pattern = r'\s*-\s*\d{1,2}/\d{1,2}/\d{2,4}[,\s-]+\d{1,2}:\d{2}:\d{2}\s*[AP]M\s*UTC'
+    meta = re.sub(utc_pattern, '', meta)
+    clean_name = re.sub(utc_pattern, '', raw_name).strip()
 
-    return "", "", extinf_line
+    tagged_name = f"{clean_name} [{playlist_name}]" if playlist_name else clean_name
+    return clean_name, tagged_name, f"{meta},{tagged_name}"
 
 
 def get_region_priority(playlist_name, extinf_line):
