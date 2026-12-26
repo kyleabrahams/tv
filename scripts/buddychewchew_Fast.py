@@ -36,7 +36,7 @@ GITHUB_M3U_URLS = [
 ]
 
 OUTPUT_FILE = "/Volumes/Kyle4tb1223/Documents/Github/tv/list/buddychewchew_Fast.m3u"
-M3U_HEADER = '#EXTM3U url-tvg="https://raw.githubusercontent.com/kyleabrahams/tv/main/scripts/www/epg.xml"'
+M3U_HEADER = '#EXTM3U url-tvg="https://raw.githubusercontent.com/kyleabrahams/tv/main/scripts/www/epg.xml.gz"'
 
 
 def get_playlist_name(url):
