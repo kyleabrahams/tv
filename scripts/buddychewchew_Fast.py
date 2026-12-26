@@ -1,12 +1,12 @@
+import html
 import os
 import re
 from datetime import datetime
 import requests
-import html
-
 
 # --- CONFIGURATION ---
-DEDUPLICATE_CHANNELS = True  # Set to True / False to remove duplicate channel names (prioritizing Canada), False to keep all
+DEDUPLICATE_CHANNELS = True  # Set to True to remove duplicate channel names (prioritizing Canada), False to keep all
+OMIT_ESPANOL = True          # Set to True to skip channels containing "Español" / "Espanol", False to keep them
 
 GITHUB_M3U_URLS = [
     # Example format:
@@ -79,6 +79,12 @@ def clean_and_tag_extinf(extinf_line, playlist_name):
     return clean_name, tagged_name, f"{meta},{tagged_name}"
 
 
+def is_espanol_channel(base_name, extinf_line):
+    """Checks if 'español' or 'espanol' appears in the channel name or #EXTINF metadata."""
+    text = f"{base_name} {extinf_line}".lower()
+    return "español" in text or "espanol" in text
+
+
 def get_region_priority(playlist_name, extinf_line):
     """
     Returns a priority score (lower = higher priority).
@@ -100,7 +106,6 @@ def get_region_priority(playlist_name, extinf_line):
 
 def normalize_channel_key(base_name):
     """Normalizes channel names so minor punctuation/spacing differences still match as duplicates."""
-    # Strip trailing region tags if already present in source (e.g., "(Canada)" or "(CA)")
     name = re.sub(r"\s*\((canada|ca|us|usa|uk|gb|au)\)\s*$", "", base_name, flags=re.IGNORECASE)
     return re.sub(r"[^a-z0-9]+", "", name.lower())
 
@@ -146,6 +151,12 @@ def fetch_and_merge_m3u(urls, output_path):
                     if stream_url not in seen_stream_urls:
                         seen_stream_urls.add(stream_url)
                         base_name, tagged_name, updated_extinf = clean_and_tag_extinf(current_extinf, playlist_name)
+
+                        if OMIT_ESPANOL and is_espanol_channel(base_name, updated_extinf):
+                            current_extinf = None
+                            extra_tags = []
+                            continue
+
                         channels.append({
                             "base_name": base_name,
                             "name": tagged_name,
