@@ -16,7 +16,7 @@ GITHUB_M3U_URLS = [
     "https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/lg/lg-channels.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/roku/roku.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u",
-    "https://raw.githubusercontent.com/BuddyChewChew/buddylive-combined/refs/heads/main/combined_playlist.m3u",
+    # "https://raw.githubusercontent.com/BuddyChewChew/buddylive-combined/refs/heads/main/combined_playlist.m3u",
     # "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/TheTVApp.m3u8",
     # "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/tv.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_ca.m3u",
@@ -51,7 +51,7 @@ def get_playlist_name(url):
 
 
 def clean_and_tag_extinf(extinf_line, playlist_name):
-    """Unescapes HTML entities, cleans messy sports UTC timestamps, removes stray commas, and appends [playlist_name]."""
+    """Unescapes HTML entities, cleans messy sports UTC timestamps, removes stray commas, and appends short_tag without brackets."""
     if not extinf_line:
         return "", "", ""
 
@@ -75,7 +75,12 @@ def clean_and_tag_extinf(extinf_line, playlist_name):
     meta = re.sub(utc_pattern, '', meta)
     clean_name = re.sub(utc_pattern, '', raw_name).strip()
 
-    tagged_name = f"{clean_name} [{playlist_name}]" if playlist_name else clean_name
+    # Shorten playlist_name to a single word (e.g., "xumo_playlist" -> "xumo")
+    short_tag = ""
+    if playlist_name:
+        short_tag = re.split(r'[_\-\s]+', playlist_name.strip())[0]
+
+    tagged_name = f"{clean_name} {short_tag}" if short_tag else clean_name
     return clean_name, tagged_name, f"{meta},{tagged_name}"
 
 
