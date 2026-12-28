@@ -101,12 +101,11 @@ def create_epg_xml(num_days=5, programs_per_day=24):
 
     # Step 4: Get current time in Toronto (DST-aware)
     import pytz
-    from datetime import datetime, timedelta
+    from datetime import datetime, timedelta, timezone
 
     toronto_tz = pytz.timezone("America/Toronto")
-    utc_now = datetime.utcnow().replace(tzinfo=pytz.UTC)
+    utc_now = datetime.now(timezone.utc)
     start_time = utc_now.astimezone(toronto_tz)  # Toronto local time with DST applied
-
     # Step 5: Generate program schedule
     for day in range(num_days):
         for program_index in range(programs_per_day):

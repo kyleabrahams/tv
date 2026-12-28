@@ -11,6 +11,7 @@ import shutil  # High-level file operations (copy, move, delete)
 import time  # Basic time functions (timestamps, delays)
 import logging  # Logging framework for structured console/file output
 import subprocess  # Run external commands or scripts from Python
+import tempfile  # Create temporary files and directories
 from datetime import datetime  # Date/time objects (timestamps, formatting)
 from time import sleep  # Pause execution for a number of seconds
 from xml.etree import ElementTree as ET  # XML parsing and creation (main XMLTV manipulation)
@@ -344,14 +345,15 @@ def build_fast_epg(tvg_ids: set):
         "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz",
-        "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
+        # "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
         # "https://raw.githubusercontent.com/BuddyChewChew/multi-epg-light/raw/refs/heads/main/epgs/light-epg.xml.gz",
         "https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml",
         "https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl_epg.xml",
         "https://raw.githubusercontent.com/BuddyChewChew/plex-alt-fast-channels/main/playlists/plex_ca.xml.gz",
         "https://raw.githubusercontent.com/BuddyChewChew/tubi-scraper/refs/heads/main/tubi_epg.xml",
         "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz",
-        "https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/refs/heads/main/lg_channels_us.xml",
+        # "https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/refs/heads/main/lg_channels_us.xml",
+        "https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/lg/epg.xml",
         "https://i.mjh.nz/PlutoTV/all.xml",
         "https://github.com/matthuisman/i.mjh.nz/raw/refs/heads/master/PlutoTV/all.xml.gz",
         "https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/ca.xml.gz",
@@ -372,16 +374,31 @@ def build_fast_epg(tvg_ids: set):
 
     for index, url in enumerate(XMLTV_URLS, start=1):
         log_message(f"🔄 Fetching {index}/{total_urls} - {url}")
-        tree = fetch_epg_data(url, index=index, total=total_urls)
+        tree = fetch_epg_data(url, index=index, total=total_urls, tvg_ids=tvg_ids)
         if not tree:
             continue
         root = tree.getroot()
+        # channels_found = root.findall("channel")
+        # print(f"DEBUG: {url}")
+        # print(f"  → found {len(channels_found)} <channel> elements")
+        # if channels_found:
+        #     ch = channels_found[0]
+        #     print(f"  → tag = {ch.tag}")
+        #     print(f"  → attrib = {ch.attrib}")
+        #     print(f"  → id via .get('id') = {ch.get('id')}")
+        #     print(f"  → raw XML snippet: {ET.tostring(ch, encoding='unicode')[:200]}")
 
         # --- Channels ---
+        # for channel in root.findall("channel"):
+        #     cid = channel.get("id")
+        #     if not cid or (tvg_ids and cid not in tvg_ids):
+        #         continue  # Skip channels not in M3U
+
         for channel in root.findall("channel"):
             cid = channel.get("id")
-            if not cid or (tvg_ids and cid not in tvg_ids):
-                continue  # Skip channels not in M3U
+            if not cid:
+                continue
+    # TEMP: ignore tvg_ids filter so we can see the real IDs
 
             if cid not in seen_channels:
                 # Remove icons
@@ -658,55 +675,107 @@ def fetch_epg_data(
     total: int = 1,
     retries: int = 3,
     delay_sec: int = 5,
-    folder_path: str = "scripts/_epg-end"
+    folder_path: str = "scripts/_epg-end",
+    tvg_ids: Optional[set] = None,
 ) -> Optional[ET.ElementTree]:
     """
-    Fetch XML from a remote URL or local file.
-    Supports .gz files and retries for remote requests.
-    Logs full URL and returns an ElementTree or None on failure.
+    Memory-efficient fetch + parse.
+    Downloads to a temp file and uses iterparse when possible.
     """
 
-    def parse_xml_bytes(xml_bytes: bytes) -> Optional[ET.ElementTree]:
-        """Parse XML from bytes and return ElementTree, None if parse fails."""
+    def parse_with_iterparse(fileobj, tvg_ids: Optional[set] = None) -> Optional[ET.ElementTree]:
+        """
+        Stream-parse the XML and only keep channels + programmes
+        that match the given tvg_ids. Returns a new small ElementTree.
+        """
         try:
-            return ET.ElementTree(ET.fromstring(xml_bytes))
+            context = ET.iterparse(fileobj, events=("end",))
+            new_root = ET.Element("tv")
+            channels = {}          # id -> new clean channel element
+            programmes = []
+
+            for event, elem in context:
+                if elem.tag == "channel":
+                    cid = elem.get("id")
+                    if cid and (not tvg_ids or cid in tvg_ids):
+                        # Create a fresh copy so clear() doesn't destroy it
+                        new_ch = ET.Element("channel", attrib=dict(elem.attrib))
+                        for child in list(elem):
+                            if child.tag != "icon":          # drop icons
+                                new_ch.append(child)
+                        channels[cid] = new_ch
+                    elem.clear()  # free memory of the original
+
+                elif elem.tag == "programme":
+                    cid = elem.get("channel")
+                    if cid and (not tvg_ids or cid in tvg_ids):
+                        programmes.append(elem)
+                    else:
+                        elem.clear()
+
+            # Build the final tree
+            for ch in channels.values():
+                new_root.append(ch)
+            for prog in programmes:
+                new_root.append(prog)
+
+            return ET.ElementTree(new_root)
+
         except ET.ParseError as e:
             log_message(f"❌ Failed to parse XML: {e}", level="error")
             return None
-
-    # Log full URL once
-    # log_message(f"🔄 Fetching {index}/{total} - {url}")
+        except Exception as e:
+            log_message(f"❌ Unexpected parse error: {e}", level="error")
+            return None
 
     is_remote = url.startswith(("http://", "https://"))
 
     # -------------------------
-    # REMOTE URL
+    # REMOTE
     # -------------------------
     if is_remote:
         for attempt in range(1, retries + 1):
+            tmp_path = None
             try:
-                r = requests.get(url, timeout=10)
-                if r.status_code != 200:
-                    log_message(f"❌ HTTP {r.status_code} from {url}", level="error")
-                    return None
+                # Stream download to a temporary file
+                with tempfile.NamedTemporaryFile(delete=False, suffix=".tmp") as tmp:
+                    tmp_path = tmp.name
 
-                if not r.content:
-                    log_message(f"⚠️ Empty response from {url}", level="warning")
-                    return None
+                with requests.get(url, stream=True, timeout=60) as r:
+                    if r.status_code != 200:
+                        log_message(f"❌ HTTP {r.status_code} from {url}", level="error")
+                        return None
 
-                # Handle gzip
-                if url.endswith(".gz") or r.content[:2] == b'\x1f\x8b':
-                    with gzip.GzipFile(fileobj=io.BytesIO(r.content)) as gz:
-                        xml_bytes = gz.read()
-                    return parse_xml_bytes(xml_bytes)
+                    with open(tmp_path, "wb") as f:
+                        for chunk in r.iter_content(chunk_size=1024 * 1024):
+                            if chunk:
+                                f.write(chunk)
+
+                # Detect gzip
+                is_gzip = url.endswith(".gz")
+                if not is_gzip:
+                    with open(tmp_path, "rb") as f:
+                        is_gzip = f.read(2) == b"\x1f\x8b"
+
+                if is_gzip:
+                    with gzip.open(tmp_path, "rb") as gz:
+                        tree = parse_with_iterparse(gz, tvg_ids)
                 else:
-                    return parse_xml_bytes(r.content)
+                    with open(tmp_path, "rb") as f:
+                        tree = parse_with_iterparse(f, tvg_ids)
 
-            except requests.RequestException as e:
+                return tree
+
+            except Exception as e:
                 log_message(f"⚠️  Attempt {attempt}/{retries} failed for {url}: {e}", level="warning")
                 if attempt < retries:
-                    log_message(f"⏳ Retrying in {delay_sec}s...", level="info")
                     time.sleep(delay_sec)
+            finally:
+                if tmp_path and os.path.exists(tmp_path):
+                    try:
+                        os.unlink(tmp_path)
+                    except Exception:
+                        pass
 
         log_message(f"❌ Failed to fetch {url} after {retries} attempts", level="error")
         return None
@@ -725,21 +794,127 @@ def fetch_epg_data(
         try:
             if url.endswith(".gz"):
                 with gzip.open(url, "rb") as f:
-                    xml_bytes = f.read()
-                if not xml_bytes:
-                    log_message(f"⚠️ Empty local file: {url}", level="warning")
-                    return None
-                return parse_xml_bytes(xml_bytes)
+                    return parse_with_iterparse(f, tvg_ids)
             else:
-                return ET.parse(url)
-        except ET.ParseError as e:
-            log_message(f"❌ Failed to parse local XML file {url}: {e}", level="error")
-            return None
+                with open(url, "rb") as f:
+                    return parse_with_iterparse(f, tvg_ids)
         except Exception as e:
             log_message(f"❌ Error reading local file {url}: {e}", level="error")
             return None
-        
 
+        
+def parse_with_iterparse(fileobj, tvg_ids: Optional[set] = None) -> Optional[ET.ElementTree]:
+    """
+    Stream-parse the XML and only keep channels + programmes
+    that match the given tvg_ids. Returns a new small ElementTree.
+    """
+    try:
+        context = ET.iterparse(fileobj, events=("end",))
+        new_root = ET.Element("tv")
+        channels = {}          # id -> new clean channel element
+        programmes = []
+
+        for event, elem in context:
+            if elem.tag == "channel":
+                cid = elem.get("id")
+                if cid and (not tvg_ids or cid in tvg_ids):
+                    # Create a fresh copy so clear() doesn't destroy it
+                    new_ch = ET.Element("channel", attrib=dict(elem.attrib))
+                    for child in list(elem):
+                        if child.tag != "icon":          # drop icons
+                            new_ch.append(child)
+                    channels[cid] = new_ch
+                elem.clear()  # free memory of the original
+
+            elif elem.tag == "programme":
+                cid = elem.get("channel")
+                if cid and (not tvg_ids or cid in tvg_ids):
+                    # Keep the programme element (we don't clear matching ones)
+                    programmes.append(elem)
+                else:
+                    elem.clear()
+
+        # Build the final tree
+        for ch in channels.values():
+            new_root.append(ch)
+        for prog in programmes:
+            new_root.append(prog)
+
+        return ET.ElementTree(new_root)
+
+    except ET.ParseError as e:
+        log_message(f"❌ Failed to parse XML: {e}", level="error")
+        return None
+    except Exception as e:
+        log_message(f"❌ Unexpected parse error: {e}", level="error")
+        return None
+
+    
+    # -------------------------
+    # REMOTE
+    # -------------------------
+    if is_remote:
+        for attempt in range(1, retries + 1):
+            try:
+                # Stream download to a temporary file
+                with tempfile.NamedTemporaryFile(delete=False, suffix=".tmp") as tmp:
+                    tmp_path = tmp.name
+
+                with requests.get(url, stream=True, timeout=60) as r:   # longer timeout
+                    if r.status_code != 200:
+                        log_message(f"❌ HTTP {r.status_code} from {url}", level="error")
+                        return None
+
+                    with open(tmp_path, "wb") as f:
+                        for chunk in r.iter_content(chunk_size=1024 * 1024):  # 1 MB chunks
+                            if chunk:
+                                f.write(chunk)
+
+                # Now parse from the temp file
+                if url.endswith(".gz") or open(tmp_path, "rb").read(2) == b'\x1f\x8b':
+                    with gzip.open(tmp_path, "rb") as gz:
+                        tree = parse_with_iterparse(gz, tvg_ids)
+                else:
+                    with open(tmp_path, "rb") as f:
+                        tree = parse_with_iterparse(f, tvg_ids)
+
+                os.unlink(tmp_path)
+                return tree
+
+            except Exception as e:
+                log_message(f"⚠️  Attempt {attempt}/{retries} failed for {url}: {e}", level="warning")
+                if attempt < retries:
+                    time.sleep(delay_sec)
+                try:
+                    if os.path.exists(tmp_path):
+                        os.unlink(tmp_path)
+                except:
+                    pass
+
+        log_message(f"❌ Failed to fetch {url} after {retries} attempts", level="error")
+        return None
+
+    # -------------------------
+    # LOCAL FILE
+    # -------------------------
+    else:
+        if not os.path.isabs(url):
+            url = os.path.join(folder_path, url)
+
+        if not os.path.exists(url):
+            log_message(f"❌ Local file does not exist: {url}", level="error")
+            return None
+
+        try:
+            if url.endswith(".gz"):
+                with gzip.open(url, "rb") as f:
+                    return parse_with_iterparse(f, tvg_ids)
+            else:
+                with open(url, "rb") as f:
+                    return parse_with_iterparse(f, tvg_ids)
+        except Exception as e:
+            log_message(f"❌ Error reading local file {url}: {e}", level="error")
+            return None
 
 
 ########## Step 13: Function to reorder channels to the top of the XML
@@ -911,7 +1086,7 @@ if __name__ == "__main__":
     # Step 1: Build fast EPG
     # -------------------------
     if run_build_fast_epg:
-        logger.info("▶️ Building fast-epg-end.xml (TVG filtered)...")
+        logger.info("▶️  Building fast-epg-end.xml (TVG filtered)...")
         try:
             build_fast_epg(tvg_ids)
         except Exception as e:
