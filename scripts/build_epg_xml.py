@@ -345,6 +345,7 @@ def build_fast_epg(tvg_ids: set):
         "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz",
+        "https://raw.githubusercontent.com/epgforge/iptv-epg/main/epg/yupptv.xml.gz",
         # "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
         # "https://raw.githubusercontent.com/BuddyChewChew/multi-epg-light/raw/refs/heads/main/epgs/light-epg.xml.gz",
         "https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml",

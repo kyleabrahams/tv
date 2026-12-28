@@ -81,6 +81,7 @@ def clean_and_tag_extinf(extinf_line, playlist_name):
         "samsung_tv_plus": "samsung.",
         "plutotv": "pluto.",
         "rakutentv": "rakuten.",
+        "pluto": "pluto.",
         "plex": "plex.",
         "roku": "roku.",
         "tubi": "tubi.",
