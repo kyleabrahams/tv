@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 28 532 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 28 601 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -1311,7 +1311,7 @@ http://tv14s.xyz:8080/1R9F9u/581580/10252
 # http://kytv.xyz:80/brendan1/brendan1/181956.ts
 # #EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" tvg-name="Game Show Network" tvg-logo="https://i.ibb.co/8x4tXvP/Game-Show-Network-2018-1.png" group-title="Game Shows",US Game Show Network tv14s.
 # http://tv14s.xyz:8080/1R9F9u/581580/57430
-#EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" tvg-name="Game Show Network" tvg-logo="https://i.ibb.co/8x4tXvP/Game-Show-Network-2018-1.png" group-title="Game Shows",US Game Show Network a-cdn.
+#EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" tvg-name="Game Show Network" tvg-logo="https://i.ibb.co/8x4tXvP/Game-Show-Network-2018-1.png" group-title="Game Shows",US Game Show Network klowdtv.
 https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GameTV.Canada.ca2" tvg-name="Game TV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/game-tv-ca.png?raw=true" group-title="Game Shows",GameTV xv5.
@@ -1320,7 +1320,7 @@ http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/6476/index.m3u8
 # http://bgdc.live:25461/biosysinc/90941859/190882
 # #EXTINF:-1 tvg-id="GameTV.Canada.ca2" tvg-name="Game TV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/game-tv-ca.png?raw=true" group-title="Game Shows",GameTV kyt.
 # http://kytv.xyz:80/brendan1/brendan1/181957.ts
-#EXTINF:-1 tvg-id="" tvg-name="Game TV" tvg-logo="https://i.ibb.co/cKcYt5yw/game-plus-1.png" group-title="Game Shows",Game+ a-cdn.
+#EXTINF:-1 tvg-id="" tvg-name="Game TV" tvg-logo="https://i.ibb.co/cKcYt5yw/game-plus-1.png" group-title="Game Shows",Game+ klowdtv.
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 # #EXTINF:-1 tvg-id="TVO.ca2" tvg-name="tV Ontario HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tvo-ca.png?raw=true" group-title="Canada",TV Ontario 1tv.
 # http://tv14s.xyz:8080/1R9F9u/581580/57369
@@ -1855,8 +1855,8 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/bw5g1vx3k9/out/v
 # http://cdn1host.online:2999/xman2/hhqgjFfHXF/1605
 # #EXTINF:-1 tvg-id="MovieMax.(Max.6).-.East.us" tvg-name="MovieMax" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cinemax-moviemax-us.png?raw=true" group-title="Movies",Cinemax MovieMax xip.
 # http://xxip25.top:8080/Randynj42@gmail.com/D8568837838C/13480
-#EXTINF:-1 tvg-id="MovieMax.(Max.6).-.East.us" tvg-name="MovieMax" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cinemax-moviemax-us.png?raw=true" group-title="Movies",Cinemax MovieMax xv5.
-http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/6155/index.m3u8
+# #EXTINF:-1 tvg-id="MovieMax.(Max.6).-.East.us" tvg-name="MovieMax" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cinemax-moviemax-us.png?raw=true" group-title="Movies",Cinemax MovieMax xv5.
+# http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/6155/index.m3u8
 
 
 # #EXTINF:-1 tvg-id="I519.59948.schedulesdirect.org" tvg-name="Cinemax ActionMax" tvg-logo="https://i.ibb.co/TMfS47rm/Action-Max-logo-1.png" group-title="Movies",Cinemax ActionMax cdn1h.
@@ -2381,7 +2381,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/325226
 
 
 
-#EXTINF:-1 tvg-id="Samsung.ca" tvg-name="------|Samsung TV|------" tvg-logo="https://cdn-icons-png.flaticon.com/512/5093/5093047.png" group-title="Ambiance",-|SERIES Channels|-
+#EXTINF:-1 tvg-id="CA2900005KG" tvg-name="------|Samsung TV|------" tvg-logo="https://cdn-icons-png.flaticon.com/512/5093/5093047.png" group-title="Ambiance",-|SERIES Channels|-
 https://jmp2.uk/stvp-CA2900005KG
 
 #EXTINF:-1 tvg-id="62ba60f059624e000781c436" tvg-logo="https://i.ibb.co/cXZ4nVfn/00s-Replay.png" group-title="Movies",00s Replay pluto.
@@ -2414,13 +2414,13 @@ https://amg00222-amg00222c4-amgplt0019.playout.now3.amagi.tv/playlist.m3u8?GdprC
 https://jmp2.uk/rok-86c08261fc015a58866210bea63eb8f4.m3u8
 #EXTINF:-1 tvg-id="GB2000955S" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2000955S_20260210T040016SQUARE.png" group-title="Unlimited Series",AMC Cupid SS.
 https://jmp2.uk/stvp-GB29000089Y
-#EXTINF:-1 tvg-id="AMC+.us" tvg-name="AMC+" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/amc-plus-vod-us.png?raw=true" group-title="Movies",AMC+ ott.
+#EXTINF:-1 tvg-id="AMC+.us2" tvg-name="AMC+" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/amc-plus-vod-us.png?raw=true" group-title="Movies",AMC+ ott.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59a51164c2c915352f04066a06f6e807:eba5cc362d1d63c0fe6460febca0fd11
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/0f5clvxn6o/out/v1/d5a953bb19734fa3baa1776266887fcb/cenc.mpd
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6a2073286c6354dc02aa8c97" tvg-name"Stories by AMC" tvg-logo="https://i.ibb.co/tpGjF36/stories-by-amc-1.png" group-title="USA",AMC Stories xumo.
 https://d3pxo1qcgzxtxs.cloudfront.net/10005/99991622/hls/playlist.m3u8?ads.xumo_channelId=99991622
-#EXTINF:-1 tvg-id="44f73ba4d03e9607dcd9bebdcb8494d86964f1d8" tvg-name="Vizio AMC Thrillers" tvg-logo="https://i.imgur.com/EVD0aIt.png" group-title="Movies",AMC Thrillers vizio.
+#EXTINF:-1 tvg-id="99951377" tvg-name="Vizio AMC Thrillers" tvg-logo="https://i.imgur.com/EVD0aIt.png" group-title="Movies",AMC Thrillers vizio.
 https://18f2fbf906cb473e8adbe37026e7e27f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Vizio_RushByAMC/playlist.m3u8
 #EXTINF:-1 tvg-id="5e84f54a82f05300080e6746" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/americas-test-kitchen-vod.png?raw=true" group-title="Home + Food",America's Test Kitchen pluto.
 https://jmp2.uk/plu-62fb66c867976d0007647e54.m3u8
@@ -2450,7 +2450,7 @@ https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
 https://dbrb49pjoymg4.cloudfront.net/10001/99951178/hls/playlist.m3u8?ads.xumo_channelId=99951178&ads._fw_ifa_type=&ads._fw_did=388298f4-7f5b-44a7-8a29-dec3c2ca5905&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=BBCHomeandGarden&ads.csid=xumo_web_BBCHomeandGarden_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3826&ads.xumo_contentName=BBCHomeandGarden&ads.xumo_providerId=3826&ads.xumo_providerName=BBCHomeandGarden&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99951178&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 #EXTINF:-1 tvg-id="60e4519e6873180007d3cddb" tvg-logo="https://images.pluto.tv/channels/60e4519e6873180007d3cddb/colorLogoPNG.png" group-title="Documentaries",BBC Travel plex.
 https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-65622eddb7d737841f30a4fd.m3u8
-#EXTINF:-1 tvg-id="EMPTY" tvg-logo="https://images.pluto.tv/channels/6486e8328e3c0a0008e5686c/colorLogoPNG.png" group-title="Limited Series",Beavis and Butt-Head pluto.
+#EXTINF:-1 tvg-id="64f8a949f5b5e4000862467c" tvg-logo="https://images.pluto.tv/channels/6486e8328e3c0a0008e5686c/colorLogoPNG.png" group-title="Limited Series",Beavis and Butt-Head pluto.
 https://jmp2.uk/plu-6486e8328e3c0a0008e5686c.m3u8
 #EXTINF:-1 tvg-id="6459" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/fjbfto.png" group-title="Movies",Best Action TV yupptv.
 https://streams2.sofast.tv/ptnr-yupptv/title-BEST_ACTION_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9a4a5412-ca99-48d3-9013-d1811b95b9d2/manifest.m3u8
