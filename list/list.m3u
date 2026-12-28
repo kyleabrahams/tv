@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 28 637 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 28 654 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -1278,8 +1278,11 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/521125
 # http://bgdc.live:25461/biosysinc/90941859/10442
 # #EXTINF:-1 tvg-id="Smithsonian.HD.Network.us2" tvg-name="US Smithsonian (East)" tvg-logo="https://blueantmedia.com/wp-content/uploads/2020/04/Smithsonian-Transparent.png" group-title="Documentaries",US Smithsonian tv14s.    
 # http://tv14s.xyz:8080/1R9F9u/581580/47369
-#EXTINF:-1 tvg-id="Smithsonian.HD.Network.us2" tvg-name="US Smithsonian (East)" tvg-logo="https://blueantmedia.com/wp-content/uploads/2020/04/Smithsonian-Transparent.png" group-title="Documentaries",US Smithsonian kytv.    
-http://kytv.xyz:80/brendan1/brendan1/175930.ts
+# #EXTINF:-1 tvg-id="Smithsonian.HD.Network.us2" tvg-name="US Smithsonian (East)" tvg-logo="https://blueantmedia.com/wp-content/uploads/2020/04/Smithsonian-Transparent.png" group-title="Documentaries",US Smithsonian kytv.    
+# http://kytv.xyz:80/brendan1/brendan1/175930.ts
+#EXTINF:-1 channel-id="5f21ea08007a49000762d349" tvg-id="5f21ea08007a49000762d349" tvg-chno="3130" tvg-name="Smithsonian Channel Selects" tvg-logo="https://images.pluto.tv/channels/5f21ea08007a49000762d349/colorLogoPNG.png" group-title="History + Science",Smithsonian Channel Selects pluto.
+https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
+
 
 # #EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA Network USATV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/1280px-USA_Network_logo_%282016%29.svg.png" group-title="USA",US USA Network   
 # http://fl7.moveonjoy.com/USA_Network/index.m3u8
