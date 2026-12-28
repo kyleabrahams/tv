@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 26 1247 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 28 1208 a tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -2481,7 +2481,7 @@ https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8
 https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8
 #EXTINF:-1 channel-id="61325d18f5166c00081b84e0-us" tvg-id="61325d18f5166c00081b84e0" tvg-chno="520" tvg-name="Classic TV: Families" tvg-logo="https://images.pluto.tv/channels/61325d18f5166c00081b84e0/colorLogoPNG.png" group-title="Classics",Classic TV: Families
 https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
-#EXTINF:-1 tvg-id="ATBD190000101" tvg-logo="https://image.xumo.com/v1/channels/channel/99951386/168x168.png?type=color_onBlack" group-title="News",CNN Headlines SS.
+#EXTINF:-1 tvg-id="GBBD1900008O3" tvg-logo="https://image.xumo.com/v1/channels/channel/99951386/168x168.png?type=color_onBlack" group-title="News",CNN Headlines SS.
 https://jmp2.uk/stvp-GBBD1900008O3
 #EXTINF:-1 tvg-id="66e0b4536ad04d0008fff4b2" tvg-logo="https://image.xumo.com/v1/channels/channel/99951387/168x168.png?type=color_onBlack" group-title="News",CNN Originals xumo.
 https://dbrb49pjoymg4.cloudfront.net/10001/99951387/hls/playlist.m3u8?ads.xumo_channelId=99951387&ads._fw_ifa_type=&ads._fw_did=44054e84-41fe-4835-b89b-be88e37d0ad3&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=WBDCNNOriginals&ads.csid=xumo_web_WBDCNNOriginals_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=4194&ads.xumo_contentName=WBDCNNOriginals&ads.xumo_providerId=4194&ads.xumo_providerName=WBDCNNOriginals&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99951387&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
@@ -2618,9 +2618,9 @@ https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-64704596e536e0faaf10be9b.m3u8
 https://dbrb49pjoymg4.cloudfront.net/10001/99991328/hls/playlist.m3u8?ads.xumo_channelId=99991328&ads._fw_ifa_type=&ads._fw_did=8c21be9a-75fb-4e0a-bf6e-690a978a8315&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=GustoTV&ads.csid=xumo_web_GustoTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=272&ads.xumo_contentName=GustoTV&ads.xumo_providerId=272&ads.xumo_providerName=GustoTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991328&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 #EXTINF:-1 tvg-id="Hallmark.Channel.HD.us2" tvg-name="Hallmark Channel" tvg-logo="https://i.ibb.co/CHMycbv/Hallmark-logo-1.png" group-title="Movies",Hallmark Channel MJE.
 http://23.237.104.106:8080/USA_HALLMARK/index.m3u8
-#EXTINF:-1 tvg-id="USBD270001633" tvg-logo="https://i.ibb.co/SVZNFJR/hallmark-mov-more-1.png" group-title="Movies",Hallmark Movies & More 1 xumo.
+#EXTINF:-1 tvg-id="99991709" tvg-logo="https://i.ibb.co/SVZNFJR/hallmark-mov-more-1.png" group-title="Movies",Hallmark Movies & More 1 xumo.
 https://live-content.xumo.com/2777/content/XM0ISD1XJOTA66/24841893/master.m3u8
-#EXTINF:-1 tvg-id="USBD270001633" tvg-logo="https://i.ibb.co/SVZNFJR/hallmark-mov-more-1.png" group-title="Movies",Hallmark Movies & More 2 xumo.
+#EXTINF:-1 tvg-id="99991709" tvg-logo="https://i.ibb.co/SVZNFJR/hallmark-mov-more-1.png" group-title="Movies",Hallmark Movies & More 2 xumo.
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 #EXTINF:-1 tvg-id="CABC5200022N1" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC5200022N1_20240611T050140SQUARE.png" group-title="Home + Food",Homeful xumo.
 https://dbrb49pjoymg4.cloudfront.net/10001/99991693/hls/playlist.m3u8?ads.xumo_channelId=99991693&ads._fw_ifa_type=&ads._fw_did=42936fe7-6745-4626-ad32-8e266ba29817&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=Homeful&ads.csid=xumo_web_Homeful_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3477&ads.xumo_contentName=Homeful&ads.xumo_providerId=3477&ads.xumo_providerName=Homeful&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991693&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
@@ -2674,8 +2674,8 @@ https://jmp2.uk/rok-52c137ae3cdc50768ad7ea3cdaf0f2f4.m3u8
 # http://tv14s.xyz:8080/1R9F9u/581580/125638
 # #EXTINF:-1 tvg-name="24/7 LOONEY TUNES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Looney_Tunes_logo_1985-2024.png" group-title="Limited Series",Looney Tunes kytv.
 # http://kytv.xyz:80/brendan1/brendan1/1356953.ts
-#EXTINF:-1 tvg-name="24/7 LOONEY TUNES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Looney_Tunes_logo_1985-2024.png" group-title="Limited Series",Looney Tunes lunar.
-http://lunar.pm:8080/Tedandjon/Together2/132751
+# #EXTINF:-1 tvg-name="24/7 LOONEY TUNES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Looney_Tunes_logo_1985-2024.png" group-title="Limited Series",Looney Tunes lunar.
+# http://lunar.pm:8080/Tedandjon/Together2/132751
 
 #EXTINF:-1 channel-id="CA300017ZS" tvg-id="CA300017ZS" tvg-chno="3509" tvg-name="Love Pets" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA300017ZS_20250523T235630SQUARE.png" group-title="Nature",Love Pets SS.
 https://jmp2.uk/stvp-CA300017ZS
@@ -2727,8 +2727,8 @@ https://jmp2.uk/stvp-CA7000015K
 https://jmp2.uk/rok-7bdac47dd6dd5204b00b1d0e4cbc9684.m3u8
 #EXTINF:-1 channel-id="5ff8c708653d080007361b14-us" tvg-id="5ff8c708653d080007361b14" tvg-chno="2020" tvg-name="Paramount+ Picks" tvg-logo="https://images.pluto.tv/channels/5ff8c708653d080007361b14/colorLogoPNG.png" group-title="United States",Paramount+ Picks
 https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8
-#EXTINF:-1 tvg-name="24/7 PAW PATROL" tvg-logo="https://assets.stickpng.com/images/59d62b903752880e93e16ebd.png" group-title="Unlimited Series",Paw Patrol pluto.
-https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8
+# #EXTINF:-1 tvg-id="5ca6748a37b88b269472dad9" tvg-name="24/7 PAW PATROL" tvg-logo="https://assets.stickpng.com/images/59d62b903752880e93e16ebd.png" group-title="Unlimited Series",Paw Patrol pluto.
+# https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8
 #EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-6876f76054325376973fd314" tvg-id="647f8d22a2fc3fadb4721685-6876f76054325376973fd314" tvg-chno="" tvg-name="Pink Panther" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3c31975b-e818-4f3b-bbe2-7e433a07d5f0/PinkPanther_logo_dark_-_Carl_HoffeldercolorwhittexteREX.png" group-title="Canada",Pink Panther
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6876f76054325376973fd314/?X-Plex-Token=imhnsHKEzbTyXBtwwjPA
 #EXTINF:-1 channel-id="GBAK3504503A" tvg-id="GBAK3504503A" tvg-chno="4995" tvg-name="Pluto TV Action" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAK3504503A_20250107T022859SQUARE.png" group-title="Movies",Pluto TV Action
@@ -2755,8 +2755,6 @@ https://jmp2.uk/stvp-GBAI5000001A
 https://jmp2.uk/stvp-GBAK3504504A
 #EXTINF:-1 channel-id="USBA300005MK-us" tvg-id="USBA300005MK" tvg-chno="1406" tvg-name="Pluto TV Westerns" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300005MK_20241112T000726SQUARE.png" group-title="Classics",Pluto TV Westerns
 https://jmp2.uk/stvp-USBA300005MK
-#EXTINF:-1 tvg-id="6823030830b839eca51489d6" tvg-name="Popstar! TV" tvg-logo="https://i.imgur.com/kFO675K.png" group-title="Unlimited Series",Popstar! plex.
-https://linear-10.frequency.stream/dist/plex/10/hls/master/playlist.m3u8?ads.plex_token=MorUy57ijWhGe4ixZb_T&ads.plex_id=5ef11487d33ab9004048a1d6&ads.device_id=df8e1a36-847d-5096-86a7-3803ed330ede&ads.dnt=0&ads.us_privacy=1---&checkedby:iptvcat.com
 #EXTINF:-1 tvg-id="63b48016d9dd51000828fa37" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2500017XQ_20240528T020725SQUARE.png" group-title="Automotive",PowerNation pluto.
 https://jmp2.uk/plu-63b48016d9dd51000828fa37.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66a2e57a0b91165254efdb4a" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3500004RC_20240520T215934SQUARE.png" group-title="Unlimited Series",Project Runway plex.
@@ -2769,15 +2767,18 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991648/hls/playlist.m3u8?ads.xumo_c
 https://jmp2.uk/stvp-CA1400015BB
 #EXTINF:-1 tvg-id="GBBB1000005IO" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900027A9_20220427T054651SQUARE.png_20220427054652.png" group-title="Unlimited Series",Real Wild plex.
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-63584a0cf8e2be1350f802a4.m3u8
-#EXTINF:-1 tvg-name="24/7 RICK AND MORTY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rick_and_Morty.svg/330px-Rick_and_Morty.svg.png" group-title="Limited Series",Rick and Morty
-http://tv14s.xyz:8080/1R9F9u/581580/66302
+# #EXTINF:-1 tvg-name="24/7 RICK AND MORTY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rick_and_Morty.svg/330px-Rick_and_Morty.svg.png" group-title="Limited Series",Rick and Morty
+# http://tv14s.xyz:8080/1R9F9u/581580/66302
 #EXTINF:-1 tvg-id="64f9cccf110545000837912e" tvg-chno="115" tvg-name="MTV Ridiculousness" tvg-logo="https://images.pluto.tv/channels/64f9cccf110545000837912e/colorLogoPNG-1734529908215.png" group-title="Unlimited Series",Ridiculousness pluto.
 https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8
 
 # #EXTINF:-1 tvg-name="24/7 Saved by the Bell" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Saved_by_the_Bell_logo.png" group-title="Limited Series",Saved by the Bell 1tv.
 # http://tv14s.xyz:8080/1R9F9u/581580/66344
-#EXTINF:-1 tvg-name="24/7 Saved by the Bell" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Saved_by_the_Bell_logo.png" group-title="Limited Series",Saved by the Bell lunar.
-http://lunar.pm:8080/Tedandjon/Together2/132798
+# #EXTINF:-1 tvg-name="24/7 Saved by the Bell" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Saved_by_the_Bell_logo.png" group-title="Limited Series",Saved by the Bell lunar.
+# http://lunar.pm:8080/Tedandjon/Together2/132798
+#EXTINF:-1 tvg-id="99951247" tvg-name="24/7 Saved by the Bell" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/Saved_by_the_Bell_logo.png" group-title="Limited Series",Saved by the Bell lunar.
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951247/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951247&ads.xumo_streamId=99951247&ads.channelId=99951247&ads.asnw=169843&ads.afid=380750681&ads.sfid=19316459&ads.csid=xumo_web_NBCUSavedBytheBell_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3942&ads.xumo_contentName=NBCUSavedBytheBell&ads.xumo_providerId=3942&ads.xumo_providerName=NBCUSavedBytheBell&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=ad64ac4e-be65-4743-88be-ed3b3fa9e0d0&ads._fw_vcid2=512116:ad64ac4e-be65-4743-88be-ed3b3fa9e0d0&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+
 
 #EXTINF:-1 tvg-id="USBD3000073N" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000073N_20240520T223411SQUARE.png" group-title="News",Scripps News xumo.
 https://dbrb49pjoymg4.cloudfront.net/10001/99991148/hls/playlist.m3u8?ads.xumo_channelId=99991148&ads._fw_ifa_type=&ads._fw_did=f04f657a-739a-4acf-b105-360b10ce0c60&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=Newsy&ads.csid=xumo_web_Newsy_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_rating=&ads.xumo_contentId=41&ads.xumo_contentName=Newsy&ads.xumo_providerId=41&ads.xumo_providerName=Newsy&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991148&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
@@ -2793,9 +2794,9 @@ http://tv14s.xyz:8080/1R9F9u/581580/125972
 https://jmp2.uk/plu-62bdb1c5e25122000798ac79.m3u8
 #EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-6349ed0eb1adc4cfa571fd37" tvg-logo="https://i.ibb.co/gVN4t2B/speedvision-logo-stacked.png" group-title="Automotive",Speedvision xumo.
 https://dbrb49pjoymg4.cloudfront.net/10001/99951268/hls/playlist.m3u8?ads.xumo_channelId=99951268
-#EXTINF:-1 tvg-name="24/7 STAR TREK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Star_Trek_-_The_Original_Series_-_official_logo.png" group-title="Limited Series",Star Trek 1tv.
-http://tv14s.xyz:8080/1R9F9u/581580/121115
-#EXTINF:-1 tvg-id="6675c88da1d7ad00084762cb" tvg-chno="840" tvg-name="Star Trek" tvg-logo="https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png" group-title="Unlimited Series",Star Trek pluto.
+# #EXTINF:-1 tvg-name="24/7 STAR TREK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Star_Trek_-_The_Original_Series_-_official_logo.png" group-title="Limited Series",Star Trek 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/121115
+#EXTINF:-1 tvg-id="5efbd39f8c4ce900075d7698" tvg-chno="840" tvg-name="Star Trek" tvg-logo="https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png" group-title="Unlimited Series",Star Trek pluto.
 https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8
 #EXTINF:-1 tvg-id="USBD350002623" tvg-name="Stingray Classica" channel-id="CA400005W4" tvg-chno="1542" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA400005W4_20240313T064721SQUARE.png" group-title="Music",Stingray Classica plex.
 https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-62d7f68fb19cbf65dc7bef7d.m3u8
