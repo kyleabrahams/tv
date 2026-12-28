@@ -1,0 +1,455 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/kyleabrahams/tv/main/scripts/www/epg.xml.gz"
+
+# #EXTINF:-1 tvg-name="The KING OF QUEENS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dc/King_of_Queens_logo.png" group-title="Limited Series",The King of Queens 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/79567
+# #EXTINF:-1 tvg-id="SamsungMurdochMysteries.ca" tvg-name="Murdoch Mysteries" tvg-chno="1001" tvg-logo="https://i.ibb.co/RTbTj65X/Murdoch-Mysteries.png" group-title="Limited Series",Murdoch Mysteries .sca
+# http://user.scalecdn.co:8080/15453666/17668852/34325
+# #EXTINF:-1 tvg-name="24/7 RIDICULOUSNESS" tvg-logo="https://i.ibb.co/bgGDMvZN/ridiculousness.png" group-title="Limited Series",Ridiculousness 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/66397
+# #EXTINF:-1 tvg-name="South Park" tvg-logo="https://pngcore.com/files/preview/900x497/11690381757geryld4bthcttup99ieywouxoq0volq2joo2urzxheqzer7l2lhzbox4wivm7in2pddsundxeo3e1dlcm8jhs9nj2ytigxcnsmbn.png" group-title="Limited Series",South Park 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/66401
+# #EXTINF:-1 tvg-name="24/7 Adventure Time" tvg-logo="https://logos-world.net/wp-content/uploads/2023/05/Adventure-Time-Logo.png" group-title="Limited Series",Adventure Time 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/178879
+# #EXTINF:-1 tvg-name="24/7 Adventure Time" tvg-logo="https://logos-world.net/wp-content/uploads/2023/05/Adventure-Time-Logo.png" group-title="Limited Series",Adventure Time bgdc.
+# http://bgdc.live:25461/biosysinc/90941859/232853
+# #EXTINF:-1 tvg-name="24/7 American Crime Story" tvg-logo="https://assets-prd.ignimgs.com/2021/09/16/americancrimestory-1631830702028.png" group-title="Limited Series",American Crime Story 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/178876
+# #EXTINF:-1 tvg-name="24/7 Chuck" tvg-logo="https://i.ibb.co/5xYWtQqf/Chuck-2007-logo-1.png" group-title="Limited Series",Chuck 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/178845
+# #EXTINF:-1 tvg-name="24/7 Chuck" tvg-logo="https://i.ibb.co/5xYWtQqf/Chuck-2007-logo-1.png" group-title="Limited Series",Chuck bgdc.
+# http://bgdc.live:25461/biosysinc/90941859/230945
+# #EXTINF:-1 tvg-id="SamsungArchitecturalDigest.us" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC5200009HX_20231024T232010SQUARE.png_20231024232011.png" group-title="Home + Food",Architectural Digest
+# https://jmp2.uk/sam-CABC5200009HX.m3u8
+
+
+# #EXTINF:-1 tvg-id="HallmarkChannelEast.us" tvg-name="Hallmark Channel" tvg-logo="https://i.ibb.co/CHMycbv/Hallmark-logo-1.png" group-title="Movies",Hallmark Channel
+# http://fl7.moveonjoy.com/HALLMARK_CHANNEL/index.m3u8
+# #EXTINF:-1 tvg-id="HallmarkFamily.us" tvg-name="Hallmark Family USATV" tvg-logo="https://i.ibb.co/44h3QX9/Hallmark-Family-2024-1.png" group-title="Movies",Hallmark Family
+# http://fl7.moveonjoy.com/HALLMARK_DRAMA/index.m3u8
+# #EXTINF:-1 tvg-id="HallmarkFamily.us" tvg-name="Hallmark Family USATV" tvg-logo="https://i.ibb.co/44h3QX9/Hallmark-Family-2024-1.png" group-title="Movies",Hallmark Family .HY
+# https://maldivesn.net/hilaytv/hallmarkfamily
+# #EXTINF:-1 tvg-id="HallmarkMoviesMysteriesEast.us" tvg-name="Hallmark Movies & Mysteries USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/hallmark-mystery-us.png?raw=true" group-title="Movies",Hallmark Mystery
+# http://fl7.moveonjoy.com/HALLMARK_MOVIES_MYSTERIES/index.m3u8
+# #EXTINF:-1 tvg-id="HallmarkMoviesMysteriesEast.us" tvg-name="Hallmark Movies & Mysteries USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/hallmark-mystery-us.png?raw=true" group-title="Movies",Hallmark Mystery MJI.
+# http://212.102.60.231/HALLMARK_MOVIES_MYSTERIES/index.m3u8
+# #EXTINF:-1 tvg-id="SamsungHollywire.ca" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC23000035R_20220824T022346SQUARE.png_20220824022346.png" group-title="Unlimited Series",Hollywire
+# https://jmp2.uk/sam-CABC23000035R.m3u8
+# #EXTINF:-1 tvg-id="XumoJustforLaughsGags.ca" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD600002HT_20240214T035021SQUARE.png_20240214035022.png" group-title="Comedy",Just for Laughs Gags
+# https://jmp2.uk/rok-4f628a666da552d7a9ea9157e079d56b.m3u8
+
+# #EXTINF:-1 channel-id="62ea3ec626dc1900078e9f26" tvg-id="62ea3ec626dc1900078e9f26" tvg-chno="601" tvg-name="Paw Patrol" tvg-logo="https://images.pluto.tv/channels/62ea3ec626dc1900078e9f26/colorLogoPNG.png" group-title="Unlimited Series",Paw Patrol pluto.
+# https://jmp2.uk/plu-62ea3ec626dc1900078e9f26.m3u8
+
+
+# #EXTINF:-1 tvg-name="24/7 Bar Rescue" tvg-logo="https://jontaffer.com/wp-content/uploads/2021/04/BR_Logo.jpg" group-title="Limited Series",Bar Rescue 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/178865
+# #EXTINF:-1 tvg-id="TheBigBangTheory.ca" tvg-name="The Big Bang Theory" tvg-logo="https://i.ibb.co/xSMmQPkn/The-Big-Bang-Theory-logo-1.png" group-title="Limited Series",The Big Bang Theory toh.
+# http://toh-users.xyz:8080/prattman12@hotmail.com/wz5KUUJ2VW/701023
+# #EXTINF:-1 tvg-id="TheBigBangTheory.ca" tvg-name="The Big Bang Theory" tvg-logo="https://i.ibb.co/xSMmQPkn/The-Big-Bang-Theory-logo-1.png" group-title="Limited Series",The Big Bang Theory toh.
+# http://toh-users.xyz:8080/prattman12@hotmail.com/wz5KUUJ2VW/701023
+# #EXTINF:-1 tvg-id="TheBigBangTheory.ca" tvg-name="The Big Bang Theory" tvg-logo="https://i.ibb.co/xSMmQPkn/The-Big-Bang-Theory-logo-1.png" group-title="Limited Series",The Big Bang Theory lunar.
+# http://lunar.pm:8080/Tedandjon/Together2/132826
+# #EXTINF:-1 tvg-id="TheBigBangTheory.ca" tvg-name="The Big Bang Theory" tvg-logo="https://i.ibb.co/xSMmQPkn/The-Big-Bang-Theory-logo-1.png" group-title="Limited Series",The Big Bang Theory hard.
+# http://hardcoremedia.xyz:80/ymgiaxkw/5Hr5ZQuVfU/262441
+
+
+
+
+# #EXTINF:-1 tvg-name="Cinebox: ANIMATION" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Animation 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119420
+# #EXTINF:-1 tvg-name="BLOCKBUSTERS" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Blockbuster 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119421
+# #EXTINF:-1 tvg-name="CLASSIC" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Classic 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119422
+# #EXTINF:-1 tvg-name="COMEDY" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Comedy 1 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119423
+# #EXTINF:-1 tvg-name="24/7 COMEDY MOVIES" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Comedy 2? 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/121096
+# #EXTINF:-1 tvg-name="CULT" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Cult 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119424
+
+# # #EXTINF:-1 tvg-name="FAMILY" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Family 1tv.
+# # http://tv14s.xyz:8080/1R9F9u/581580/119425
+# # #EXTINF:-1 tvg-name="FAMILY" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Family xip.
+# # http://xxip25.top:8080/13yXsS/001616/215285
+# #EXTINF:-1 tvg-name="FAMILY" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Family 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119425																									
+# #EXTINF:-1 tvg-name="GREATS" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Greats 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119426
+# #EXTINF:-1 tvg-name="GREATS TWO" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Greats Two 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119427
+# #EXTINF:-1 tvg-name="HISTORICAL" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Historical 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119428
+# #EXTINF:-1 tvg-name="MUSICAL" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Musical 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119430
+# #EXTINF:-1 tvg-name="MYSTERY" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Mystery 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119431
+# #EXTINF:-1 tvg-name="PREMIERE" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Premiere 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119432
+# #EXTINF:-1 tvg-name="ROMANCE" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Romance 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119433
+# #EXTINF:-1 tvg-name="SCI-FI" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",SCI-FI 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119434
+# #EXTINF:-1 tvg-name="WESTERN" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Western 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119435
+# #EXTINF:-1 tvg-name="HITS" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Hits 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119436
+# #EXTINF:-1 tvg-name="THRILLER" tvg-logo="https://i.ibb.co/JjNT6Wc3/cinebox-genre.png" group-title="Movies",Thriller 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119437
+
+
+# #EXTINF:-1 tvg-name="M4: Action" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Action 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215269
+# #EXTINF:-1 tvg-name="M4: Adventure" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Adventure 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215270
+# #EXTINF:-1 tvg-name="M4: Animation" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Animation 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215272
+# #EXTINF:-1 tvg-name="M4: Biography" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Biography 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215275
+# #EXTINF:-1 tvg-name="M4: Comedy" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Comedy 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215278
+# #EXTINF:-1 tvg-name="M4: Creature" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Creature 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215279
+# #EXTINF:-1 tvg-name="M4: Crime" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Crime 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215280
+
+# #EXTINF:-1 tvg-name="M4: Drama" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Drama 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215283
+# #EXTINF:-1 tvg-name="M4: Drama" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Drama 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215283
+
+# #EXTINF:-1 tvg-name="M4: Epic" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Epic 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215284
+# #EXTINF:-1 tvg-name="M4: Family" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Family 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215285
+# #EXTINF:-1 tvg-name="M4: Fantasy" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Fantasy 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215286
+# #EXTINF:-1 tvg-name="M4: History" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",History 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215292
+# #EXTINF:-1 tvg-name="M4: Horror" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Horror 1 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215293
+# #EXTINF:-1 tvg-name="24/7 Horror Movies" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Horror 2? 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/119429
+# #EXTINF:-1 tvg-name="M4: Legendary" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Legendary 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215300
+# #EXTINF:-1 tvg-name="M4: Musical" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Musical 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215305
+# #EXTINF:-1 tvg-name="M4: Mystery" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Mystery 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215306
+
+# # #EXTINF:-1 tvg-name="M4: Mythological" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Mythological 1tv.
+# # http://tv14s.xyz:8080/1R9F9u/581580/215307
+# #EXTINF:-1 tvg-name="M4: Mythological" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Mythological xip.
+# http://xxip25.top:8080/13yXsS/001616/215307
+
+# #EXTINF:-1 tvg-name="M4: Post-Apocalyptic" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Post-Apocalyptic 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215311
+# #EXTINF:-1 tvg-name="M4: Robot" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Robot 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215313
+# #EXTINF:-1 tvg-name="M4: Romantic" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Romantic 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215315
+# #EXTINF:-1 tvg-name="M4: Science Fiction" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Science Fiction 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215317
+# #EXTINF:-1 tvg-name="M4: Space" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Space 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215320
+# #EXTINF:-1 tvg-name="M4: Sports" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Sports 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215322
+# #EXTINF:-1 tvg-name="M4: Spy" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Spy 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215323
+# #EXTINF:-1 tvg-name="M4: Superhero" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Superhero 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215325
+# #EXTINF:-1 tvg-name="M4: Survival" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Survival 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215326
+# #EXTINF:-1 tvg-name="M4: Three Flavours Cornetto" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Three Flavours Cornetto 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215339
+# #EXTINF:-1 tvg-name="M4: Thriller" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Thriller 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215340
+# #EXTINF:-1 tvg-name="M4: War" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",War 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215345
+
+# # #EXTINF:-1 tvg-name="M4: Western" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Western 1tv.
+# # http://tv14s.xyz:8080/1R9F9u/581580/215346
+# #EXTINF:-1 tvg-name="M4: Western" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Western xip.
+# http://xxip25.top:8080/13yXsS/001616/215346
+
+# #EXTINF:-1 tvg-name="M4: Zombie" tvg-logo="https://i.ibb.co/XkM4ZNfY/M4-genre-orange-horizontal.png" group-title="Movies",Zombie 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215348
+
+# #EXTINF:-1 tvg-name="M4: Alien" tvg-logo="https://image.tmdb.org/t/p/original/8VjEUUn7MS61ZzeeQTuo0otOCWC.png" group-title="Movies",Aliens 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215271
+# #EXTINF:-1 tvg-name="M4: Avengers" tvg-logo="https://i.ibb.co/WWbLJt7y/Avengers-logo.png" group-title="Movies",Avengers 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215273
+# #EXTINF:-1 tvg-name="M4: Batman" tvg-logo="https://i.ibb.co/b5B6x4DV/The-Batman-2022.png" group-title="Movies",Batman 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215274
+# #EXTINF:-1 tvg-name="M4: Blade" tvg-logo="https://i.ibb.co/0pJ99VSg/Blade2-logo-1.png" group-title="Movies",Blade 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215276
+# #EXTINF:-1 tvg-name="M4: Blade Runner" tvg-logo="https://i.ibb.co/fVbFQnRG/blade-runner-logo.png" group-title="Movies",Blade Runner 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215277
+# #EXTINF:-1 tvg-name="M4: Deadpool" tvg-logo="https://i.ibb.co/jvqLF4GC/Deadpool.png" group-title="Movies",Deadpool 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215281
+# #EXTINF:-1 tvg-name="M4: Die Hard" tvg-logo="https://i.ibb.co/d09QCrW0/Die-Hard-Franchise-white.png" group-title="Movies",Die Hard 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215282
+# #EXTINF:-1 tvg-name="M4: Fast and the Furious" tvg-logo="https://image.tmdb.org/t/p/original/wzUVHpzYooGYcTqjCRQmtDTWB45.png" group-title="Movies",Fast and the Furious 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215287
+# #EXTINF:-1 tvg-name="M4: Final Destination" tvg-logo="https://i.ibb.co/RnF1vF2/Final-Destination-film-stacked.png" group-title="Movies",Final Destination 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215288
+# #EXTINF:-1 tvg-name="M4: Ghostbusters" tvg-logo="https://i.ibb.co/KxscYPCt/ghostbusters-stacked.png" group-title="Movies",Ghostbusters 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215289
+# #EXTINF:-1 tvg-name="M4: Hangover" tvg-logo="https://i.ibb.co/mFF69q8Y/The-hangover.png" group-title="Movies",Hangover 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215290
+# #EXTINF:-1 tvg-name="M4: Harry Potter" tvg-logo="https://i.ibb.co/TDtv8NKK/harry-potter.png" group-title="Movies",Harry Potter 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215291
+# #EXTINF:-1 tvg-name="M4: Ice Age" tvg-logo="https://static.wikia.nocookie.net/aveleyman/images/5/59/Ice_Age_%28franchise%29_Logo.png" group-title="Movies",Ice Age 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215294
+# #EXTINF:-1 tvg-name="M4: Indiana Jones" tvg-logo="https://logos-world.net/wp-content/uploads/2023/04/Indiana-Jones-Logo.png" group-title="Movies",Indiana Jones 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215295
+# #EXTINF:-1 tvg-name="M4: James Bond (007)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/James_Bond_Logo_%28cropped%29.svg/330px-James_Bond_Logo_%28cropped%29.svg.png" group-title="Movies",James Bond (007) 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215296
+# #EXTINF:-1 tvg-name="M4: John Wick" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1d/John-wick-movie-logo.png" group-title="Movies",John Wick 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215297
+# #EXTINF:-1 tvg-name="M4: Jurassic Park" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/93/Jurassic_Park_%28franchise_logo%29.png" group-title="Movies",Jurassic Park 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215298
+# #EXTINF:-1 tvg-name="M4: Kingsman" tvg-logo="https://i.ibb.co/C58tWxxJ/Kingsman-logo.png" group-title="Movies",Kingsman 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215299
+# #EXTINF:-1 tvg-name="M4: Mad Max" tvg-logo="https://i.ibb.co/1tWw5Wfh/Mad-Max.png" group-title="Movies",Mad Max 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215301
+# #EXTINF:-1 tvg-name="M4: Maze Runner" tvg-logo="https://image.tmdb.org/t/p/original/mwj9Qztb6qFXcNASUU0sbpUrpkx.png" group-title="Movies",Maze Runner 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215302
+# #EXTINF:-1 tvg-name="M4: Men in Black" tvg-logo="https://image.tmdb.org/t/p/original/47QgpHR9fWmCJLL7BHccTBPckeL.png" group-title="Movies",Men in Black 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215303
+# #EXTINF:-1 tvg-name="M4: Mission Impossible" tvg-logo="https://i.ibb.co/XM8kqKk/Mission-Impossible.png" group-title="Movies",Mission Impossible 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215304
+# #EXTINF:-1 tvg-name="M4: Oceans Eleven" tvg-logo="https://i.ibb.co/hJt5Kwpy/Oceanseleven-logo-1-1.png" group-title="Movies",Oceans Eleven 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215308
+# #EXTINF:-1 tvg-name="M4: Pirates of the Caribbean" tvg-logo="https://i.ibb.co/qFxTymBY/Pirates-of-the-Caribbean.png" group-title="Movies",Pirates of the Caribbean 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215309
+# #EXTINF:-1 tvg-name="M4: Planet of Apes" tvg-logo="https://i.ibb.co/zV9CRvkJ/Planet-of-the-Apes.png" group-title="Movies",Planet of Apes 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215310
+# #EXTINF:-1 tvg-name="M4: Resident Evil" tvg-logo="https://i.ibb.co/WvrZVbH4/Resident-Evil-white.png" group-title="Movies",Resident Evil 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215312
+# #EXTINF:-1 tvg-name="M4: Rocky" tvg-logo="https://i.ibb.co/F10rP9g/rocky-balboa-logo.png" group-title="Movies",Rocky 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215314
+# #EXTINF:-1 tvg-name="M4: Saw" tvg-logo="https://static.wikia.nocookie.net/the-dead-meat/images/1/18/Saw-movie-png-2.png" group-title="Movies",Saw 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215316
+# #EXTINF:-1 tvg-name="M4: Sherlock Holmes" tvg-logo="https://picfiles.alphacoders.com/123/123200.png" group-title="Movies",Sherlock Holmes 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215318
+# #EXTINF:-1 tvg-name="M4: Shrek" tvg-logo="https://i.ibb.co/S4TJsvMX/Shrek.png" group-title="Movies",Shrek 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215319
+# #EXTINF:-1 tvg-name="M4: Spiderman" tvg-logo="https://i.ibb.co/Y4MCRnF0/Spider-Man.png" group-title="Movies",Spiderman 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215321
+# #EXTINF:-1 tvg-name="M4: Star Wars" tvg-logo="https://i.ibb.co/6c38rg4J/Star-Wars-Logo.png" group-title="Movies",Star Wars 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215324
+# #EXTINF:-1 tvg-name="M4: The Bourne" tvg-logo="https://image.tmdb.org/t/p/original/eTao02pkhFxCjb6tXp0JisBfOk5.png" group-title="Movies",The Bourne Identity 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215327
+# #EXTINF:-1 tvg-name="M4: The Conjuring" tvg-logo="https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/d1b146e9-7426-4463-804d-3ca656e38492/436b00f24fd5d2e7a3f0e5a0f6f5def935c0b047.png?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=4320" group-title="Movies",The Conjuring 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215328
+# #EXTINF:-1 tvg-name="M4: The Expendables" tvg-logo="https://i.ibb.co/TBThDkxP/The-Expendables.png" group-title="Movies",The Expendables 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215329
+# #EXTINF:-1 tvg-name="M4: The Godfather" tvg-logo="https://image.tmdb.org/t/p/original/kysDTCloxUPJ1BILI4f8gs74fcr.png" group-title="Movies",The Godfather 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215330
+# #EXTINF:-1 tvg-name="M4: The Hobbit" tvg-logo="https://images.squarespace-cdn.com/content/v1/5d388f37609d5700010d21fa/1566327571570-P1RNGKG1KF83I9MHU6I6/image-asset.png" group-title="Movies",The Hobbit 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215331
+# #EXTINF:-1 tvg-name="M4: The Hunger Games" tvg-logo="https://i.ibb.co/RW28JGQ/The-hunger-games.png" group-title="Movies",The Hunger Games 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215332
+# #EXTINF:-1 tvg-name="M4: The Karete Kid" tvg-logo="https://i.ibb.co/sp5yW13Q/the-karate-kid.png" group-title="Movies",The Karate Kid 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215333
+# #EXTINF:-1 tvg-name="M4: The Lord of The Rings" tvg-logo="https://i.ibb.co/SwTGGj7h/lord-of-the-rings-logo.png" group-title="Movies",The Lord of The Rings 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215334
+# #EXTINF:-1 tvg-name="M4: The Matrix" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0c/Logo-matrix.png" group-title="Movies",The Matrix 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215335
+# #EXTINF:-1 tvg-name="M4: The Mummy" tvg-logo="https://image.tmdb.org/t/p/original/2SxvGwnnP8G8BrpA4DRHrW2QGS9.png" group-title="Movies",The Mummy 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215336
+# #EXTINF:-1 tvg-name="M4: The Purge" tvg-logo="https://i.postimg.cc/hP9dNzKy/the-purge.png" group-title="Movies",The Purge 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215337
+# #EXTINF:-1 tvg-name="M4: The Terminator" tvg-logo="https://i.ibb.co/bjyTdXhn/Terminator-light-blue.png" group-title="Movies",The Terminator 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215338
+# #EXTINF:-1 tvg-name="M4: Toy Story" tvg-logo="https://i.ibb.co/PskqcL1j/Toy-Story-logo.png" group-title="Movies",Toy Story 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215341
+# #EXTINF:-1 tvg-name="M4: Transformers" tvg-logo="https://i.ibb.co/fYRYKyG8/Transformers-1.png" group-title="Movies",Transformers 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215342
+# #EXTINF:-1 tvg-name="M4: Transporter" tvg-logo="https://i.ibb.co/7J72gQjY/The-transporter.png" group-title="Movies",Transporter 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215343
+# #EXTINF:-1 tvg-name="M4: Twilight Saga" tvg-logo="https://i.ibb.co/mrZcJgVD/Twilight-Logo.png" group-title="Movies",Twilight Saga 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215344
+# #EXTINF:-1 tvg-name="M4: X-Men" tvg-logo="https://static.wikia.nocookie.net/the-jh-movie-collection-official/images/3/3c/X-Men_Logo_2000.png" group-title="Movies",X-Men 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215347
+
+
+# #EXTINF:-1 tvg-name="M4: Adam Sandler" tvg-logo="https://i.ibb.co/gLfjrdZy/Adam-Sandler.png" group-title="Movies",Adam Sandler 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215373
+# #EXTINF:-1 tvg-name="M4: Al Pacino" tvg-logo="https://i.ibb.co/1JLzycKc/Al-Pacino.png" group-title="Movies",Al Pacino 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215392
+# #EXTINF:-1 tvg-name="M4: Alicia Vikander" tvg-logo="https://i.ibb.co/MyXThbPS/Alicia-Vikander.png" group-title="Movies",Alicia Vikander 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215399
+# #EXTINF:-1 tvg-name="M4: Amy Adams" tvg-logo="https://i.ibb.co/3m9B4wX2/Amy-Adams.png" group-title="Movies",Amy Adams 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215384
+# #EXTINF:-1 tvg-name="M4: Angelina Jolie" tvg-logo="https://i.ibb.co/609MR3gt/Angelina-Jolie.png" group-title="Movies",Angelina Jolie 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215398
+# #EXTINF:-1 tvg-name="M4: Anne Hathaway" tvg-logo="https://i.ibb.co/bMBfk72B/Anne-Hathaway.png" group-title="Movies",Anne Hathaway 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215385
+# #EXTINF:-1 tvg-name="M4: Arnold Schwarzenegger" tvg-logo="https://i.ibb.co/XZjz0DCQ/Arnold-Schwarzenegger.png" group-title="Movies",Arnold Schwarzenegger 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215374
+# #EXTINF:-1 tvg-name="M4: Benedict Cumberbatch" tvg-logo="https://i.ibb.co/R4Gg8j3h/Benedict-Cumberbatch.png" group-title="Movies",Benedict Cumberbatch 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215349
+# #EXTINF:-1 tvg-name="M4: Brad Pitt" tvg-logo="https://i.ibb.co/HDbCzt4Y/Brad-Pitt.png" group-title="Movies",Brad Pitt 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215391
+# #EXTINF:-1 tvg-name="M4: Bradley Cooper" tvg-logo="https://i.ibb.co/SHdSPPj/Bradley-Cooper.png" group-title="Movies",Bradley Cooper 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215350
+# #EXTINF:-1 tvg-name="M4: Brie Larson" tvg-logo="https://i.ibb.co/Kj4cNmBK/Brie-Larson.png" group-title="Movies",Brie Larson 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215386
+# #EXTINF:-1 tvg-name="M4: Bruce Willis" tvg-logo="https://i.ibb.co/ksJX9PH6/Willis.png" group-title="Movies",Bruce Willis 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215395
+# #EXTINF:-1 tvg-name="M4: Cameron Diaz" tvg-logo="https://i.ibb.co/XZVncHfH/Cameron-Diaz.png" group-title="Movies",Cameron Diaz 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215421
+# #EXTINF:-1 tvg-name="M4: Cate Blanchett" tvg-logo="https://i.ibb.co/V02s3Bft/Cate-Blanchett.png" group-title="Movies",Cate Blanchett 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215387
+# #EXTINF:-1 tvg-name="M4: Catherine Zeta-Jones" tvg-logo="https://i.ibb.co/mrNdsJ4P/Catherine-Zeta-Jones.png" group-title="Movies",Catherine Zeta-Jones 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215422
+# #EXTINF:-1 tvg-name="M4: Charlize Theron" tvg-logo="https://i.ibb.co/60VfdxY6/Charlize-Theron.png" group-title="Movies",Charlize Theron 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215388
+# #EXTINF:-1 tvg-name="M4: Christian Bale" tvg-logo="https://i.ibb.co/d4FrHgH9/Christian-Bale.png" group-title="Movies",Christian Bale 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215351
+# #EXTINF:-1 tvg-name="M4: Cillian Murphy" tvg-logo="https://i.ibb.co/XZT79vQN/Cillian-Murphy.png" group-title="Movies",Cillian Murphy 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215352
+# #EXTINF:-1 tvg-name="M4: Daniel Craig" tvg-logo="https://i.ibb.co/yn30bhSr/Daniel-Craig.png" group-title="Movies",Daniel Craig 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215375
+# #EXTINF:-1 tvg-name="M4: Denzel Washington" tvg-logo="https://i.ibb.co/xtRqNcMH/Denzel-Washington.png" group-title="Movies",Denzel Washington 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215393
+# #EXTINF:-1 tvg-name="M4: Drew Barrymore" tvg-logo="https://i.ibb.co/0yJwBTVv/Drew-Barrymore.png" group-title="Movies",Drew Barrymore 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215423
+# #EXTINF:-1 tvg-name="M4: Dwayne Johnson" tvg-logo="https://i.ibb.co/5WsXQQPm/Dwayne-Johnson.png" group-title="Movies",Dwayne Johnson 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215376
+# #EXTINF:-1 tvg-name="M4: Edward Norton" tvg-logo="https://i.ibb.co/GQB6Q3kb/Edward-Norton.png" group-title="Movies",Edward Norton 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215353
+# #EXTINF:-1 tvg-name="M4: Emma Stone" tvg-logo="https://i.ibb.co/Xr5wqJcG/Emma-Stone.png" group-title="Movies",Emma Stone 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215400
+# #EXTINF:-1 tvg-name="M4: Emma Watson" tvg-logo="https://i.ibb.co/JF7M8Svd/Emma-Watson-1.png" group-title="Movies",Emma Watson 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215401
+# #EXTINF:-1 tvg-name="M4: Eva Green" tvg-logo="https://i.ibb.co/rfGdVv4M/Eva-Green.png" group-title="Movies",Eva Green 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215424
+# #EXTINF:-1 tvg-name="M4: Gerard Butler" tvg-logo="https://i.ibb.co/JWHdQBcm/Gerard-Butler.png" group-title="Movies",Gerard Butler 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215377
+# #EXTINF:-1 tvg-name="M4: Halle Berry" tvg-logo="https://i.ibb.co/fYP4NJLX/Halle-Berry.png" group-title="Movies",Halle Berry 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215389
+# #EXTINF:-1 tvg-name="M4: Helen Mirren" tvg-logo="https://i.ibb.co/MxTTNbcR/Helen-Mirren.png" group-title="Movies",Helen Mirren 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215390
+# #EXTINF:-1 tvg-name="M4: Hugh Jackman" tvg-logo="https://i.ibb.co/Kxv16bs9/Hugh-Jackman.png" group-title="Movies",Hugh Jackman 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215354
+# #EXTINF:-1 tvg-name="M4: Jack Nicholson" tvg-logo="https://i.ibb.co/cqmHQ55/Jack-Nicholson.png" group-title="Movies",Jack Nicholson 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215355
+# #EXTINF:-1 tvg-name="M4: Jackie Chan" tvg-logo="https://i.ibb.co/0jSztSqN/Jackie-Chan.png" group-title="Movies",Jackie Chan 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215378
+# #EXTINF:-1 tvg-name="M4: Jake Gyllenhaal" tvg-logo="https://i.ibb.co/ns29hvyt/Jake-Gyllenhaal.png" group-title="Movies",Jake Gyllenhaal 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215356
+# #EXTINF:-1 tvg-name="M4: Jamie Foxx" tvg-logo="https://i.ibb.co/LsmfLB9/Jamie-Foxx.png" group-title="Movies",Jamie Foxx 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215357
+# #EXTINF:-1 tvg-name="M4: Jason Statham" tvg-logo="https://i.ibb.co/GQG0rzvW/Jason-Statham.png" group-title="Movies",Jason Statham 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215379
+# #EXTINF:-1 tvg-name="M4: Jeff Bridges" tvg-logo="https://i.ibb.co/s9t6gDHS/Jeff-Bridges.png" group-title="Movies",Jeff Bridges 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215358
+# #EXTINF:-1 tvg-name="M4: Jennifer Aniston" tvg-logo="https://i.ibb.co/3yq3p2ZT/Jennifer-Aniston.png" group-title="Movies",Jennifer Aniston 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215425
+# #EXTINF:-1 tvg-name="M4: Jennifer Lawrence" tvg-logo="https://i.ibb.co/ZpzrGg37/Jennifer-Lawrence.png" group-title="Movies",Jennifer Lawrence 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215402
+# #EXTINF:-1 tvg-name="M4: Jessica Alba" tvg-logo="https://i.ibb.co/Cpyjhkcm/Jessica-Alba.png" group-title="Movies",Jessica Alba 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215426
+# #EXTINF:-1 tvg-name="M4: Jim Carrey" tvg-logo="https://i.ibb.co/LjygvFF/Jim-Carrey.png" group-title="Movies",Jim Carrey 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215359
+# #EXTINF:-1 tvg-name="M4: Johnny Depp" tvg-logo="https://i.ibb.co/FqjnBQyS/Johnny-Depp.png" group-title="Movies",Johnny Depp 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215360
+# #EXTINF:-1 tvg-name="M4: Julia Roberts" tvg-logo="https://i.ibb.co/MxK8ctWf/Julia-Roberts.png" group-title="Movies",Julia Roberts 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215403
+# #EXTINF:-1 tvg-name="M4: Julianne Moore" tvg-logo="https://i.ibb.co/ZRPxdpNh/Julianne-Moore.png" group-title="Movies",Julianne Moore 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215404
+# #EXTINF:-1 tvg-name="M4: Kate Winslet" tvg-logo="https://i.ibb.co/HftBGFKG/Kate-Winslet.png" group-title="Movies",Kate Winslet 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215405
+# #EXTINF:-1 tvg-name="M4: Keanu Reeves" tvg-logo="https://i.ibb.co/tp3ftJ0N/Keanu-Reeves.png" group-title="Movies",Keanu Reeves 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215361
+# #EXTINF:-1 tvg-name="M4: Keira Knightley" tvg-logo="https://i.ibb.co/5Wt3cTL9/Keira-Knightley.png" group-title="Movies",Keira Knightley 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215406
+# #EXTINF:-1 tvg-name="M4: Kevin Hart" tvg-logo="https://i.ibb.co/mVGmtJwS/Kevin-Hart.png" group-title="Movies",Kevin Hart 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215380
+# #EXTINF:-1 tvg-name="M4: Kristen Stewart" tvg-logo="https://i.ibb.co/Y7HqgvMx/Kristen-Stewart.png" group-title="Movies",Kristen Stewart 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215407
+# #EXTINF:-1 tvg-name="M4: Leonardo DiCaprio" tvg-logo="https://i.ibb.co/GBb3d6t/Leonardo-Di-Caprio.png" group-title="Movies",Leonardo DiCaprio 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215397
+# #EXTINF:-1 tvg-name="M4: Liam Neeson" tvg-logo="https://i.ibb.co/Kj7qBTjL/Liam-Neeson.png" group-title="Movies",Liam Neeson 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215362
+# #EXTINF:-1 tvg-name="M4: Lucy Liu" tvg-logo="https://i.ibb.co/bgxh4zRt/Lucy-Liu.png" group-title="Movies",Lucy Liu 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215427
+# #EXTINF:-1 tvg-name="M4: Lupita Nyong` o" tvg-logo="https://i.ibb.co/Q3qs0rxG/Lupita-Nyong.png" group-title="Movies",Lupita Nyong'o` 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215408
+# #EXTINF:-1 tvg-name="M4: Margot Robbie" tvg-logo="https://i.ibb.co/xqrQnwG6/Margot-Robbie.png" group-title="Movies",Margot Robbie 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215409
+# #EXTINF:-1 tvg-name="M4: Mark Wahlberg" tvg-logo="https://i.ibb.co/bj2S7RLh/Mark-Wahlberg.png" group-title="Movies",Mark Wahlberg 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215363
+
+# # #EXTINF:-1 tvg-name="M4: Matt Damon" tvg-logo="https://i.ibb.co/3YChD86X/Matt-Damon.png" group-title="Movies",Matt Damon 1tv.
+# # http://tv14s.xyz:8080/1R9F9u/581580/215364
+# #EXTINF:-1 tvg-name="M4: Matt Damon" tvg-logo="https://i.ibb.co/3YChD86X/Matt-Damon.png" group-title="Movies",Matt Damon xip.
+# http://xxip25.top:8080/13yXsS/001616/215364
+
+# #EXTINF:-1 tvg-name="M4: Megan Fox" tvg-logo="https://i.ibb.co/cKT3jw7w/Megan-Fox.png" group-title="Movies",Megan Fox 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215428
+# #EXTINF:-1 tvg-name="M4: Melissa McCarthy" tvg-logo="https://i.ibb.co/g0WYMjP/Melissa-Mc-Carthy.png" group-title="Movies",Melissa McCarthy 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215429
+# #EXTINF:-1 tvg-name="M4: Meryl Streep" tvg-logo="https://i.ibb.co/JwgB1y41/Meryl-Streep.png" group-title="Movies",Meryl Streep 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215410
+# #EXTINF:-1 tvg-name="M4: Micheal Caine" tvg-logo="https://i.ibb.co/ZRMBfZfp/Micheal-Caine.png" group-title="Movies",Micheal Caine 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215365
+# #EXTINF:-1 tvg-name="M4: Michelle Pfeiffer" tvg-logo="https://i.ibb.co/LdbDLp0b/Michelle-Pfeiffer.png" group-title="Movies",Michelle Pfeiffer 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215411
+# #EXTINF:-1 tvg-name="M4: Mila Kunis" tvg-logo="https://i.ibb.co/zV8Y6g6b/Mila-Kunis.png" group-title="Movies",Mila Kunis 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215430
+# #EXTINF:-1 tvg-name="M4: Morgan Freeman" tvg-logo="https://i.ibb.co/qYZw0CbM/Morgan-Freeman.png" group-title="Movies",Morgan Freeman 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215366
+# #EXTINF:-1 tvg-name="M4: Natalie Portman" tvg-logo="https://i.ibb.co/P237yp7/Natalie-Portman.png" group-title="Movies",Natalie Portman 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215412
+# #EXTINF:-1 tvg-name="M4: Nicole Kidman" tvg-logo="https://i.ibb.co/RpY97Zs6/Nicole-Kidman.png" group-title="Movies",Nicole Kidman 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215413
+# #EXTINF:-1 tvg-name="M4: Orlando Bloom" tvg-logo="https://i.ibb.co/pBv3PjBM/Orlando-Bloom.png" group-title="Movies",Orlando Bloom 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215381
+# #EXTINF:-1 tvg-name="M4: Penope Cruz" tvg-logo="https://i.ibb.co/5xxMk28V/Penelope-Cruz.png" group-title="Movies",Penelope Cruz 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215431
+# #EXTINF:-1 tvg-name="M4: Rachel McAdams" tvg-logo="https://i.ibb.co/600ttfMf/Rachel-Mc-Adams.png" group-title="Movies",Rachel McAdams 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215414
+# #EXTINF:-1 tvg-name="M4: Reese Witherspoon" tvg-logo="https://i.ibb.co/KjSbpqrs/Reese-Witherspoon.png" group-title="Movies",Reese Witherspoon 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215415
+# #EXTINF:-1 tvg-name="M4: Robert Downey Jr" tvg-logo="https://i.ibb.co/5hdBBvhM/Robert-Downey-Jr.png" group-title="Movies",Robert Downey Jr 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215396
+# #EXTINF:-1 tvg-name="M4: Russell Crowe" tvg-logo="https://i.ibb.co/tTfBLZRK/Russell-Crowe.png" group-title="Movies",Russell Crowe 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215367
+# #EXTINF:-1 tvg-name="M4: Ryan Reynolds" tvg-logo="https://i.ibb.co/PzzCsvtZ/Ryan-Reynolds.png" group-title="Movies",Ryan Reynolds 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215368
+
+# # #EXTINF:-1 tvg-name="M4: Salma Hayek" tvg-logo="https://i.ibb.co/RkW5fxtY/Salma-Hayek.png" group-title="Movies",Salma Hayek 1tv.
+# # http://tv14s.xyz:8080/1R9F9u/581580/21541
+# #EXTINF:-1 tvg-name="M4: Salma Hayek" tvg-logo="https://i.ibb.co/RkW5fxtY/Salma-Hayek.png" group-title="Movies",Salma Hayek xip.
+# http://xxip25.top:8080/13yXsS/001616/215416
+
+# #EXTINF:-1 tvg-name="M4: Samuel L. Jackson" tvg-logo="https://i.ibb.co/Ng0fcBS7/Samuel-L-Jackson.png" group-title="Movies",Samuel L. Jackson 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215369
+# #EXTINF:-1 tvg-name="M4: Sandra Bullock" tvg-logo="https://i.ibb.co/Kcw3XB1P/Sandra-Bullock.png" group-title="Movies",Sandra Bullock 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215417
+# #EXTINF:-1 tvg-name="M4: Saoirse Ronan" tvg-logo="https://i.ibb.co/fVGDKD7G/Saoirse-Ronan.png" group-title="Movies",Saoirse Ronan 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215418
+# #EXTINF:-1 tvg-name="M4: Scarlett Johansson" tvg-logo="https://i.ibb.co/Y4zBwwWK/Scarlett-Johansson.png" group-title="Movies",Scarlett Johansson 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215419
+# #EXTINF:-1 tvg-name="M4: Sigourney Weaver" tvg-logo="https://i.ibb.co/6JYg0YFY/Sigourney-Weaver.png" group-title="Movies",Sigourney Weaver 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215432
+# #EXTINF:-1 tvg-name="M4: Sylvester Stallone" tvg-logo="https://i.ibb.co/bMx1thRM/Sylvester-Stallone.png" group-title="Movies",Sylvester Stallone 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215382
+# #EXTINF:-1 tvg-name="M4: Tom Cruise" tvg-logo="https://i.ibb.co/XrDfG9Fq/Tom-Cruise.png" group-title="Movies",Tom Cruise 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215370
+# #EXTINF:-1 tvg-name="M4: Tom Hanks" tvg-logo="https://i.ibb.co/7dS3GKcf/Tom-Hanks.png" group-title="Movies",Tom Hanks 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215371
+# #EXTINF:-1 tvg-name="M4: Tom Hardy" tvg-logo="https://i.ibb.co/TsScmTj/Tom-Hardy.png" group-title="Movies",Tom Hardy 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215383
+# #EXTINF:-1 tvg-name="M4: Vin Diesel" tvg-logo="https://i.ibb.co/8L3WKm6t/Vin-Diesel.png" group-title="Movies",Vin Diesel 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215394
+# #EXTINF:-1 tvg-name="M4: Viola Davis" tvg-logo="https://i.ibb.co/v4BJLKfk/Viola-Davis.png" group-title="Movies",Viola Davis 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215420
+# #EXTINF:-1 tvg-name="M4: Will Smith" tvg-logo="https://i.ibb.co/KjkGFqjz/Will-Smith.png" group-title="Movies",Will Smith 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215372
+# #EXTINF:-1 tvg-name="M4: Zoe Saldana" tvg-logo="https://i.ibb.co/2718VHqM/Zoe-Saldana.png" group-title="Movies",Zoe Saldana 1tv.
+# http://tv14s.xyz:8080/1R9F9u/581580/215433

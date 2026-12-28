@@ -4,7 +4,7 @@ import re
 import os
 
 # --- CONFIG ---
-input_file = '/Volumes/Kyle4tb1223/Documents/Github/tv/list/Kodi.m3u'
+input_file = '/Volumes/Kyle4tb1223/Documents/Github/tv/list/FAST.m3u'
 output_dir = os.path.dirname(input_file)
 base_name = os.path.splitext(os.path.basename(input_file))[0]
 
@@ -57,18 +57,8 @@ for line in lines:
         name_match = re.search(r',([^,]*)$', header)
         desc_raw = name_match.group(1).strip() if name_match else "Unknown"
 
-        # 2. AGGRESSIVE CLEANUP
-        # Strips any trailing " word." tags (like " jack." or " luna.")
-        clean_name = re.sub(r'\s[a-z0-9-]+\.\s*$', '', desc_raw, flags=re.IGNORECASE).strip()
-
-        # 3. GENERATE NEW TAG (From the actual URL)
-        server_match = re.search(r'https?://([^./:]+)', url)
-        server_prefix = server_match.group(1).lower() if server_match else "serv"
-        new_tag = f"{server_prefix[:4]}."
-
-        # 4. UNIFIED CASING (Force Title Case on EVERY channel)
-        # This turns "BLACK" into "Black" and "A GIRL KNOWS" into "A Girl Knows"
-        desc = f"{clean_name.title()} {new_tag}"
+        # Keep original channel name untouched
+        desc = desc_raw
         
         # Group name still gets Title Case unless it's strictly XXX
         group = "XXX" if group_raw.upper() == "XXX" else group_raw.title()
@@ -81,6 +71,7 @@ for line in lines:
         
         final_extinf = f'#EXTINF:-1 {id_str}{logo_str}group-title="{group}",{desc}'
         entries.append((group, desc, url, final_extinf))
+
 
 # --- STEP 3: DEDUPLICATION ---
 url_map = {}
