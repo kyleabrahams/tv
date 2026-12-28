@@ -345,7 +345,7 @@ def build_fast_epg(tvg_ids: set):
         "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
-        "https://raw.githubusercontent.com/BuddyChewChew/multi-epg-light/blob/main/epgs/light-epg.xml.gz",
+        "https://raw.githubusercontent.com/BuddyChewChew/multi-epg-light/raw/refs/heads/main/epgs/light-epg.xml.gz",
         "https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml",
         "https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl_epg.xml",
         "https://raw.githubusercontent.com/BuddyChewChew/plex-alt-fast-channels/main/playlists/plex_ca.xml.gz",
