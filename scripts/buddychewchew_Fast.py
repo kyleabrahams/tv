@@ -51,7 +51,7 @@ def get_playlist_name(url):
 
 
 def clean_and_tag_extinf(extinf_line, playlist_name):
-    """Unescapes HTML entities, cleans messy sports UTC timestamps, removes stray commas, and appends short_tag without brackets."""
+    """Unescapes HTML entities, cleans messy sports UTC timestamps, removes stray commas, and appends a short tag."""
     if not extinf_line:
         return "", "", ""
 
@@ -75,10 +75,26 @@ def clean_and_tag_extinf(extinf_line, playlist_name):
     meta = re.sub(utc_pattern, '', meta)
     clean_name = re.sub(utc_pattern, '', raw_name).strip()
 
-    # Shorten playlist_name to a single word (e.g., "xumo_playlist" -> "xumo")
+    # Custom abbreviations and single-word shortening
+    custom_tags = {
+        "samsungtvplus": "samsung.",
+        "samsung_tv_plus": "samsung.",
+        "plutotv": "pluto.",
+        "rakutentv": "rakuten.",
+        "plex": "plex.",
+        "roku": "roku.",
+        "tubi": "tubi.",
+        "xumo": "xumo.",
+        "airy": "airy.",
+        "tcl": "tcl.",
+        "lg": "lg.",
+
+    }
+
     short_tag = ""
     if playlist_name:
-        short_tag = re.split(r'[_\-\s]+', playlist_name.strip())[0]
+        base_name = re.split(r'[_\-\s]+', playlist_name.strip())[0].lower()
+        short_tag = custom_tags.get(playlist_name.strip().lower()) or custom_tags.get(base_name) or base_name
 
     tagged_name = f"{clean_name} {short_tag}" if short_tag else clean_name
     return clean_name, tagged_name, f"{meta},{tagged_name}"
