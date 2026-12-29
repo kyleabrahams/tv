@@ -8,11 +8,22 @@ import requests
 DEDUPLICATE_CHANNELS = True  # Set to True to remove duplicate channel names (prioritizing Canada), False to keep all
 OMIT_ESPANOL = True          # Set to True to skip channels containing "Español" / "Espanol", False to keep them
 
+# --- CHANGE DETECTION & TARGET M3U UPDATER CONFIG ---
+ENABLE_URL_UPDATER = True
+ONLY_PUSH_IF_CHANGED = False  # False = always sync target M3U whenever its URLs differ from BuddyChewChew
+TARGET_M3U_TO_UPDATE = "/Volumes/Kyle4tb1223/Documents/Github/tv/list/list.m3u"
+TARGET_M3U_OUTPUT = "/Volumes/Kyle4tb1223/Documents/Github/tv/list/list_TEST.m3u"  # Set to None to overwrite list.m3u directly
+
+# Specify exact channel names OR tvg-ids to monitor and update in TARGET_M3U_TO_UPDATE (case-insensitive).
+# Leave empty [] to monitor and update ALL matching channels found in the target M3U.
+CHANNELS_TO_UPDATE = []  # Empty [] = automatically check and update ALL matching channels in list.m3u
+
 GITHUB_M3U_URLS = [
     # Example format:
-    "https://raw.githubusercontent.com/BuddyChewChew/plutorefs/heads/main/pluto_us.m3u",
+    # "https://raw.githubusercontent.com/BuddyChewChew/pluto/refs/heads/main/pluto_us.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/pluto/refs/heads/main/pluto_ca.m3u",
-    "https://raw.githubusercontent.com/BuddyChewChew/plutorefs/heads/main/pluto_gb.m3u",
+    # "https://raw.githubusercontent.com/BuddyChewChew/pluto/refs/heads/main/pluto_gb.m3u",
+    "https://raw.githubusercontent.com/BuddyChewChew/pluto/refs/heads/main/pluto_all.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/lg/lg-channels.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/roku/roku.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u",
@@ -50,6 +61,26 @@ def get_playlist_name(url):
     return name
 
 
+def extract_tvg_id(extinf_line):
+    """Extracts tvg-id attribute value from an #EXTINF line."""
+    if not extinf_line:
+        return ""
+    match = re.search(r'tvg-id="([^"]*)"', extinf_line, re.IGNORECASE)
+    return match.group(1).strip() if match else ""
+
+
+def extract_display_name(extinf_line):
+    """Extracts the channel display name after the last comma in an #EXTINF line."""
+    if not extinf_line:
+        return ""
+    match = re.match(r'^(#EXTINF:[^"\s]*(?:\s+[a-zA-Z0-9_-]+="[^"]*"\s*,?)*)\s*,(.*)$', extinf_line)
+    if match:
+        return match.group(2).strip()
+    if "," in extinf_line:
+        return extinf_line.rsplit(",", 1)[1].strip()
+    return ""
+
+
 def clean_and_tag_extinf(extinf_line, playlist_name):
     """Unescapes HTML entities, cleans messy sports UTC timestamps, removes stray commas, and appends a short tag."""
     if not extinf_line:
@@ -57,7 +88,6 @@ def clean_and_tag_extinf(extinf_line, playlist_name):
 
     extinf_line = html.unescape(extinf_line)
 
-    # Split on the comma after the last quoted attribute
     match = re.match(r'^(#EXTINF:[^"\s]*(?:\s+[a-zA-Z0-9_-]+="[^"]*"\s*,?)*)\s*,(.*)$', extinf_line)
     if match:
         meta = match.group(1)
@@ -67,15 +97,12 @@ def clean_and_tag_extinf(extinf_line, playlist_name):
     else:
         return "", "", extinf_line
 
-    # Clean stray commas between quoted attribute values
     meta = re.sub(r'"\s*,\s*', '" ', meta).strip()
 
-    # Strip duplicate UTC timestamps like " - 6/6/26 - 1:40:00 AM UTC" or " - 6/6/26, 1:40:00 AM UTC"
     utc_pattern = r'\s*-\s*\d{1,2}/\d{1,2}/\d{2,4}[,\s-]+\d{1,2}:\d{2}:\d{2}\s*[AP]M\s*UTC'
     meta = re.sub(utc_pattern, '', meta)
     clean_name = re.sub(utc_pattern, '', raw_name).strip()
 
-    # Custom abbreviations and single-word shortening
     custom_tags = {
         "samsungtvplus": "samsung.",
         "samsung_tv_plus": "samsung.",
@@ -89,7 +116,6 @@ def clean_and_tag_extinf(extinf_line, playlist_name):
         "airy": "airy.",
         "tcl": "tcl.",
         "lg": "lg.",
-
     }
 
     short_tag = ""
@@ -108,10 +134,7 @@ def is_espanol_channel(base_name, extinf_line):
 
 
 def get_region_priority(playlist_name, extinf_line):
-    """
-    Returns a priority score (lower = higher priority).
-    Canada = 1, US = 2, UK/GB = 3, AU = 4, Other = 5.
-    """
+    """Returns a priority score (lower = higher priority). Canada = 1, US = 2, UK/GB = 3, AU = 4, Other = 5."""
     pl = playlist_name.lower()
     ext = extinf_line.lower()
 
@@ -128,8 +151,168 @@ def get_region_priority(playlist_name, extinf_line):
 
 def normalize_channel_key(base_name):
     """Normalizes channel names so minor punctuation/spacing differences still match as duplicates."""
-    name = re.sub(r"\s*\((canada|ca|us|usa|uk|gb|au)\)\s*$", "", base_name, flags=re.IGNORECASE)
+    name = re.sub(r"\s*\(\d{1,2}:\d{2}\s*[AP]M\s+[A-Za-z]+\s+\d{1,2}\)\s*$", "", base_name, flags=re.IGNORECASE)
+    name = re.sub(r"\s+(samsung|pluto|rakuten|plex|roku|tubi|xumo|airy|tcl|lg)\.\s*$", "", name, flags=re.IGNORECASE)
+    name = re.sub(r"\s*\((canada|ca|us|usa|uk|gb|au)\)\s*$", "", name, flags=re.IGNORECASE)
     return re.sub(r"[^a-z0-9]+", "", name.lower())
+
+
+def load_existing_m3u_index(file_path):
+    """Reads an existing M3U file and indexes its current URLs by tvg-id and normalized channel name."""
+    by_id = {}
+    by_name = {}
+    if not os.path.isfile(file_path):
+        return by_id, by_name
+
+    with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
+        lines = f.read().splitlines()
+
+    current_extinf = None
+    for line in lines:
+        stripped = line.strip()
+        if stripped.startswith("#EXTINF"):
+            current_extinf = stripped
+        elif stripped.startswith("#") or not stripped:
+            continue
+        else:
+            if current_extinf:
+                tid = extract_tvg_id(current_extinf).lower()
+                tname = normalize_channel_key(extract_display_name(current_extinf))
+                if tid:
+                    by_id[tid] = stripped
+                if tname:
+                    by_name[tname] = stripped
+            current_extinf = None
+
+    return by_id, by_name
+
+
+
+def format_compact_stamp():
+    """Formats current time as 'Dec 29 1050 a' (Month Day HHMM a/p)."""
+    now = datetime.now()
+    month = now.strftime("%b")
+    day = str(now.day)
+    hour = now.strftime("%I").lstrip("0") or "12"
+    minute = now.strftime("%M")
+    ampm = "a" if now.hour < 12 else "p"
+    return f"{month} {day} {hour}{minute} {ampm}"
+
+
+def update_target_timestamp(extinf_line, stamp):
+    """
+    Replaces an existing timestamp like 'Dec 29 1050 a' in an #EXTINF line
+    with the current `stamp` (e.g. 'Dec 29 1122 a').
+    """
+    stamp_pattern = r'\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{1,2}\s+\d{3,4}\s+[ap]\b'
+    updated_line, count = re.subn(stamp_pattern, stamp, extinf_line)
+    return updated_line, count > 0
+
+
+
+def detect_and_push_changes(target_path, fresh_channels, prev_buddy_path, allowlist, only_if_changed=True, output_target_path=None):
+    """
+    Compares BuddyChewChew URLs against `target_path`, updates matching stream URLs,
+    refreshes any 'Dec 29 1050 a' style timestamp in #EXTINF lines, and writes to `output_target_path`
+    (or overwrites `target_path` if `output_target_path` is None).
+    """
+    dest_path = output_target_path if output_target_path else target_path
+    read_path = dest_path if (output_target_path and os.path.isfile(output_target_path)) else target_path
+
+    if not os.path.isfile(read_path):
+        print(f"⚠️ Target M3U not found: {read_path}")
+        return
+
+    prev_by_id, prev_by_name = load_existing_m3u_index(prev_buddy_path)
+
+    fresh_by_id = {}
+    fresh_by_name = {}
+
+    for ch in fresh_channels:
+        tvg_id = ch.get("tvg_id", "").lower()
+        name_key = normalize_channel_key(ch["base_name"])
+
+        if tvg_id:
+            if tvg_id not in fresh_by_id or ch["priority"] < fresh_by_id[tvg_id]["priority"]:
+                fresh_by_id[tvg_id] = ch
+
+        if name_key:
+            if name_key not in fresh_by_name or ch["priority"] < fresh_by_name[name_key]["priority"]:
+                fresh_by_name[name_key] = ch
+
+    allowed_raw = {item.strip().lower() for item in allowlist if item.strip()}
+    allowed_norm = {normalize_channel_key(item) for item in allowlist if item.strip()}
+
+    with open(read_path, "r", encoding="utf-8", errors="ignore") as f:
+        lines = f.read().splitlines()
+
+    current_stamp = format_compact_stamp()
+    updated_lines = []
+    current_extinf = None
+    pushed_changes = []
+    matched_but_same = 0
+    timestamp_updated = False
+
+    for line in lines:
+        stripped = line.strip()
+
+        if stripped.startswith("#EXTINF"):
+            new_extinf, did_stamp = update_target_timestamp(stripped, current_stamp)
+            if did_stamp:
+                timestamp_updated = True
+            current_extinf = new_extinf
+            updated_lines.append(new_extinf)
+        elif stripped.startswith("#") or not stripped:
+            updated_lines.append(line)
+        else:
+            new_url = stripped
+            if current_extinf:
+                target_id = extract_tvg_id(current_extinf).lower()
+                target_name = extract_display_name(current_extinf)
+                target_name_norm = normalize_channel_key(target_name)
+
+                is_allowed = (
+                    not allowed_raw
+                    or (target_id and target_id in allowed_raw)
+                    or (target_name.lower() in allowed_raw)
+                    or (target_name_norm and target_name_norm in allowed_norm)
+                )
+
+                if is_allowed:
+                    matched_ch = None
+                    if target_id and target_id in fresh_by_id:
+                        matched_ch = fresh_by_id[target_id]
+                    elif target_name_norm and target_name_norm in fresh_by_name:
+                        matched_ch = fresh_by_name[target_name_norm]
+
+                    if matched_ch:
+                        prev_buddy_url = prev_by_id.get(target_id) or prev_by_name.get(target_name_norm)
+                        buddy_changed = (prev_buddy_url is not None and prev_buddy_url != matched_ch["url"])
+                        target_differs = (stripped != matched_ch["url"])
+
+                        if target_differs and (not only_if_changed or buddy_changed):
+                            new_url = matched_ch["url"]
+                            pushed_changes.append(f"{target_name} (id: {target_id or 'none'})")
+                        elif not target_differs:
+                            matched_but_same += 1
+
+            updated_lines.append(new_url)
+            current_extinf = None
+
+    if pushed_changes or timestamp_updated or not os.path.isfile(dest_path):
+        os.makedirs(os.path.dirname(os.path.abspath(dest_path)), exist_ok=True)
+        with open(dest_path, "w", encoding="utf-8") as f:
+            f.write("\n".join(updated_lines) + "\n")
+
+    if not pushed_changes:
+        print(f"No URL updates in {os.path.basename(dest_path)} (0 changes).")
+        return
+
+    print(f"Updated {len(pushed_changes)} URL(s) in {os.path.basename(dest_path)}:")
+    for item in pushed_changes:
+        print(f"  - {item}")
+
+
 
 
 def fetch_and_merge_m3u(urls, output_path):
@@ -142,12 +325,11 @@ def fetch_and_merge_m3u(urls, output_path):
         return
 
     seen_stream_urls = set()
-    channels = []
+    all_fetched_channels = []
     headers = {"User-Agent": "Mozilla/5.0"}
 
     for url in urls:
         playlist_name = get_playlist_name(url)
-        print(f"Fetching [{playlist_name}]: {url}")
         try:
             response = requests.get(url, headers=headers, timeout=15)
             response.raise_for_status()
@@ -172,6 +354,7 @@ def fetch_and_merge_m3u(urls, output_path):
                     stream_url = line
                     if stream_url not in seen_stream_urls:
                         seen_stream_urls.add(stream_url)
+                        tvg_id = extract_tvg_id(current_extinf)
                         base_name, tagged_name, updated_extinf = clean_and_tag_extinf(current_extinf, playlist_name)
 
                         if OMIT_ESPANOL and is_espanol_channel(base_name, updated_extinf):
@@ -179,7 +362,8 @@ def fetch_and_merge_m3u(urls, output_path):
                             extra_tags = []
                             continue
 
-                        channels.append({
+                        all_fetched_channels.append({
+                            "tvg_id": tvg_id,
                             "base_name": base_name,
                             "name": tagged_name,
                             "extinf": updated_extinf,
@@ -192,9 +376,21 @@ def fetch_and_merge_m3u(urls, output_path):
                     extra_tags = []
 
         except requests.RequestException as e:
-            print(f"Error fetching {url}: {e}")
+            print(f"Fetch error [{playlist_name}]: {e}")
 
-    # Optional deduplication prioritizing Canadian sources
+    # Detect changes & push to target M3U before overwriting buddychewchew_Fast.m3u
+    if ENABLE_URL_UPDATER and TARGET_M3U_TO_UPDATE:
+        detect_and_push_changes(
+            target_path=TARGET_M3U_TO_UPDATE,
+            fresh_channels=all_fetched_channels,
+            prev_buddy_path=output_path,
+            allowlist=CHANNELS_TO_UPDATE,
+            only_if_changed=ONLY_PUSH_IF_CHANGED,
+            output_target_path=TARGET_M3U_OUTPUT,
+        )
+
+    # Save updated buddychewchew_Fast.m3u silently
+    channels = list(all_fetched_channels)
     if DEDUPLICATE_CHANNELS:
         best_by_channel = {}
         for ch in channels:
@@ -203,10 +399,8 @@ def fetch_and_merge_m3u(urls, output_path):
                 best_by_channel[key] = ch
         channels = list(best_by_channel.values())
 
-    # Sort channels A-Z by output channel name (case-insensitive)
     channels.sort(key=lambda ch: ch["name"].lower())
 
-    # Stamp the first channel (both display name after comma and tvg-name if present)
     if channels and channels[0]["extinf"]:
         stamp = datetime.now().strftime("%I:%M %p %b %d").lstrip("0").replace(" 0", " ")
         ext = f"{channels[0]['extinf']} ({stamp})"
@@ -225,8 +419,7 @@ def fetch_and_merge_m3u(urls, output_path):
     with open(output_path, "w", encoding="utf-8") as f:
         f.write("\n".join(merged_entries) + "\n")
 
-    mode_label = "deduplicated (Canada prioritized)" if DEDUPLICATE_CHANNELS else "all unique URL"
-    print(f"\nDone! Saved {len(channels)} {mode_label} streams to '{output_path}'.")
+
 
 
 if __name__ == "__main__":
