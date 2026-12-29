@@ -4,15 +4,28 @@ import re
 from datetime import datetime
 import requests
 
+
 # --- CONFIGURATION ---
 DEDUPLICATE_CHANNELS = True  # Set to True to remove duplicate channel names (prioritizing Canada), False to keep all
 OMIT_ESPANOL = True          # Set to True to skip channels containing "Español" / "Espanol", False to keep them
 
-# --- CHANGE DETECTION & TARGET M3U UPDATER CONFIG ---
+# --- OUTPUT & CHANGE DETECTION CONFIG ---
 ENABLE_URL_UPDATER = True
-ONLY_PUSH_IF_CHANGED = False  # False = always sync target M3U whenever its URLs differ from BuddyChewChew
-TARGET_M3U_TO_UPDATE = "/Volumes/Kyle4tb1223/Documents/Github/tv/list/list.m3u"
-TARGET_M3U_OUTPUT = "/Volumes/Kyle4tb1223/Documents/Github/tv/list/list_TEST.m3u"  # Set to None to overwrite list.m3u directly
+ONLY_PUSH_IF_CHANGED = True  # True = only update list.m3u when BuddyChewChew's URL actually changes
+
+IS_GITHUB_ACTIONS = os.getenv("GITHUB_ACTIONS") == "true"
+
+if IS_GITHUB_ACTIONS:
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))  # Use os.path.dirname(os.path.dirname(os.path.abspath(__file__))) if script is inside a subfolder like scripts/
+    OUTPUT_FILE = os.path.join(BASE_DIR, "list", "buddychewchew_Fast.m3u")
+    TARGET_M3U_TO_UPDATE = os.path.join(BASE_DIR, "list", "list.m3u")
+    TARGET_M3U_OUTPUT = None  # Overwrites list.m3u directly on GitHub Actions
+else:
+    OUTPUT_FILE = "/Volumes/Kyle4tb1223/Documents/Github/tv/list/buddychewchew_Fast.m3u"
+    TARGET_M3U_TO_UPDATE = "/Volumes/Kyle4tb1223/Documents/Github/tv/list/list.m3u"
+    TARGET_M3U_OUTPUT = "/Volumes/Kyle4tb1223/Documents/Github/tv/list/list_TEST.m3u"  # Set to None when ready to overwrite list.m3u locally
+
+M3U_HEADER = '#EXTM3U url-tvg="https://raw.githubusercontent.com/kyleabrahams/tv/main/scripts/www/epg.xml.gz"'
 
 # Specify exact channel names OR tvg-ids to monitor and update in TARGET_M3U_TO_UPDATE (case-insensitive).
 # Leave empty [] to monitor and update ALL matching channels found in the target M3U.
@@ -46,8 +59,6 @@ GITHUB_M3U_URLS = [
     "https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u"
 ]
 
-OUTPUT_FILE = "/Volumes/Kyle4tb1223/Documents/Github/tv/list/buddychewchew_Fast.m3u"
-M3U_HEADER = '#EXTM3U url-tvg="https://raw.githubusercontent.com/kyleabrahams/tv/main/scripts/www/epg.xml.gz"'
 
 
 def get_playlist_name(url):
@@ -316,7 +327,7 @@ def detect_and_push_changes(target_path, fresh_channels, prev_buddy_path, allowl
 
 
 def fetch_and_merge_m3u(urls, output_path):
-    if not os.path.exists("/Volumes/Kyle4tb1223"):
+    if not IS_GITHUB_ACTIONS and not os.path.exists("/Volumes/Kyle4tb1223"):
         print("Error: External drive '/Volumes/Kyle4tb1223' is not mounted.")
         return
 
