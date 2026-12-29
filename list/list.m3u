@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 28 654 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 28 708 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -2076,13 +2076,13 @@ http://enigmapanel.shadowplay.solutions:8000/ManAnkerDav/2pm7CrUfSR/157990
 # https://dokko1new.newkso.ru/dokko1/premium359/mono.m3u8|Origin=https://jxoxkplay.xyz|Referer=https://jxoxkplay.xyz/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
 # #EXTINF:-1 tvg-id="BBC.Four.HD.uk" tvg-name="I109.20684.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-four-uk.png" group-title="UK" channel-number="446",BBC Four 1tv.
 # http://tv14s.xyz:8080/1R9F9u/581580/99138
-#EXTINF:-1 tvg-id="BBC.Four.HD.uk" tvg-name="I109.20684.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-four-uk.png" group-title="UK" channel-number="446",BBC Four n-5-1.
+#EXTINF:-1 tvg-id="BBC.Four.HD.uk" tvg-name="I109.20684.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-four-uk.png" group-title="UK" channel-number="446",BBC Four redge.
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 # #EXTINF:-1 tvg-id="BBC.Four.HD.uk" tvg-name="I109.20684.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-four-uk.png" group-title="UK" channel-number="446",BBC Four .nex
 # https://streamer.nexyl.uk/48559ccd-6400-457d-8acc-06b9e24c2ed8.m3u8
 
-#EXTINF:-1 tvg-id="I104.60940.schedulesdirect.org" tvg-name="BBC Alpha HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-alba-uk.png?raw=true" group-title="UK" channel-number="446",BBC Alba xv5.
-http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/19179/index.m3u8
+# #EXTINF:-1 tvg-id="I104.60940.schedulesdirect.org" tvg-name="BBC Alpha HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-alba-uk.png?raw=true" group-title="UK" channel-number="446",BBC Alba xv5.
+# http://xv5myned.otttv.pw/iptv/KQRU9D8WPMUKTR/19179/index.m3u8
 
 # #EXTINF:-1 tvg-id="I326.117175.schedulesdirect.org" tvg-name="Channel 4" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/channel-4-uk.png?raw=true" group-title="UK",Channel 4
 # https://maldivesn.net/hilaytv/channel4uk
@@ -2340,9 +2340,9 @@ http://kytv.xyz:80/brendan1/brendan1/2903288.ts
 #EXTINF:-1 tvg-name="24/7 FULL HOUSE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b1/Full-House-Logo.png" group-title="Limited Series",Full House kytv.
 http://kytv.xyz:80/brendan1/brendan1/1039856.ts
 
-# #EXTINF:-1 tvg-name="" tvg-logo="" group-title="Limited Series",Futurama hard.
+# #EXTINF:-1 tvg-name="" tvg-logo="https://i.ibb.co/tTCB4p16/Futurama-1999-logo-svg.png" group-title="Limited Series",Futurama hard.
 # http://hardcoremedia.xyz:80/ymgiaxkw/5Hr5ZQuVfU/33113
-#EXTINF:-1 tvg-name="" tvg-logo="" group-title="Limited Series",Futurama kytv.
+#EXTINF:-1 tvg-name="" tvg-logo="https://i.ibb.co/tTCB4p16/Futurama-1999-logo-svg.png" group-title="Limited Series",Futurama kytv.
 http://kytv.xyz:80/brendan1/brendan1/2903290.ts
 
 # #EXTINF:-1 tvg-name="24/7 Game of Thrones" tvg-logo="https://www.metalearth.com/Themes/MetalEarth/Content/images/licensed-page-got-logo.png" group-title="Limited Series",Game of Thrones 1tv.
