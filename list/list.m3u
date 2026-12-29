@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 29 1013 a tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 29 1023 a tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -700,6 +700,7 @@ http://tvmate.icu:8080/0Ru8WD/642274/57273
 # #EXTINF:-1 tvg-id="Home.Network.HD.ca2" tvg-name="45 Home and Garden Television Canada" tvg-logo="https://i.ibb.co/pdYLXzd/Home-Network-Gold-1.png" group-title="Home + Food",Home Network nocable. 
 # http://nocable.cc:8080/mdtz7R/622509/57273
 # #EXTINF:-1 tvg-id="Home.Network.HD.ca2" tvg-name="45 Home and Garden Television Canada" tvg-logo="https://i.ibb.co/pdYLXzd/Home-Network-Gold-1.png" group-title="Home + Food",Home Network dzcunuwf. 
+# EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 # http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/796323
 
 
@@ -1258,6 +1259,7 @@ http://tv14s.xyz:8080/canglobaltv3/globe1344/46722
 # #EXTINF:-1 tvg-id="CuriosityStream.us2" tvg-name="Curiosity Stream" tvg-logo="https://i.ibb.co/k6zXzNc/Curiosity-Stream-White.png" group-title="Documentaries",US Curiosity Stream
 # https://amg00170-curiositystream-amg00170c3-rakuten-us-2289.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynowrow-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-id="CuriosityStream.us2" tvg-name="Curiosity Stream" tvg-logo="https://i.ibb.co/k6zXzNc/Curiosity-Stream-White.png" group-title="Documentaries",US Curiosity Stream dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/521125
 
 # #EXTINF:-1 tvg-id="Smithsonian.Channel.Canada.ca" tvg-name="Smithsonian" tvg-logo="https://blueantmedia.com/wp-content/uploads/2020/04/Smithsonian-Transparent.png" group-title="Documentaries",Smithsonian 23.
@@ -1745,6 +1747,7 @@ http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/156532
 # #EXTINF:-1 tvg-id="I552.103892.schedulesdirect.org" tvg-name="Showtime Family Zone" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-family-zone-us.png?raw=true" group-title="Movies",Showtime Family Zone cord.
 # http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/13481
 #EXTINF:-1 tvg-id="I552.103892.schedulesdirect.org" tvg-name="Showtime Family Zone" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-family-zone-us.png?raw=true" group-title="Movies",Showtime Family Zone dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/71896
 # #EXTINF:-1 tvg-id="I552.103892.schedulesdirect.org" tvg-name="Showtime Family Zone" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/showtime-family-zone-us.png?raw=true" group-title="Movies",Showtime Family Zone new.
 # http://newlife3.wanicelife.com:8880/D12m2770/52277683/60227
@@ -1916,6 +1919,7 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/71875
 # #EXTINF:-1 tvg-id="Starz.Cinema.HD.us2" tvg-name="Starz Cinema" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-cinema-us.png?raw=true" group-title="Movies",Starz Cinema tv14s.
 # http://tv14s.xyz:8080/1R9F9u/581580/17775
 #EXTINF:-1 tvg-id="Starz.Cinema.HD.us2" tvg-name="Starz Cinema" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-cinema-us.png?raw=true" group-title="Movies",Starz Cinema dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/71864
 
 # #EXTINF:-1 tvg-id="Starz.Comedy.HD.us2" tvg-name="Starz Comedy HD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/starz-comedy-us.png?raw=true" group-title="Comedy",Starz Comedy
@@ -1981,6 +1985,7 @@ http://185.19.191.2:8090/ITV2/index.m3u8
 # #EXTINF:-1 tvg-id="ITV3.HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/itv-3-uk.png?raw=true" group-title="UK",itv 3 tvvoo.
 # https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F537712899327b1f11eb82
 #EXTINF:-1 tvg-id="ITV3.HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/itv-3-uk.png?raw=true" group-title="UK",itv 3 dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/1015503
 
 # #EXTINF:-1 tvg-id="ITV4.HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/itv-4-uk.png?raw=true" group-title="UK",itv 4 lunar.
@@ -1990,6 +1995,7 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/1015503
 # #EXTINF:-1 tvg-id="ITV4.HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/itv-4-uk.png?raw=true" group-title="UK",itv 4 tvvoo.
 # https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2452358419bb547b9d6149
 #EXTINF:-1 tvg-id="ITV4.HD.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/itv-4-uk.png?raw=true" group-title="UK",itv 4 dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/1090190
 
 # #EXTINF:-1 tvg-id="I128.69387.schedulesdirect.org" tvg-name="BBC One England HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png" group-title="UK" ,BBC One xy.
@@ -2121,6 +2127,7 @@ http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/146945
 # #EXTINF:-1 group-title="UK" tvg-id="Sky.Arts.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-arts-uk.png" tvg-name="Sky Arts",Sky Arts bgdc.
 # http://bgdc.live:25461/biosysinc/90941859/223457
 #EXTINF:-1 group-title="UK" tvg-id="Sky.Arts.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-arts-uk.png" tvg-name="Sky Arts",Sky Arts dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/348265
 
 # #EXTINF:-1 group-title="UK" tvg-id="Sky.Atlantic.HD.uk" tvg-logo="https://i.ibb.co/WvP5nD32/sky-atlantic.png" tvg-name="Sky Atlantic",Sky Atlantic xy.
@@ -2167,6 +2174,7 @@ https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv
 # #EXTINF:-1 group-title="Movies" tvg-id="I1000.61179.schedulesdirect.org" tvg-logo="https://i.ibb.co/9HQKJP06/sky-cinema-drama.png" tvg-name="Sky Cinema Drama",Sky Drama tvvoo.
 # https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F199891985871f9d5627665
 #EXTINF:-1 group-title="Movies" tvg-id="Sky.Drama.HD.uk" tvg-logo="https://i.ibb.co/9HQKJP06/sky-cinema-drama.png" tvg-name="Sky Cinema Drama",Sky Drama dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/348194
 
 # #EXTINF:-1 group-title="Movies" tvg-id="I1005.24040.schedulesdirect.org" tvg-logo="https://i.ibb.co/0RY41H1W/sky-cinema-family.png" tvg-name="Sky Cinema Family"Sky Family xy.
@@ -2174,6 +2182,7 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/348194
 # #EXTINF:-1 group-title="Movies" tvg-id="I1005.24040.schedulesdirect.org" tvg-logo="https://i.ibb.co/0RY41H1W/sky-cinema-family.png" tvg-name="Sky Cinema Family",Sky Family tvm.
 # http://tvmate.icu:8080/0Ru8WD/642274/53699
 #EXTINF:-1 group-title="Movies" tvg-id="Sky.Family.HD.uk" tvg-logo="https://i.ibb.co/0RY41H1W/sky-cinema-family.png" tvg-name="Sky Cinema Family",Sky Family dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/69519
 
 # #EXTINF:-1 group-title="Movies" tvg-id="Sky.Greats.HD.uk" tvg-logo="https://i.ibb.co/7FS5bH2/sky-cinema-greats.png" tvg-name="Sky Cinema Greats"Sky Greats xy.
@@ -2206,6 +2215,7 @@ http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/147007
 # #EXTINF:-1 group-title="Movies" tvg-id="Sky.Cinema.Hits.HD.uk" tvg-logo="https://i.ibb.co/cSWx5rTS/sky-cinema-hits.png" tvg-name="Sky Cinema Hits",Sky Hits tvvoo.
 # https://tvvoo.hayd.uk/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2518336302f6bed3ba86be
 #EXTINF:-1 group-title="Movies" tvg-id="Sky.Cinema.Hits.HD.uk" tvg-logo="https://i.ibb.co/cSWx5rTS/sky-cinema-hits.png" tvg-name="Sky Cinema Hits",Sky Hits dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/980401
 
 # #EXTINF:-1 group-title="Movies" tvg-id="SkyPremiereHD.uk" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere"Sky Premier xy.
@@ -2215,6 +2225,7 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/980401
 # #EXTINF:-1 group-title="Movies" tvg-id="SkyPremiereHD.uk" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere",Sky Premier 1tv.
 # http://1tv41.icu:8080/a0dMwj/624002/35256
 #EXTINF:-1 group-title="Movies" tvg-id="SkyPremiereHD.uk" tvg-logo="https://i.ibb.co/gFcwY2k0/sky-cinema-premier.png" tvg-name="Sky Cinema Premiere",Sky Premier dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/17344
 # #EXTINF:-1 tvg-id="Sky.Sci-Fi.HD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror xy.
 # https://xyzdddd.mizhls.ru/lb/premium681/index.m3u8|Referer=https://cookiewebplay.xyz/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/132.0|Origin=https://cookiewebplay.xyz
@@ -2225,6 +2236,7 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/17344
 # #EXTINF:-1 tvg-id="Sky.Sci-Fi.HD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror kyt.
 # http://bgdc.live:25461/biosysinc/90941859/14932
 #EXTINF:-1 tvg-id="Sky.Sci-Fi.HD.uk" tvg-logo="https://i.ibb.co/LdqjdPg3/sky-cinema-scifi-horror.png" tvg-name="Sky Cinema Sci-Fi Horror" group-title="Movies",Sky Sci-Fi Horror dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/348189
 
 # #EXTINF:-1 group-title="Movies" tvg-id="Sky.Cinema.Select.uk" tvg-logo="https://i.ibb.co/qLj586sK/sky-cinema-select.png" tvg-name="Sky Cinema Select"Sky Select xy.
@@ -2242,6 +2254,7 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/348189
 # #EXTINF:-1 group-title="Movies" tvg-id="Sky.Cinema.Select.uk" tvg-logo="https://i.ibb.co/qLj586sK/sky-cinema-select.png" tvg-name="Sky Cinema Select",*Sky Select lunar.
 # http://lunar.pm:8080/Tedandjon/Together2/20916
 #EXTINF:-1 group-title="Movies" tvg-id="Sky.Cinema.Select.uk" tvg-logo="https://i.ibb.co/qLj586sK/sky-cinema-select.png" tvg-name="Sky Cinema Select",*Sky Select dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/348193
 
 # #EXTINF:-1 group-title="Movies" tvg-id="Sky.Thriller.HD.uk" tvg-logo="https://i.ibb.co/4wsZn7Vr/sky-cinema-thriller.png" tvg-name="Sky Cinema Thriller"Sky Thriller xy.
@@ -3861,6 +3874,7 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/42917
 # #EXTINF:-1 tvg-id="TSN.2.ca2" tvg-name="CA066:TSN-2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-2-ca.png?raw=true" group-title="Sports",TSN 2 cdtest.
 # https://cdtest.global.ssl.fastly.net/1788948232~04e42d282a3d0e18c05017fa41eb4aef/channel/59/chunks.m3u8
 #EXTINF:-1 tvg-id="TSN.2.ca2" tvg-name="CA066:TSN-2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-2-ca.png?raw=true" group-title="Sports",TSN 2 dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/30356
 # #EXTINF:-1 tvg-id="TSN.2.ca2" tvg-name="CA066:TSN-2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-2-ca.png?raw=true" group-title="Sports"TSN 2 1tv.
 # http://1tv41.icu:8080/a0dMwj/624002/47442
@@ -3878,6 +3892,7 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/30356
 # #EXTINF:-1 tvg-id="TSN.3.HD.ca2" tvg-name="CA067:TSN-3" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-3-ca.png?raw=true" group-title="Sports",TSN 3 cdtest.
 # https://cdtest.global.ssl.fastly.net/1788948232~d77e2028e19bcbd1c088aa7b683cde20/channel/60/chunks.m3u8
 #EXTINF:-1 tvg-id="TSN.3.HD.ca2" tvg-name="CA067:TSN-3" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-3-ca.png?raw=true" group-title="Sports",TSN 3 dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/78716
 # #EXTINF:-1 tvg-id="TSN.3.HD.ca2" tvg-name="CA067:TSN-3" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-3-ca.png?raw=true" group-title="Sports",TSN 3 1tv.
 # http://tv14s.xyz:8080/1R9F9u/581580/10389
@@ -3895,6 +3910,7 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/78716
 # #EXTINF:-1 tvg-id="TSN.4.ca2" tvg-name="CA068:TSN-4" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-4-ca.png?raw=true" group-title="Sports",TSN 4 cdtest.
 # https://cdtest.global.ssl.fastly.net/1788948232~930afb609c6b8d64ae3d25037b2deda7/channel/61/chunks.m3u8
 #EXTINF:-1 tvg-id="TSN.4.ca2" tvg-name="CA068:TSN-4" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-4-ca.png?raw=true" group-title="Sports",TSN 4 dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/30354
 # #EXTINF:-1 tvg-id="TSN.4.ca2" tvg-name="CA068:TSN-4" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-4-ca.png?raw=true" group-title="Sports",TSN 4 1tv.
 # http://tv14s.xyz:8080/1R9F9u/581580/66783
@@ -3912,6 +3928,7 @@ http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/30354
 # #EXTINF:-1 tvg-id="TSN.5.HD.ca2" tvg-name="CA069:TSN-5" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-5-ca.png?raw=true" group-title="Sports",TSN 5 cdtest.
 # https://cdtest.global.ssl.fastly.net/1788948232~9ace168a6c131281083a549d9a071b3e/channel/62/chunks.m3u8
 #EXTINF:-1 tvg-id="TSN.5.HD.ca2" tvg-name="CA069:TSN-5" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-5-ca.png?raw=true" group-title="Sports",TSN 5 dzcunuwf.
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://dzcunuwf.lared4.com:80/MAGPTAHUUK/MAGKHLSJ3K/42913
 # #EXTINF:-1 tvg-id="TSN.5.HD.ca2" tvg-name="CA069:TSN-5" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-5-ca.png?raw=true" group-title="Sports",TSN 5 1tv.
 # http://tv14s.xyz:8080/1R9F9u/581580/57467
