@@ -27,15 +27,6 @@ from requests.adapters import HTTPAdapter  # Allows custom retry/connection beha
 from urllib3.util.retry import Retry  # Retry strategy for failed HTTP requests
 import pytz  # Timezone handling (needed for accurate EPG timestamps)
 
-########## Local imports (your project files) ##########
-
-# from build_channels_list import CHANNELS # CHANNELS is your predefined channel list used to filter the EPG
-  
-# build_epg_xml.py Mar 12 325 p 
-
-# python3 /Volumes/Kyle4tb1223/Documents/Github/tv/scripts/build_epg_xml.py
-# python3 C:\Users\User\OneDrive\Documents\GitHub\tv\scripts\build_epg_xml.py
-
 
 ########## Step 2: === Configuration ===
 
@@ -69,10 +60,7 @@ HEADERS = {
                   "Chrome/115.0.0.0 Safari/537.36"
 }
 
-# -------------------------
-
 ########## Step 3: Global toggles
-# -------------------------
 run_build_fast_epg = True  
 run_build_dummy_epg = True
 run_channels_custom = False
@@ -127,10 +115,8 @@ def log_message(message: str, level: str = "info"):
         # fallback to print
         print(f"{timestamp} - {level.upper()} - {message}")
 
- 
 
-
-########## Step 6: Function to run dummy_epg.py script
+########## Step 5: Function to run dummy_epg.py script
 def run_npm_grab():
     global run_build_dummy_epg
     global run_build_fast_epg
@@ -275,7 +261,7 @@ def run_npm_grab():
             logger.info(f"❌Exception running command {command_str}: {e}")
 
 
-########## Step 7: Process Root (TVG-ID filtered) ##########
+########## Step 6: Process Root (TVG-ID filtered) ##########
 def process_root(root, seen_channels, seen_programmes, tvg_ids):
     """
     Process an XML root element:
@@ -380,21 +366,6 @@ def build_fast_epg(tvg_ids: set):
         if not tree:
             continue
         root = tree.getroot()
-        # channels_found = root.findall("channel")
-        # print(f"DEBUG: {url}")
-        # print(f"  → found {len(channels_found)} <channel> elements")
-        # if channels_found:
-        #     ch = channels_found[0]
-        #     print(f"  → tag = {ch.tag}")
-        #     print(f"  → attrib = {ch.attrib}")
-        #     print(f"  → id via .get('id') = {ch.get('id')}")
-        #     print(f"  → raw XML snippet: {ET.tostring(ch, encoding='unicode')[:200]}")
-
-        # --- Channels ---
-        # for channel in root.findall("channel"):
-        #     cid = channel.get("id")
-        #     if not cid or (tvg_ids and cid not in tvg_ids):
-        #         continue  # Skip channels not in M3U
 
         for channel in root.findall("channel"):
             cid = channel.get("id")
@@ -455,8 +426,6 @@ def build_fast_epg(tvg_ids: set):
     for prog in programmes:
         merged_root.append(prog)
 
-    # Remove any leftover <icon> tags
-    # remove_icons(merged_root)
 
     # Ensure directory permissions
     ensure_permissions(OUTPUT_XML)
@@ -644,11 +613,6 @@ save_path = os.path.join(REPO_DIR, "www", "epg.xml")  # Path where the EPG file 
 # Define the directory for .gz files
 gz_directory = os.path.join(REPO_DIR, "www")  # Directory where .gz files are located
 
-# You can now process files within the gz_directory or save to save_path
-# logger.info(f"⬇️  EPG file will be saved to: {save_path}")
-# logger.info(f"⬇️  .gz files are located in: {gz_directory}")
-
-
 
 
 ########## Step 11: Function to ensure directory and file permissions
@@ -676,8 +640,6 @@ def ensure_permissions(file_path):
 
 # Ensure permissions for the save path
 ensure_permissions(save_path)
-
-
 
 
 ########## Step 12: Function to fetch and merge EPG data
@@ -841,14 +803,8 @@ def reorder_channels(merged_root):
         merged_root.append(programme)
 
 
-# Assuming merged_root is your root element containing XML data
-merged_root = ET.Element("tv")
-
-# Reorder channels to be at the top
-reorder_channels(merged_root)
-
-# Pretty print the merged and reordered XML
-# pretty_xml = pretty_print_xml(ET.ElementTree(merged_root))
+merged_root = ET.Element("tv") # Assuming merged_root is your root element containing XML data
+reorder_channels(merged_root) # Reorder channels to be at the top
 
 # Assuming XMLTV_URLS contains your XML URLs (remote or local)
 folder_path = "scripts/_epg-end"  # Update to your folder path
