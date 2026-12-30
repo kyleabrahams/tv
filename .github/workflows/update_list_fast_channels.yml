@@ -2,8 +2,9 @@ name: Update FAST Channels & list.m3u
 
 on:
   schedule:
-    # Runs at 10:00 AM EST (15:00 UTC). Note: During Daylight Saving Time (EDT, Mar–Nov), 15:00 UTC is 11:00 AM.
-    - cron: '0 15 * * *'
+    # Runs every 6 hours starting at 10:00 AM EST: 10:00 AM, 4:00 PM, 10:00 PM, 4:00 AM EST
+    # (In UTC: 15:00, 21:00, 03:00, 09:00 — shifts 1 hour later during EDT Mar–Nov)
+    - cron: '0 3,9,15,21 * * *'
   workflow_dispatch:  # Allows manual "Run workflow" button in GitHub Actions tab
 
 permissions:
