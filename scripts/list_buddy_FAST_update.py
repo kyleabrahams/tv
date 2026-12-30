@@ -7,7 +7,7 @@ import requests
 
 # --- CONFIGURATION ---
 DEDUPLICATE_CHANNELS = True  # Set to True to remove duplicate channel names (prioritizing Canada), False to keep all
-OMIT_ESPANOL = True          # Set to True to skip channels containing "Español" / "Espanol", False to keep them
+ONLY_ENGLISH = True          # Set to True to keep only English countries & English-language channels
 
 # --- OUTPUT & CHANGE DETECTION CONFIG ---
 ENABLE_URL_UPDATER = True
@@ -56,7 +56,8 @@ GITHUB_M3U_URLS = [
     "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/tubi_all.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/refs/heads/main/playlist.m3u",
     "https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl.m3u8",
-    "https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u"
+    "https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u",
+    "https://raw.githubusercontent.com/amazeyourself/m3u/refs/heads/main/yupptvfast.m3u"
 ]
 
 
@@ -93,7 +94,7 @@ def extract_display_name(extinf_line):
 
 
 def clean_and_tag_extinf(extinf_line, playlist_name):
-    """Unescapes HTML entities, cleans messy sports UTC timestamps, removes stray commas, and appends a short tag."""
+    """Unescapes HTML entities, cleans messy sports UTC timestamps, removes leading YuppTV numbers and stray commas, and appends a short tag."""
     if not extinf_line:
         return "", "", ""
 
@@ -114,12 +115,16 @@ def clean_and_tag_extinf(extinf_line, playlist_name):
     meta = re.sub(utc_pattern, '', meta)
     clean_name = re.sub(utc_pattern, '', raw_name).strip()
 
+    if playlist_name and "yupptv" in playlist_name.lower():
+        clean_name = re.sub(r'^\d+\s+', '', clean_name).strip()
+
     custom_tags = {
         "samsungtvplus": "samsung.",
         "samsung_tv_plus": "samsung.",
         "plutotv": "pluto.",
         "rakutentv": "rakuten.",
         "pluto": "pluto.",
+        "yupptvfast": "yupptv.",
         "plex": "plex.",
         "roku": "roku.",
         "tubi": "tubi.",
@@ -138,10 +143,24 @@ def clean_and_tag_extinf(extinf_line, playlist_name):
     return clean_name, tagged_name, f"{meta},{tagged_name}"
 
 
-def is_espanol_channel(base_name, extinf_line):
-    """Checks if 'español' or 'espanol' appears in the channel name or #EXTINF metadata."""
-    text = f"{base_name} {extinf_line}".lower()
-    return "español" in text or "espanol" in text
+
+ENGLISH_COUNTRIES = {
+    "ca", "canada", "us", "usa", "united states",
+    "uk", "gb", "united kingdom", "au", "australia",
+    "nz", "new zealand", "ie", "ireland"
+}
+
+NON_ENGLISH_KEYWORDS = {
+    "español", "espanol", "spanish", "french", "français", "francais",
+    "german", "deutsch", "italian", "italiano", "portuguese", "português",
+    "hindi", "telugu", "tamil", "punjabi", "arabic", "korean", "japanese",
+    "chinese", "mandarin", "cantonese", "russian", "turkish", "tagalog"
+}
+
+NON_ENGLISH_GROUPS = {
+    "france", "germany", "spain", "italy", "brazil", "mexico",
+    "latin america", "latino", "india", "japan", "korea", "china"
+}
 
 
 def get_region_priority(playlist_name, extinf_line):
@@ -158,6 +177,31 @@ def get_region_priority(playlist_name, extinf_line):
     if pl.endswith("_au"):
         return 4
     return 5
+
+
+def is_english_channel(playlist_name, base_name, extinf_line):
+    """Returns True only if the channel belongs to an English-speaking region and uses English text."""
+    pl = playlist_name.lower()
+    ext = extinf_line.lower()
+    combined_text = f"{base_name} {ext}".lower()
+
+    if re.search(r'[^\x00-\x7F\u00C0-\u024F]', base_name):
+        return False
+
+    if any(lang in combined_text for lang in NON_ENGLISH_KEYWORDS):
+        return False
+
+    english_sources = ("roku", "xumo_playlist", "tcl", "airy_channels", "thetvapp", "tubi_all", "rakutentv")
+    if get_region_priority(playlist_name, extinf_line) in (1, 2, 3, 4) or pl in english_sources:
+        group_match = re.search(r'group-title="([^"]*)"', ext)
+        if group_match:
+            group_val = group_match.group(1).strip().lower()
+            if any(bad in group_val for bad in NON_ENGLISH_GROUPS):
+                return False
+        return True
+
+    return False
+
 
 
 def normalize_channel_key(base_name):
@@ -368,10 +412,11 @@ def fetch_and_merge_m3u(urls, output_path):
                         tvg_id = extract_tvg_id(current_extinf)
                         base_name, tagged_name, updated_extinf = clean_and_tag_extinf(current_extinf, playlist_name)
 
-                        if OMIT_ESPANOL and is_espanol_channel(base_name, updated_extinf):
+                        if ONLY_ENGLISH and not is_english_channel(playlist_name, base_name, updated_extinf):
                             current_extinf = None
                             extra_tags = []
                             continue
+
 
                         all_fetched_channels.append({
                             "tvg_id": tvg_id,
