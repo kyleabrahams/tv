@@ -16,7 +16,7 @@ ONLY_PUSH_IF_CHANGED = True  # True = only update list.m3u when BuddyChewChew's 
 IS_GITHUB_ACTIONS = os.getenv("GITHUB_ACTIONS") == "true"
 
 if IS_GITHUB_ACTIONS:
-    BASE_DIR = os.path.dirname(os.path.abspath(__file__))  # Use os.path.dirname(os.path.dirname(os.path.abspath(__file__))) if script is inside a subfolder like scripts/
+    BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     OUTPUT_FILE = os.path.join(BASE_DIR, "list", "buddychewchew_Fast.m3u")
     TARGET_M3U_TO_UPDATE = os.path.join(BASE_DIR, "list", "list.m3u")
     TARGET_M3U_OUTPUT = None  # Overwrites list.m3u directly on GitHub Actions
