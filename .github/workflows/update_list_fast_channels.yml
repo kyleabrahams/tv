@@ -1,0 +1,43 @@
+name: Update FAST Channels M3U
+
+on:
+  schedule:
+    # Runs at 10:00 AM EST (15:00 UTC). Note: During Daylight Saving Time (EDT, Mar–Nov), 15:00 UTC is 11:00 AM.
+    - cron: '0 15 * * *'
+  workflow_dispatch:  # Allows manual "Run workflow" button in GitHub Actions tab
+
+permissions:
+  contents: write  # Required to commit and push updated .m3u files back to main
+
+jobs:
+  update-playlists:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Toronto  # Ensures compact timestamps match Eastern Time
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run FAST channel updater
+        run: python scripts/list_buddy_FAST_update.py
+
+      - name: Commit and push updated playlists
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add list/list.m3u list/buddychewchew_Fast.m3u
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Auto-update FAST channels ($(date +'%Y-%m-%d %I:%M %p'))"
+            git push
+          fi
