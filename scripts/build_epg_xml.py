@@ -50,14 +50,14 @@ sleep_time = 1 if CI_SAFE else delay
 REPO_DIR = os.path.abspath(os.path.dirname(__file__))
 
 # EPG file paths (absolute)
-FAST_EPG_FILE = os.path.join(REPO_DIR, "scripts", "_epg-end", "fast-epg-end.xml")
+FAST_EPG_FILE = os.path.join(REPO_DIR, "scripts", "_epg-end", "fast-epg-end.xml.gz")
 DUMMY_EPG_FILE = os.path.join(REPO_DIR, "scripts", "_epg-end", "dummy--epg---end.xml")
 # BUILD_EPG_SCRIPT = os.path.join(REPO_DIR, "build_epg.py") # WHY EXECUTE?
 BUILD_DUMMY_EPG_SCRIPT = os.path.join(REPO_DIR, "build_dummy_epg.py")
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__)) # Base directory relative to this script
-OUTPUT_XML = os.path.join(BASE_DIR, "_epg-end", "fast-epg-end.xml") # Output path inside scripts/_epg-end
-os.makedirs(os.path.dirname(OUTPUT_XML), exist_ok=True)
+OUTPUT_XML_GZ = os.path.join(BASE_DIR, "_epg-end", "fast-epg-end.xml.gz")
+os.makedirs(os.path.dirname(OUTPUT_XML_GZ), exist_ok=True)
 
 # Python executable
 venv_python = sys.executable
@@ -334,7 +334,7 @@ def remove_icons(root):
 def build_fast_epg(tvg_ids: set):
     global CHANNELS  # <-- this makes CHANNELS visible here
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-    OUTPUT_XML = os.path.join(BASE_DIR, "_epg-end", "fast-epg-end.xml")
+    OUTPUT_XML = os.path.join(BASE_DIR, "_epg-end", "fast-epg-end.xml.gz")
     os.makedirs(os.path.dirname(OUTPUT_XML), exist_ok=True)
 
     XMLTV_URLS = [
@@ -363,6 +363,7 @@ def build_fast_epg(tvg_ids: set):
         "https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz",
         "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
         "https://i.mjh.nz/SamsungTVPlus/ca.xml.gz",
+        # "https://epg.lat/files/us.xml.gz",
         "https://raw.githubusercontent.com/acidjesuz/EPGTalk/refs/heads/master/guide.xml",
         "https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.xml"
     ]
@@ -460,9 +461,19 @@ def build_fast_epg(tvg_ids: set):
     # Ensure directory permissions
     ensure_permissions(OUTPUT_XML)
 
-    # Write final XML as single-line
-    write_epg_single_line(merged_root, OUTPUT_XML)
-    logger.info(f"✅ fast-epg-end.xml created successfully (TVG-filtered)")
+    # Write final XML as single-line and compress if .gz
+    if OUTPUT_XML.endswith(".gz"):
+        temp_xml = OUTPUT_XML[:-3]
+        write_epg_single_line(merged_root, temp_xml)
+        with open(temp_xml, "rb") as f_in, gzip.open(OUTPUT_XML, "wb", compresslevel=9) as f_out:
+            shutil.copyfileobj(f_in, f_out)
+        if os.path.exists(temp_xml):
+            os.remove(temp_xml)
+    else:
+        write_epg_single_line(merged_root, OUTPUT_XML)
+
+    size_mb = os.path.getsize(OUTPUT_XML) / (1024 * 1024)
+    logger.info(f"✅ fast-epg-end.xml.gz created successfully ({size_mb:.2f} MB, TVG-filtered)")
 
 
 
@@ -670,140 +681,6 @@ ensure_permissions(save_path)
 
 
 ########## Step 12: Function to fetch and merge EPG data
-def fetch_epg_data(
-    url: str,
-    index: int = 0,
-    total: int = 1,
-    retries: int = 3,
-    delay_sec: int = 5,
-    folder_path: str = "scripts/_epg-end",
-    tvg_ids: Optional[set] = None,
-) -> Optional[ET.ElementTree]:
-    """
-    Memory-efficient fetch + parse.
-    Downloads to a temp file and uses iterparse when possible.
-    """
-
-    def parse_with_iterparse(fileobj, tvg_ids: Optional[set] = None) -> Optional[ET.ElementTree]:
-        """
-        Stream-parse the XML and only keep channels + programmes
-        that match the given tvg_ids. Returns a new small ElementTree.
-        """
-        try:
-            context = ET.iterparse(fileobj, events=("end",))
-            new_root = ET.Element("tv")
-            channels = {}          # id -> new clean channel element
-            programmes = []
-
-            for event, elem in context:
-                if elem.tag == "channel":
-                    cid = elem.get("id")
-                    if cid and (not tvg_ids or cid in tvg_ids):
-                        # Create a fresh copy so clear() doesn't destroy it
-                        new_ch = ET.Element("channel", attrib=dict(elem.attrib))
-                        for child in list(elem):
-                            if child.tag != "icon":          # drop icons
-                                new_ch.append(child)
-                        channels[cid] = new_ch
-                    elem.clear()  # free memory of the original
-
-                elif elem.tag == "programme":
-                    cid = elem.get("channel")
-                    if cid and (not tvg_ids or cid in tvg_ids):
-                        programmes.append(elem)
-                    else:
-                        elem.clear()
-
-            # Build the final tree
-            for ch in channels.values():
-                new_root.append(ch)
-            for prog in programmes:
-                new_root.append(prog)
-
-            return ET.ElementTree(new_root)
-
-        except ET.ParseError as e:
-            log_message(f"❌ Failed to parse XML: {e}", level="error")
-            return None
-        except Exception as e:
-            log_message(f"❌ Unexpected parse error: {e}", level="error")
-            return None
-
-    is_remote = url.startswith(("http://", "https://"))
-
-    # -------------------------
-    # REMOTE
-    # -------------------------
-    if is_remote:
-        for attempt in range(1, retries + 1):
-            tmp_path = None
-            try:
-                # Stream download to a temporary file
-                with tempfile.NamedTemporaryFile(delete=False, suffix=".tmp") as tmp:
-                    tmp_path = tmp.name
-
-                with requests.get(url, stream=True, timeout=60) as r:
-                    if r.status_code != 200:
-                        log_message(f"❌ HTTP {r.status_code} from {url}", level="error")
-                        return None
-
-                    with open(tmp_path, "wb") as f:
-                        for chunk in r.iter_content(chunk_size=1024 * 1024):
-                            if chunk:
-                                f.write(chunk)
-
-                # Detect gzip
-                is_gzip = url.endswith(".gz")
-                if not is_gzip:
-                    with open(tmp_path, "rb") as f:
-                        is_gzip = f.read(2) == b"\x1f\x8b"
-
-                if is_gzip:
-                    with gzip.open(tmp_path, "rb") as gz:
-                        tree = parse_with_iterparse(gz, tvg_ids)
-                else:
-                    with open(tmp_path, "rb") as f:
-                        tree = parse_with_iterparse(f, tvg_ids)
-
-                return tree
-
-            except Exception as e:
-                log_message(f"⚠️  Attempt {attempt}/{retries} failed for {url}: {e}", level="warning")
-                if attempt < retries:
-                    time.sleep(delay_sec)
-            finally:
-                if tmp_path and os.path.exists(tmp_path):
-                    try:
-                        os.unlink(tmp_path)
-                    except Exception:
-                        pass
-
-        log_message(f"❌ Failed to fetch {url} after {retries} attempts", level="error")
-        return None
-
-    # -------------------------
-    # LOCAL FILE
-    # -------------------------
-    else:
-        if not os.path.isabs(url):
-            url = os.path.join(folder_path, url)
-
-        if not os.path.exists(url):
-            log_message(f"❌ Local file does not exist: {url}", level="error")
-            return None
-
-        try:
-            if url.endswith(".gz"):
-                with gzip.open(url, "rb") as f:
-                    return parse_with_iterparse(f, tvg_ids)
-            else:
-                with open(url, "rb") as f:
-                    return parse_with_iterparse(f, tvg_ids)
-        except Exception as e:
-            log_message(f"❌ Error reading local file {url}: {e}", level="error")
-            return None
-
-        
 def parse_with_iterparse(fileobj, tvg_ids: Optional[set] = None) -> Optional[ET.ElementTree]:
     """
     Stream-parse the XML and only keep channels + programmes
@@ -850,47 +727,66 @@ def parse_with_iterparse(fileobj, tvg_ids: Optional[set] = None) -> Optional[ET.
         log_message(f"❌ Unexpected parse error: {e}", level="error")
         return None
 
-    
+
+def fetch_epg_data(
+    url: str,
+    index: int = 0,
+    total: int = 1,
+    retries: int = 3,
+    delay_sec: int = 5,
+    folder_path: str = "scripts/_epg-end",
+    tvg_ids: Optional[set] = None,
+) -> Optional[ET.ElementTree]:
+    """
+    Memory-efficient fetch + parse.
+    Downloads to a temp file and uses iterparse when possible.
+    """
+    is_remote = url.startswith(("http://", "https://"))
+
     # -------------------------
     # REMOTE
     # -------------------------
     if is_remote:
         for attempt in range(1, retries + 1):
+            tmp_path = None
             try:
                 # Stream download to a temporary file
                 with tempfile.NamedTemporaryFile(delete=False, suffix=".tmp") as tmp:
                     tmp_path = tmp.name
 
-                with requests.get(url, stream=True, timeout=60) as r:   # longer timeout
+                with requests.get(url, stream=True, timeout=60) as r:
                     if r.status_code != 200:
                         log_message(f"❌ HTTP {r.status_code} from {url}", level="error")
                         return None
 
                     with open(tmp_path, "wb") as f:
-                        for chunk in r.iter_content(chunk_size=1024 * 1024):  # 1 MB chunks
+                        for chunk in r.iter_content(chunk_size=1024 * 1024):
                             if chunk:
                                 f.write(chunk)
 
-                # Now parse from the temp file
-                if url.endswith(".gz") or open(tmp_path, "rb").read(2) == b'\x1f\x8b':
+                # Detect gzip via magic header bytes
+                with open(tmp_path, "rb") as f:
+                    is_gzip = f.read(2) == b"\x1f\x8b"
+
+                if is_gzip:
                     with gzip.open(tmp_path, "rb") as gz:
                         tree = parse_with_iterparse(gz, tvg_ids)
                 else:
                     with open(tmp_path, "rb") as f:
                         tree = parse_with_iterparse(f, tvg_ids)
 
-                os.unlink(tmp_path)
                 return tree
 
             except Exception as e:
                 log_message(f"⚠️  Attempt {attempt}/{retries} failed for {url}: {e}", level="warning")
                 if attempt < retries:
                     time.sleep(delay_sec)
-                try:
-                    if os.path.exists(tmp_path):
+            finally:
+                if tmp_path and os.path.exists(tmp_path):
+                    try:
                         os.unlink(tmp_path)
-                except:
-                    pass
+                    except Exception:
+                        pass
 
         log_message(f"❌ Failed to fetch {url} after {retries} attempts", level="error")
         return None
@@ -907,7 +803,11 @@ def parse_with_iterparse(fileobj, tvg_ids: Optional[set] = None) -> Optional[ET.
             return None
 
         try:
-            if url.endswith(".gz"):
+            # Check magic bytes instead of trusting .gz extension alone
+            with open(url, "rb") as f:
+                is_gzip = f.read(2) == b"\x1f\x8b"
+
+            if is_gzip:
                 with gzip.open(url, "rb") as f:
                     return parse_with_iterparse(f, tvg_ids)
             else:
@@ -1048,12 +948,16 @@ def filter_epg_by_tvg_ids(root, tvg_ids):
 
 ########## Step 15: Save the merged EPG file and log success
 try:
+    os.makedirs(os.path.dirname(os.path.abspath(save_path)), exist_ok=True)
     if save_path.endswith(".gz"):
         temp_xml_path = save_path[:-3]
         write_epg_single_line(merged_root, temp_xml_path)
         with open(temp_xml_path, "rb") as f_in, gzip.open(save_path, "wb", compresslevel=9) as f_out:
             shutil.copyfileobj(f_in, f_out)
-        os.remove(temp_xml_path)
+        if os.path.exists(temp_xml_path):
+            os.remove(temp_xml_path)
+        size_mb = os.path.getsize(save_path) / (1024 * 1024)
+        logger.info(f"🗜️ Compressed {os.path.basename(save_path)} ({size_mb:.2f} MB)")
     else:
         write_epg_single_line(merged_root, save_path)
 except Exception as e:
@@ -1087,7 +991,7 @@ if __name__ == "__main__":
     # Step 1: Build fast EPG
     # -------------------------
     if run_build_fast_epg:
-        logger.info("▶️  Building fast-epg-end.xml (TVG filtered)...")
+        logger.info("▶️  Building fast-epg-end.xml.gz (TVG filtered)...")
         try:
             build_fast_epg(tvg_ids)
         except Exception as e:
