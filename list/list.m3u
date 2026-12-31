@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 30 711 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 30 721 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -1380,6 +1380,42 @@ http://kytv.xyz:80/brendan1/brendan1/182222.ts
 # http://cord-cutter.net:8080/13yXsS/001616/47349
 #EXTINF:-1 tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/nickelodeon-ca.png?raw=true" group-title="Kids",Nickelodeon kytv.
 http://kytv.xyz:80/brendan1/brendan1/176267.ts
+
+# #EXTINF:-1 tvg-id="Nick.Jr.HD.us2" tvg-name="US Nick JR East USATV" tvg-logo="https://i.ibb.co/fNH4MhZ/nick-jr.png" group-title="Kids" tvg-shift"2",Nick JR    
+# http://fl7.moveonjoy.com/NICK_JR/index.m3u8
+# #EXTINF:-1 tvg-id="Nick.Jr.HD.us2" tvg-name="US Nick JR East USATV" tvg-logo="https://i.ibb.co/fNH4MhZ/nick-jr.png" group-title="Kids" tvg-shift"2",Nick JR ax.
+# https://a1xs.vip/300033
+# #EXTINF:-1 tvg-id="Nick.Jr.HD.us2" tvg-name="US Nick JR East USATV" tvg-logo="https://i.ibb.co/fNH4MhZ/nick-jr.png" group-title="Kids" tvg-shift"2",Nick JR trytv.
+# http://trytv.icu:8080/96066144/96066144/46710
+# #EXTINF:-1 tvg-id="Nick.Jr.HD.us2" tvg-name="US Nick JR East USATV" tvg-logo="https://i.ibb.co/fNH4MhZ/nick-jr.png" group-title="Kids" tvg-shift"2",*Nick JR lunar.
+# http://lunar.pm:8080/Tedandjon/Together2/41614
+# #EXTINF:-1 tvg-id="Nick.Jr.HD.us2" tvg-name="US Nick JR East USATV" tvg-logo="https://i.ibb.co/fNH4MhZ/nick-jr.png" group-title="Kids" tvg-shift"2",*Nick JR sew.
+# http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8KSD5KFDXA6H88/31014/index.m3u8
+
+# #EXTINF:-1 tvg-id="Nickelodeon.USA.-.East.Feed.us" tvg-name="Nickelodeon" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nickelodeon-us.png?raw=true"group-title="Kids",Nickelodeon 
+# http://fl7.moveonjoy.com/NICKELODEON/index.m3u8
+# #EXTINF:-1 tvg-id="Nickelodeon.USA.-.East.Feed.us" tvg-name="Nickelodeon" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nickelodeon-us.png?raw=true"group-title="Kids",Nickelodeon ax.
+# https://a1xs.vip/300030
+# #EXTINF:-1 tvg-id="Nickelodeon.USA.-.East.Feed.us" tvg-name="Nickelodeon" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nickelodeon-us.png?raw=true"group-title="Kids",Nickelodeon lunar.
+# http://lunar.pm:8080/Tedandjon/Together2/8870
+
+# #EXTINF:-1 tvg-id="NickMusic.us" tvg-name="NickMusic USA" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nick-music-us.png?raw=true" group-title="Kids",NickMusic USA
+# http://fl7.moveonjoy.com/NICK_MUSIC/index.m3u8
+
+# #EXTINF:-1 tvg-id="Nicktoons.-.East.us" tvg-name="NickToons" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nick-toons-us.png?raw=true" group-title="Kids",NickToons
+# http://fl7.moveonjoy.com/NICKTOONS/index.m3u8
+# #EXTINF:-1 tvg-id="Nicktoons.-.East.us" tvg-name="NickToons" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nick-toons-us.png?raw=true" group-title="Kids",NickToons .HY
+# https://maldivesn.net/hilaytv/nicktoons
+#EXTINF:-1 channel-id="mjh-10-nickteen" tvg-id="mjh-10-nickteen" tvg-logo="https://10.com.au/ip/s3/2024/06/04/ecc540be818b29d753e036e046028a27-1318595.png?image-profile=logo" group-title="Kids",NickTeen mjh.
+https://i.mjh.nz/.r/10-nickteen.m3u8
+#EXTINF:-1 channel-id="mjh-10-nick-jr" tvg-id="mjh-10-nick-jr" tvg-logo="https://10.com.au/ip/s3/2024/06/06/d14509f218578984e3a6f6f34f0ee12c-1319009.png?image-profile=logo" group-title="Kids",Nick Jr Club mjh.
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://i.mjh.nz/.r/10-nick-jr.m3u8
+
+#EXTINF:-1 tvg-id="Nicktoons.-.East.us" tvg-name="NickToons" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nick-toons-us.png?raw=true" group-title="Kids",NickToons tv14s.
+http://tv14s.xyz:8080/1R9F9u/581580/36
+
 
 # #EXTINF:-1 tvg-id="AdultSwimEast.us" tvg-name="Adult Swim East US" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/boomerang-ca.png?raw=true" group-title="Kids",Boomerang 1tv.
 # http://tv14s.xyz:8080/1R9F9u/581580/57380
@@ -3239,42 +3275,6 @@ http://kytv.xyz:80/brendan1/brendan1/177082.ts
 # http://212.102.60.231/NEWS_NATION/index.m3u8
 #EXTINF:-1 tvg-id="NewsNation.us2" tvg-name="US NewsNation USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/news-nation-us.png?raw=true" group-title="News",*NewsNation trytv.
 http://trytv.icu:8080/96066144/96066144/161450
-
-
-# #EXTINF:-1 tvg-id="Nick.Jr.HD.us2" tvg-name="US Nick JR East USATV" tvg-logo="https://i.ibb.co/fNH4MhZ/nick-jr.png" group-title="Kids" tvg-shift"2",Nick JR    
-# http://fl7.moveonjoy.com/NICK_JR/index.m3u8
-# #EXTINF:-1 tvg-id="Nick.Jr.HD.us2" tvg-name="US Nick JR East USATV" tvg-logo="https://i.ibb.co/fNH4MhZ/nick-jr.png" group-title="Kids" tvg-shift"2",Nick JR ax.
-# https://a1xs.vip/300033
-# #EXTINF:-1 tvg-id="Nick.Jr.HD.us2" tvg-name="US Nick JR East USATV" tvg-logo="https://i.ibb.co/fNH4MhZ/nick-jr.png" group-title="Kids" tvg-shift"2",Nick JR trytv.
-# http://trytv.icu:8080/96066144/96066144/46710
-# #EXTINF:-1 tvg-id="Nick.Jr.HD.us2" tvg-name="US Nick JR East USATV" tvg-logo="https://i.ibb.co/fNH4MhZ/nick-jr.png" group-title="Kids" tvg-shift"2",*Nick JR lunar.
-# http://lunar.pm:8080/Tedandjon/Together2/41614
-#EXTINF:-1 channel-id="mjh-10-nick-jr" tvg-id="mjh-10-nick-jr" tvg-logo="https://10.com.au/ip/s3/2024/06/06/d14509f218578984e3a6f6f34f0ee12c-1319009.png?image-profile=logo" group-title="Kids",Nick Jr Club mjh.
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-https://i.mjh.nz/.r/10-nick-jr.m3u8
-# #EXTINF:-1 tvg-id="Nick.Jr.HD.us2" tvg-name="US Nick JR East USATV" tvg-logo="https://i.ibb.co/fNH4MhZ/nick-jr.png" group-title="Kids" tvg-shift"2",*Nick JR sew.
-# http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8KSD5KFDXA6H88/31014/index.m3u8
-
-# #EXTINF:-1 tvg-id="Nickelodeon.USA.-.East.Feed.us" tvg-name="Nickelodeon" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nickelodeon-us.png?raw=true"group-title="Kids",Nickelodeon 
-# http://fl7.moveonjoy.com/NICKELODEON/index.m3u8
-# #EXTINF:-1 tvg-id="Nickelodeon.USA.-.East.Feed.us" tvg-name="Nickelodeon" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nickelodeon-us.png?raw=true"group-title="Kids",Nickelodeon ax.
-# https://a1xs.vip/300030
-#EXTINF:-1 tvg-id="Nickelodeon.USA.-.East.Feed.us" tvg-name="Nickelodeon" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nickelodeon-us.png?raw=true"group-title="Kids",*Nickelodeon lunar.
-http://lunar.pm:8080/Tedandjon/Together2/8870
-
-# #EXTINF:-1 tvg-id="NickMusic.us" tvg-name="NickMusic USA" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nick-music-us.png?raw=true" group-title="Kids",NickMusic USA
-# http://fl7.moveonjoy.com/NICK_MUSIC/index.m3u8
-
-# #EXTINF:-1 tvg-id="Nicktoons.-.East.us" tvg-name="NickToons" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nick-toons-us.png?raw=true" group-title="Kids",NickToons
-# http://fl7.moveonjoy.com/NICKTOONS/index.m3u8
-# #EXTINF:-1 tvg-id="Nicktoons.-.East.us" tvg-name="NickToons" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nick-toons-us.png?raw=true" group-title="Kids",NickToons .HY
-# https://maldivesn.net/hilaytv/nicktoons
-#EXTINF:-1 channel-id="mjh-10-nickteen" tvg-id="mjh-10-nickteen" tvg-logo="https://10.com.au/ip/s3/2024/06/04/ecc540be818b29d753e036e046028a27-1318595.png?image-profile=logo" group-title="Kids",NickTeen mjh.
-https://i.mjh.nz/.r/10-nickteen.m3u8
-
-#EXTINF:-1 tvg-id="Nicktoons.-.East.us" tvg-name="NickToons" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nick-toons-us.png?raw=true" group-title="Kids",NickToons tv14s.
-http://tv14s.xyz:8080/1R9F9u/581580/36
 
 # #EXTINF:-1 tvg-id="One.America.News.Network.HD.us2" tvg-name="TLC list / One America News" tvg-logo="https://i.ibb.co/BPBKNLD/OAN-2.png" group-title="News",One America News cdn1h.
 # http://cdn1host.online:2999/xman2/hhqgjFfHXF/1183
