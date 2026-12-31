@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 31 1130 a tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 31 1150 a tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -921,8 +921,10 @@ http://tv14s.xyz:8080/1R9F9u/581580/57247
 # http://xxip25.top:8080/Randynj42@gmail.com/D8568837838C/9229
 # #EXTINF:-1 tvg-id="I232.30156.schedulesdirect.org" tvg-name="58 US Cooking Channel USATV" tvg-logo="https://i.ibb.co/gy0ZWwr/Cooking-Channel-US.png" group-title="Food",US Cooking Channel kyt.
 # http://kytv.xyz:80/brendan1/brendan1/181885.ts
-#EXTINF:-1 tvg-id="I232.30156.schedulesdirect.org" tvg-name="58 US Cooking Channel USATV" tvg-logo="https://i.ibb.co/gy0ZWwr/Cooking-Channel-US.png" group-title="Food",US Cooking Channel tv14s.
-http://tv14s.xyz:8080/1R9F9u/581580/107960
+# #EXTINF:-1 tvg-id="I232.30156.schedulesdirect.org" tvg-name="58 US Cooking Channel USATV" tvg-logo="https://i.ibb.co/gy0ZWwr/Cooking-Channel-US.png" group-title="Food",US Cooking Channel tv14s.
+# http://tv14s.xyz:8080/1R9F9u/581580/107960
+#EXTINF:-1 tvg-id="I232.30156.schedulesdirect.org" tvg-name="58 US Cooking Channel USATV" tvg-logo="https://i.ibb.co/gy0ZWwr/Cooking-Channel-US.png" group-title="Food",US Cooking Channel tvmate.
+http://tvmate.icu:8080/robertuk/robertuk1@1/9229
 
 # #EXTINF:-1 tvg-id="YesTVBurlington.ca" tvg-name="59 YES TV (CITS)" tvg-logo="https://i.ibb.co/tQq4TBw/Yes-TV-Canada-1.png" group-title="Canada",Yes TV 1tv.
 # http://tv14s.xyz:8080/1R9F9u/581580/57472
