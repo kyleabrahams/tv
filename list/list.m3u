@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 31 1150 a tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 31 1152 a tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -896,8 +896,10 @@ http://kytv.xyz:80/brendan1/brendan1/3014832.ts
 # http://xxip25.top:8080/Randynj42@gmail.com/D8568837838C/57247
 # #EXTINF:-1 tvg-id="Food.Network.HD.us2" tvg-name="57 US Food Network USATV" tvg-logo="https://static.epg.best/us/FoodNetwork.us.png" group-title="Food",US Food Network can.
 # http://canal-pro.xyz:8080/998953787tv/4gu6b6/23580
-#EXTINF:-1 tvg-id="Food.Network.HD.us2" tvg-name="57 US Food Network USATV" tvg-logo="https://static.epg.best/us/FoodNetwork.us.png" group-title="Food",US Food Network tv14s.
-http://tv14s.xyz:8080/1R9F9u/581580/57247
+# #EXTINF:-1 tvg-id="Food.Network.HD.us2" tvg-name="57 US Food Network USATV" tvg-logo="https://static.epg.best/us/FoodNetwork.us.png" group-title="Food",US Food Network tv14s.
+# http://tv14s.xyz:8080/1R9F9u/581580/57247
+#EXTINF:-1 tvg-id="Food.Network.HD.us2" tvg-name="57 US Food Network USATV" tvg-logo="https://static.epg.best/us/FoodNetwork.us.png" group-title="Food",US Food Network nocable.
+http://nocable.cc:8080/Vaughn/Vaughn1234/7323
 # #EXTINF:-1 tvg-id="Food.Network.HD.us2" tvg-name="57 US Food Network USATV" tvg-logo="https://static.epg.best/us/FoodNetwork.us.png" group-title="Food",US Food Network xyj.
 # http://xyjnymwu.eldervpn.xyz:80/MQYASQF2/2Z6N7H9W/176691
 # #EXTINF:-1 tvg-id="Food.Network.HD.us2" tvg-name="57 US Food Network USATV" tvg-logo="https://static.epg.best/us/FoodNetwork.us.png" group-title="Food",US Food Network xip.
