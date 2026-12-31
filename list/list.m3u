@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 31 140 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 31 145 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -2812,6 +2812,8 @@ https://jmp2.uk/plu-63b48016d9dd51000828fa37.m3u8
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66a2e57a0b91165254efdb4a/?X-Plex-Token=kzBjefPgo1Fi4teZUksQ
 #EXTINF:-1 tvg-id="CA1400017PU" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400017PU_20240611T050231SQUARE.png" group-title="Home",Property Brothers plex.
 https://jmp2.uk/stvp-CA1400017PU
+#EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-652857f46425fdb1f32d20dc" tvg-id="647f8d22a2fc3fadb4721685-652857f46425fdb1f32d20dc" tvg-chno="" tvg-name="Property Brothers Channel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/32c3a5c9-ff34-4014-a354-6a20d400353a/LOGO_Property_Brothers__1500_x_1000_DBKG_-_Matt_MattysiakRDX.png" group-title="Home",Property Brothers Channel plex.
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-652857f46425fdb1f32d20dc/?X-Plex-Token=kzBjefPgo1Fi4teZUksQ
 #EXTINF:-1 tvg-id="USBD17000025J" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD17000025J_20240520T220137SQUARE.png" group-title="Unlimited Series",Pursuit UP xumo.
 https://jmp2.uk/stvp-USBD17000025J
 #EXTINF:-1 tvg-id="US14000030Y" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400015BB_20241211T021049SQUARE.png" group-title="Ambiance",Rainy Day Vibes samsung.
