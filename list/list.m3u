@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 31 1031 a tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 31 1035 a tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -311,28 +311,32 @@ https://jmp2.uk/plu-5a6b92f6e22a617379789618.m3u8
 # http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/120751
 # #EXTINF:-1 tvg-id="WNBC-DT.us_locals1" tvg-name="17 US602:NBC 2 (WGRZ) Buffalo WGRZ" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-us.png?raw=true" group-title="USA",NBC New York WNBC kytv.
 # http://kytv.xyz:80/brendan1/brendan1/648189.ts
-#EXTINF:-1 tvg-id="WNBC-DT.us_locals1" tvg-name="17 US602:NBC 2 (WGRZ) Buffalo WGRZ" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-us.png?raw=true" group-title="USA",NBC 4 New York cdn.
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTc2MzQ4MDQxMDU6Y2RubGl2ZXR2LnR2OmQ4MjU3OWZlYjdlYzYxYmUuYWExZGM3ODJkZjlhNThhOWFkNDUzODVlNmJmNTZkMjA5MDkwMjE3ZTIwYTdjMTIwYzc5Y2JiZjIxNGU3ZGQyNQ
+# #EXTINF:-1 tvg-id="WNBC-DT.us_locals1" tvg-name="17 US602:NBC 2 (WGRZ) Buffalo WGRZ" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-us.png?raw=true" group-title="USA",NBC 4 New York cdn.
+# #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+# https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTc2MzQ4MDQxMDU6Y2RubGl2ZXR2LnR2OmQ4MjU3OWZlYjdlYzYxYmUuYWExZGM3ODJkZjlhNThhOWFkNDUzODVlNmJmNTZkMjA5MDkwMjE3ZTIwYTdjMTIwYzc5Y2JiZjIxNGU3ZGQyNQ
 # #EXTINF:-1 tvg-id="WNBC-DT.us_locals1" tvg-name="17 NBC New York WNBC" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-us.png?raw=true" group-title="USA",NBC New York xy.
 # https://xyzdddd.mizhls.ru/lb/premium769/index.m3u8|Referer=https://cookiewebplay.xyz/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/132.0|Origin=https://cookiewebplay.xyz
 # #EXTINF:-1 tvg-id="WNBC-DT.us_locals1" tvg-name="17 NBC New York WNBC" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-us.png?raw=true" group-title="USA",NBC New York toh.
 # http://toh-users.xyz:8080/prattman12@hotmail.com/wz5KUUJ2VW/708852
+#EXTINF:-1 tvg-id="99951163" tvg-name="NBC 4 New York News" tvg-logo="https://image.xumo.com/v1/channels/channel/99951163/168x168.png?type=color_onBlack" group-title="News",NBC 4 New York News xumo.
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951163/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951163&ads.xumo_streamId=99951163&ads.channelId=99951163&ads.asnw=169843&ads.afid=314830728&ads.sfid=17135549&ads.csid=xumo_web_NBCNNY_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3816&ads.xumo_contentName=NBCNNY&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=f5ed29c7-1a15-47e9-958b-773f9407917b&ads._fw_vcid2=512116:f5ed29c7-1a15-47e9-958b-773f9407917b&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+
 
 # #EXTINF:-1 tvg-id="WKBW-DT.us_locals1" tvg-name="18 ABC7 (WKBW) Buffalo" tvg-logo="https://i.ibb.co/37v3Qsd/ABC-2013-Dark-Grey-svg.png" group-title="USA",ABC New York WKBW 1tv.
 # http://tv14s.xyz:8080/1R9F9u/581580/120876
 # #EXTINF:-1 tvg-id="WKBW-DT.us_locals1" tvg-name="18 ABC7 (WKBW) Buffalo" tvg-logo="https://i.ibb.co/37v3Qsd/ABC-2013-Dark-Grey-svg.png" group-title="USA",ABC New York WKBW kytv.
 # http://kytv.xyz:80/brendan1/brendan1/517458.ts
-#EXTINF:-1 tvg-id="WKBW-DT.us_locals1" tvg-name="18 ABC7 (WKBW) Buffalo" tvg-logo="https://i.ibb.co/37v3Qsd/ABC-2013-Dark-Grey-svg.png" group-title="USA",ABC 7 cdn.
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTc2MzQ4MDI4Mzc6Y2RubGl2ZXR2LnR2OjFiMGQ2ZTVkNzQ2YzcyNzYuNTRjMDVmNmJkYzQwZTU1OTQxM2JjZWE2MzAwMWZmZTI4ZjAyZjljZWYwZWIwMjE0ZGVlZmFmYTNlNGI0ZjU4ZQ
-
+# #EXTINF:-1 tvg-id="WKBW-DT.us_locals1" tvg-name="18 ABC7 (WKBW) Buffalo" tvg-logo="https://i.ibb.co/37v3Qsd/ABC-2013-Dark-Grey-svg.png" group-title="USA",ABC 7 cdn.
+# #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+# https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTc2MzQ4MDI4Mzc6Y2RubGl2ZXR2LnR2OjFiMGQ2ZTVkNzQ2YzcyNzYuNTRjMDVmNmJkYzQwZTU1OTQxM2JjZWE2MzAwMWZmZTI4ZjAyZjljZWYwZWIwMjE0ZGVlZmFmYTNlNGI0ZjU4ZQ
 # #EXTINF:-1 tvg-id="WKBW-DT.us_locals1" tvg-name="18 ABC7 (WKBW) Buffalo" tvg-logo="https://i.ibb.co/37v3Qsd/ABC-2013-Dark-Grey-svg.png" group-title="USA",ABC Buffalo 23.
 # http://23.227.140.75:3050/johnhudson22132@gmail.com/mgSSMPm3mZ/419883
 # #EXTINF:-1 tvg-id="WKBW-DT.us_locals1" tvg-name="18 ABC New York WABC" tvg-logo="https://i.ibb.co/37v3Qsd/ABC-2013-Dark-Grey-svg.png" group-title="USA",ABC New York xy.
 # https://xyzdddd.mizhls.ru/lb/premium766/index.m3u8|Referer=https://cookiewebplay.xyz/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/132.0|Origin=https://cookiewebplay.xyz
 # #EXTINF:-1 tvg-id="WKBW-DT.us_locals1" tvg-name="18 ABC7 (WKBW) Buffalo" tvg-logo="https://i.ibb.co/37v3Qsd/ABC-2013-Dark-Grey-svg.png" group-title="USA",ABC New York apollo.
 # https://apollo.production-public.tubi.io/live/ac-wkbw.m3u8
+#EXTINF:-1 channel-id="USBD300017KE" tvg-id="USBD300017KE" tvg-chno="" tvg-name="ABC7 New York" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD300017KE_20260421T144117.png" group-title="News",ABC7 New York samsung.
+https://jmp2.uk/stvp-USBD300017KE
 
 # #EXTINF:-1 tvg-id="CTV2.Ottawa.ca" tvg-name="19 CTV2 Ottawa HD (D)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-2-ca.png" group-title="Canada",CTV2 Ottawa xy.
 # https://xyzdddd.mizhls.ru/lb/premium838/index.m3u8|Referer=https://cookiewebplay.xyz/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/132.0|Origin=https://cookiewebplay.xyz
