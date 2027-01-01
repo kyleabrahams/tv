@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Jan 1 545 a tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Jan 1 1224 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -1504,22 +1504,9 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57437
 # http://xxip25.top:8080/13yXsS/001616/57438
 # #EXTINF:-1 tvg-id="HBO.Canada.West.HD.ca2" tvg-name="HBO2" tvg-logo="https://i.postimg.cc/GtDyYJz6/HBO2-red.png" group-title="USA",HBO2 tv14s.
 # http://tv14s.xyz:8080/canglobaltv3/globe1344/57438
-#EXTINF:-1 tvg-id="HBO.Canada.West.HD.ca2" tvg-name="HBO2" tvg-logo="https://i.postimg.cc/GtDyYJz6/HBO2-red.png" group-title="USA",HBO2 lunar.
-http://lunar.pm:8080/Tedandjon/Together2/18203
 # #EXTINF:-1 tvg-id="HBO.Canada.West.HD.ca2" tvg-name="HBO2" tvg-logo="https://i.postimg.cc/GtDyYJz6/HBO2-red.png" group-title="USA",HBO2 xyj.
 # http://xyjnymwu.eldervpn.xyz:80/MQYASQF2/2Z6N7H9W/181616
 
-
-# #EXTINF:-1 tvg-id="I501.10240.schedulesdirect.org" tvg-name="US HBO HD USATV" tvg-logo="https://i.ibb.co/m5ydwNZJ/HBO.png" group-title="USA",US HBO HD  
-# http://fl7.moveonjoy.com/HBO/index.m3u8
-# #EXTINF:-1 tvg-id="I501.10240.schedulesdirect.org" tvg-name="US HBO HD USATV" tvg-logo="https://i.ibb.co/m5ydwNZJ/HBO.png" group-title="USA",US HBO .HY  
-# https://maldivesn.net/hilaytv/hbo
-#EXTINF:-1 tvg-id="I501.10240.schedulesdirect.org" tvg-name="US HBO HD USATV" tvg-logo="https://i.ibb.co/m5ydwNZJ/HBO.png" group-title="USA",US HBO ott.
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6ab1caa245e2d8cc4e26e0e1b63fe661:22c42d7a1679f50ca4ad37b4c1ad97fe
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/ez2jwhkmke/out/v1/75466d737d52406e8a1c85dc70c9f183/cenc.mpd
-# #EXTINF:-1 tvg-id="I501.10240.schedulesdirect.org" tvg-name="US HBO HD USATV" tvg-logo="https://i.ibb.co/m5ydwNZJ/HBO.png" group-title="USA",US HBO MJE.
-# http://23.237.104.106:8080/USA_HBO/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO.West.us2" tvg-logo="https://i.postimg.cc/kMSsWxVn/HBO-red.png" group-title="Movies",HBO West ott.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1536,6 +1523,19 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/zzhnlvao6q/out/v
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/zilmviiwo5/out/v1/fe78320a319045d99299fb05208d90af/cenc.mpd
 # #EXTINF:-1 tvg-id="HBO2.HD.us2" tvg-name="US HBO2" tvg-logo="https://i.ibb.co/vxxcn8gV/HBO2.png" group-title="USA",US HBO2 MJE.
 # http://23.237.104.106:8080/USA_HBO2/index.m3u8
+
+# #EXTINF:-1 tvg-id="I501.10240.schedulesdirect.org" tvg-name="US HBO HD USATV" tvg-logo="https://i.ibb.co/m5ydwNZJ/HBO.png" group-title="USA",US HBO HD  
+# http://fl7.moveonjoy.com/HBO/index.m3u8
+# #EXTINF:-1 tvg-id="I501.10240.schedulesdirect.org" tvg-name="US HBO HD USATV" tvg-logo="https://i.ibb.co/m5ydwNZJ/HBO.png" group-title="USA",US HBO .HY  
+# https://maldivesn.net/hilaytv/hbo
+#EXTINF:-1 tvg-id="I501.10240.schedulesdirect.org" tvg-name="US HBO HD USATV" tvg-logo="https://i.ibb.co/m5ydwNZJ/HBO.png" group-title="USA",US HBO ott.
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6ab1caa245e2d8cc4e26e0e1b63fe661:22c42d7a1679f50ca4ad37b4c1ad97fe
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/ez2jwhkmke/out/v1/75466d737d52406e8a1c85dc70c9f183/cenc.mpd
+# #EXTINF:-1 tvg-id="HBO.Canada.West.HD.ca2" tvg-name="HBO2" tvg-logo="https://i.postimg.cc/GtDyYJz6/HBO2-red.png" group-title="USA",HBO2 lunar.
+# http://lunar.pm:8080/Tedandjon/Together2/18203
+# #EXTINF:-1 tvg-id="I501.10240.schedulesdirect.org" tvg-name="US HBO HD USATV" tvg-logo="https://i.ibb.co/m5ydwNZJ/HBO.png" group-title="USA",US HBO MJE.
+# http://23.237.104.106:8080/USA_HBO/index.m3u8
 
 # #EXTINF:-1 tvg-id="HBO.Signature.HD.us2" tvg-name="US HBO Signature" tvg-logo="https://i.ibb.co/8RmR4B3/hbo-signature-1.png" group-title="Movies",US HBO Signature xy.
 # https://xyzdddd.mizhls.ru/lb/premium693/index.m3u8|Referer=https://cookiewebplay.xyz/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/132.0|Origin=https://cookiewebplay.xyz
