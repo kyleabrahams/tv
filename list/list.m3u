@@ -54,7 +54,7 @@ http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/9296
 #EXTINF:-1 tvg-id="Global.Toronto.HD.ca2" tvg-name="03 Global Toronto" tvg-logo="https://i.ibb.co/F8wj8kW/Global-Toronto.png" group-title="Canada",Global Toronto cord.
 http://cord-cutter.net:8080/hohGbtryOf/SljEvbOJ8p/57435
 
-#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Jan 1 127 p tv14s.
+#EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Jan 1 137 p tv14s.
 http://tv14s.xyz:8080/1R9F9u/581580/57365
 # #EXTINF:-1 tvg-id="I215.10105.schedulesdirect.org" tvg-name="04 OMNI East HD" tvg-logo="https://i.ibb.co/vSws8jp/OMNI1-East-horizontal.png" group-title="Canada",OMNI Dec 23 1009 p 31.
 # http://31.43.191.125:8080/SVIP0196172748005224/41727979372887/5480
@@ -2986,9 +2986,10 @@ http://lunar.pm:8080/Tedandjon/Together2/47718
 # http://fl7.moveonjoy.com/BBC_AMERICA/index.m3u8
 # #EXTINF:-1 tvg-id="BBC.America.HD.us2" tvg-name="US BBC America" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs7jwv6nmWU-Vl_X1Wl0APYp1aKum_gDRgUYY3tDBYKtuvPKPfv2FOX8RwJRw7h1X7kOQ&usqp=CAU" group-title="USA",BBC America MJI.
 # http://212.102.60.231/BBC_AMERICA/index.m3u8
-#EXTINF:-1 tvg-id="BBC.America.HD.us2" tvg-name="US BBC America" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs7jwv6nmWU-Vl_X1Wl0APYp1aKum_gDRgUYY3tDBYKtuvPKPfv2FOX8RwJRw7h1X7kOQ&usqp=CAU" group-title="USA",*BBC America MJI.
-http://trytv.icu:8080/96066144/96066144/20194
-
+# #EXTINF:-1 tvg-id="BBC.America.HD.us2" tvg-name="US BBC America" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs7jwv6nmWU-Vl_X1Wl0APYp1aKum_gDRgUYY3tDBYKtuvPKPfv2FOX8RwJRw7h1X7kOQ&usqp=CAU" group-title="USA",BBC America MJI.
+# http://trytv.icu:8080/96066144/96066144/20194
+#EXTINF:-1 tvg-id="BBC.America.HD.us2" tvg-name="US BBC America" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs7jwv6nmWU-Vl_X1Wl0APYp1aKum_gDRgUYY3tDBYKtuvPKPfv2FOX8RwJRw7h1X7kOQ&usqp=CAU" group-title="USA",BBC America 51.
+http://51.161.78.200:6006
 
 # #EXTINF:-1 tvg-id="BBC.NEWS.HD.uk" tvg-name="BBC World News FHD" tvg-logo="https://c.files.bbci.co.uk/16B26/production/_96566929_bbc_wn_rgb.png" group-title="News",BBC News
 # http://fl7.moveonjoy.com/BBC_WORLD_NEWS/index.m3u8
@@ -3181,8 +3182,10 @@ http://tvmate.icu:8080/0Ru8WD/642274/10260
 # http://fl7.moveonjoy.com/FXX/index.m3u8
 # #EXTINF:-1 tvg-id="FXX.HD.us2" tvg-name="US FXX (East)" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fxx-us.png?raw=true" group-title="USA",FXX MJI.
 # http://212.102.60.231/FXX/index.m3u8
-#EXTINF:-1 tvg-id="FXX.HD.us2" tvg-name="US FXX (East)" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fxx-us.png?raw=true" group-title="USA",*FXX trytv.
-http://trytv.icu:8080/96066144/96066144/46699
+# #EXTINF:-1 tvg-id="FXX.HD.us2" tvg-name="US FXX (East)" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fxx-us.png?raw=true" group-title="USA",FXX trytv.
+# http://trytv.icu:8080/96066144/96066144/46699
+#EXTINF:-1 tvg-id="FXX.HD.us2" tvg-name="US FXX (East)" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fxx-us.png?raw=true" group-title="USA",FXX trytv.
+http://51.161.78.200:6024
 
 # #EXTINF:-1 tvg-id="FYI.Channel.HD.us2" tvg-name="US FYI" tvg-logo="https://static.epg.best/us/FYI.us.png" group-title="USA",FYI
 # http://fl7.moveonjoy.com/FYI/index.m3u8
@@ -3446,8 +3449,10 @@ http://tv14s.xyz:8080/1R9F9u/581580/20868
 # http://fl7.moveonjoy.com/Discovery_Channel/index.m3u8
 # #EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA Network / US Discovery Channel East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/1280px-USA_Network_logo_%282016%29.svg.png" group-title="USA",USA Network ax.
 # https://a1xs.vip/300034
-#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA Network / US Discovery Channel East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/1280px-USA_Network_logo_%282016%29.svg.png" group-title="USA",*USA Network trytv.
-http://trytv.icu:8080/96066144/96066144/10252
+# #EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA Network / US Discovery Channel East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/1280px-USA_Network_logo_%282016%29.svg.png" group-title="USA",USA Network trytv.
+# http://trytv.icu:8080/96066144/96066144/10252
+#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA Network / US Discovery Channel East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/1280px-USA_Network_logo_%282016%29.svg.png" group-title="USA",USA Network trytv.
+http://51.161.78.200:6055
 
 # #EXTINF:-1 tvg-id="VH1.HD.us2" tvg-name="US VH1 USATV" tvg-logo="https://i.ibb.co/VVQKNW5/VH1-logonew-1.png" group-title="USA",VH1 
 # http://fl7.moveonjoy.com/VH1/index.m3u8
@@ -3617,8 +3622,10 @@ https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6334a8e48a7b
 # http://fl7.moveonjoy.com/CBS_SPORTS_NETWORK/index.m3u8
 # #EXTINF:-1 tvg-id="CBS.Sports.Network.HD.us2" tvg-name="CBS Sports Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cbs-sports-network-us.png?raw=true" group-title="Sports",CBS Sports Network .HY
 # https://maldivesn.net/hilaytv/cbssports
-#EXTINF:-1 tvg-id="CBS.Sports.Network.HD.us2" tvg-name="CBS Sports Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cbs-sports-network-us.png?raw=true" group-title="Sports",*CBS Sports Network tvmate.
-http://tvmate.icu:8080/0Ru8WD/642274/10454
+# #EXTINF:-1 tvg-id="CBS.Sports.Network.HD.us2" tvg-name="CBS Sports Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cbs-sports-network-us.png?raw=true" group-title="Sports",CBS Sports Network tvmate.
+# http://tvmate.icu:8080/0Ru8WD/642274/10454
+#EXTINF:-1 tvg-id="CBS.Sports.Network.HD.us2" tvg-name="CBS Sports Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cbs-sports-network-us.png?raw=true" group-title="Sports",CBS Sports Network 51.
+http://51.161.78.200:6077
 
 # #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/espn-us.png?raw=true" group-title="Sports",ESPN 23.
 # http://23.227.140.75:3050/johnhudson22132@gmail.com/mgSSMPm3mZ/509097
@@ -3684,13 +3691,17 @@ http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/19154/index.m3u8
 # http://trytv.icu:8080/96066144/96066144/1846
 # #EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX Sports 1 USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-sports-1-us.png?raw=true" group-title="Sports",FOX Sports 1 bgdc.
 # http://bgdc.live:25461/biosysinc/90941859/100735
-#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX Sports 1 USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-sports-1-us.png?raw=true" group-title="Sports",*FOX Sports 1 tpjgkqnu.
-http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/19138/index.m3u8
+# #EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX Sports 1 USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-sports-1-us.png?raw=true" group-title="Sports",FOX Sports 1 tpjgkqnu.
+# http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/19138/index.m3u8
+#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX Sports 1 USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-sports-1-us.png?raw=true" group-title="Sports",FOX Sports 1 51.
+http://51.161.78.200:6043
 
 # #EXTINF:-1 tvg-id="FS2.Fox.Sports.2.HD.us2" tvg-name="FOX Sports 2 USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-sports-2-us.png?raw=true" group-title="Sports",FOX Sports 2 23.237
 # http://23.237.104.106:8080/USA_FS2/index.m3u8
-#EXTINF:-1 tvg-id="FS2.Fox.Sports.2.HD.us2" tvg-name="FOX Sports 2 USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-sports-2-us.png?raw=true" group-title="Sports",*FOX Sports 2 bgdc
-http://bgdc.live:25461/biosysinc/90941859/99151
+# #EXTINF:-1 tvg-id="FS2.Fox.Sports.2.HD.us2" tvg-name="FOX Sports 2 USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-sports-2-us.png?raw=true" group-title="Sports",FOX Sports 2 bgdc.
+# http://bgdc.live:25461/biosysinc/90941859/99151
+#EXTINF:-1 tvg-id="FS2.Fox.Sports.2.HD.us2" tvg-name="FOX Sports 2 USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-sports-2-us.png?raw=true" group-title="Sports",FOX Sports 2 51.
+http://51.161.78.200:6044
 
 # #EXTINF:-1 tvg-id="FoxSportsRacing.us" tvg-name="FOX Sports Racing USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/fox-sports-racing-ca.png?raw=true" group-title="Automotive",Fox Sports Racing 23.
 # http://23.227.140.75:3050/johnhudson22132@gmail.com/mgSSMPm3mZ/418468
@@ -3703,8 +3714,10 @@ http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/19144/index.m3u8
 
 # #EXTINF:-1 tvg-id="Golf.Channel.HD.us2" tvg-name="US156:NBC_Golf_Channel USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-golf-channel-us.png?raw=true" group-title="Sports",Golf Channel
 # http://fl7.moveonjoy.com/GOLF_CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="Golf.Channel.HD.us2" tvg-name="US156:NBC_Golf_Channel USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-golf-channel-us.png?raw=true" group-title="Sports",*Golf Channel a1xs.
-https://a1xs.vip/40000060
+# #EXTINF:-1 tvg-id="Golf.Channel.HD.us2" tvg-name="US156:NBC_Golf_Channel USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-golf-channel-us.png?raw=true" group-title="Sports",Golf Channel a1xs.
+# https://a1xs.vip/40000060
+#EXTINF:-1 tvg-id="Golf.Channel.HD.us2" tvg-name="US156:NBC_Golf_Channel USATV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-golf-channel-us.png?raw=true" group-title="Sports",Golf Channel 51.
+http://51.161.78.200:6026
 
 #EXTINF:-1 tvg-id="6584" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/itsf.png" group-title="Sports",ITSF yupptv.
 https://streams2.sofast.tv/ptnr-yupptv/title-ITSF-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20a0ac30-d157-4400-8f64-3c52b37c645c/manifest.m3u8
@@ -3753,8 +3766,10 @@ https://jmp2.uk/stvp-CA700002VS
 # http://fl7.moveonjoy.com/NBA_TV/index.m3u8
 # #EXTINF:-1 tvg-id="NBA.TV.HD.us2" tvg-name="NBA" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nba-tv-icon-us.png?raw=true" group-title="Sports",NBA TV MJI.
 # http://212.102.60.231/NBA_TV/index.m3u8
-#EXTINF:-1 tvg-id="NBA.TV.HD.us2" tvg-name="NBA" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nba-tv-icon-us.png?raw=true" group-title="Sports",*NBA TV tvmate.
-http://tvmate.icu:8080/0Ru8WD/642274/20073
+# #EXTINF:-1 tvg-id="NBA.TV.HD.us2" tvg-name="NBA" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nba-tv-icon-us.png?raw=true" group-title="Sports",NBA TV tvmate.
+# http://tvmate.icu:8080/0Ru8WD/642274/20073
+#EXTINF:-1 tvg-id="NBA.TV.HD.us2" tvg-name="NBA" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nba-tv-icon-us.png?raw=true" group-title="Sports",NBA TV 51.
+http://51.161.78.200:6088
 
 # #EXTINF:-1 tvg-id="NBA.TV.Canada.HD.ca2" tvg-name="CA032:NBA" tvg-logo="https://i.ibb.co/Dg29BTq/nba-canada-v2.png" group-title="Sports",NBA TV 1tv.
 # http://tv14s.xyz:8080/1R9F9u/581580/22995
